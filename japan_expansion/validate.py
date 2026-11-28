@@ -152,7 +152,7 @@ def run():
     for p,e in generated:
         tag=get(e,'country')
         if tag not in ministers:
-            candidates=list((TARGET/'db/ministers').glob('ministers_'+tag+'.csv'))
+            candidates=list((TARGET/'db/ministers').glob('ministers_'+tag+'.csv')) if tag else []
             ministers[tag]={line.split(';')[0] for source in candidates for line in read(source).splitlines() if line.split(';')[0].isdigit()}
         for a in getall(e,'action'):
             for c in getall(a,'command'):

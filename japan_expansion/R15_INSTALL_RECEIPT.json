@@ -1,10 +1,10 @@
 {
-  "version": "JX 1.1 ALPHA 2 R15.3",
+  "version": "JX 1.1 ALPHA 2 R15.4",
   "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
   "state": "installed-offline-validated",
-  "events": 3107,
+  "events": 3108,
   "modules": 43,
-  "loaded_english_matches": 7810,
+  "loaded_english_matches": 7829,
   "game_launched": false,
   "save_edits": false,
   "source_path": "C:\\Users\\Mohsin Dingankar\\Downloads\\Blood and Iron v1.1",
@@ -21,39 +21,57 @@
     "db\\units\\brigades\\b_03.txt": "51a0fa62cd55c8fa2b909f11ac6b34997b7d19ab10970d898d89523bd1a9da0c"
   },
   "fresh_offline_checks": {
-    "R15_3_COLD_AUDIT.json": {
-      "version": "JX 1.1 ALPHA 2 R15.3",
+    "R15_4_COLD_AUDIT.json": {
+      "version": "JX 1.1 ALPHA 2 R15.4",
       "passed": true,
-      "events": 3107,
+      "events": 3108,
       "registered_decisions": 128,
-      "native_gameplay_files_unchanged": 43,
-      "unit_files_unchanged": 104,
-      "original_event_ids_and_rewards_preserved": true,
-      "saves_unchanged": 2,
-      "original_fault_address": "0x694d2820",
-      "original_tooltip_bytes": 270,
-      "crash_signature_reproduced_offline": true,
-      "tooltips_checked": 56,
-      "largest_tooltip_bytes": 186,
-      "tooltip_budget": 224,
-      "raw_percent_in_owned_localisation": 0,
-      "loaded_english_matches": 7810,
-      "suites": [
-        {
-          "script": "tooltip_safety_review.py",
-          "passed": true,
-          "tail": "test_every_specialist_model_fits_with_margin (__main__.TooltipReview.test_every_specialist_model_fits_with_margin) ... ok\ntest_future_oversized_text_fails_instead_of_shipping (__main__.TooltipReview.test_future_oversized_text_fails_instead_of_shipping) ... ok\ntest_original_payload_matches_the_crash_instruction_address (__main__.TooltipReview.test_original_payload_matches_the_crash_instruction_address) ... ok\ntest_owned_narrative_has_no_raw_percent_or_colour_codes (__main__.TooltipReview.test_owned_narrative_has_no_raw_percent_or_colour_codes) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.042s\n\nOK\n"
-        },
-        {
-          "script": "PLAYER_COPY_review.py",
-          "passed": true,
-          "tail": "test_all_generated_english_and_ministers_are_clean (__main__.PlayerCopyReview.test_all_generated_english_and_ministers_are_clean) ... ok\ntest_army_mobile_and_naval_effects_are_explicit (__main__.PlayerCopyReview.test_army_mobile_and_naval_effects_are_explicit) ... ok\ntest_mechanics_fingerprint_and_idempotence (__main__.PlayerCopyReview.test_mechanics_fingerprint_and_idempotence) ... ok\ntest_no_development_terms_in_any_event_english (__main__.PlayerCopyReview.test_no_development_terms_in_any_event_english) ... ok\ntest_prewar_choice_bills_and_paid_worker_finish (__main__.PlayerCopyReview.test_prewar_choice_bills_and_paid_worker_finish) ... ok\ntest_selected_fuel_deliveries_do_not_request_payment_again (__main__.PlayerCopyReview.test_selected_fuel_deliveries_do_not_request_payment_again) ... ok\ntest_selected_regional_delivery_and_plain_equipment_conditions (__main__.PlayerCopyReview.test_selected_regional_delivery_and_plain_equipment_conditions) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.082s\n\nOK\n"
-        }
+      "modules": 43,
+      "original_ids_preserved": 3107,
+      "unchanged_unit_files": 106,
+      "inlined_authorisation_calls": 1,
+      "foreign_ai_authorisations": 4896,
+      "country_sequences": [
+        "china",
+        "india",
+        "philippines",
+        "malaya",
+        "brunei",
+        "sarawak",
+        "thailand",
+        "burma",
+        "australia",
+        "newzealand",
+        "persia",
+        "iraq",
+        "egypt",
+        "indonesia",
+        "vietnam",
+        "laos",
+        "cambodia"
       ],
+      "ai_global_watchers": 34,
+      "starter_reserves": 240,
+      "suites": {
+        "SEQUENCE": {
+          "passed": true,
+          "tests": 10
+        },
+        "PEACE": {
+          "passed": true,
+          "tests": 27
+        },
+        "TOOLTIP": {
+          "passed": true,
+          "tests": 4
+        },
+        "COPY": {
+          "passed": true,
+          "tests": 7
+        }
+      },
       "game_run": false,
-      "save_edits": false,
-      "source_spec_sha256": "8890e3217a30f21ddbf38b17a86482bdae02376b7764d815b8c01360ada6a2de",
-      "qualification": "Offline crash-signature and tooltip-size checks. No game launch. Does not claim every possible crash has been eliminated."
+      "qualification": "File-driven adversarial state tests and installed source parity; no engine launch or long-campaign guarantee."
     }
   },
   "qualification": "Source/event/model/localisation/art parity and fresh documented-command tests; no running-engine or long-campaign guarantee."

@@ -14,6 +14,17 @@ BY=simulate.BY_KEY
 
 
 class ColdWorld(simulate.World):
+    def action(self,key,index=0):
+        e=BY[key]
+        if e.country:
+            return super().action(key,index)
+        # R15.4 global occupation maintenance is evaluated by an AI country.
+        actor='MAN';a=e.actions[index]
+        if a.gate and not self.test(build.parse(build.resolve(a.gate)),actor):return False
+        for c in a.commands:self.command(build.parse(build.resolve(c)),actor)
+        self.received.append(key);self.history[str(e.id)]=self.day
+        return True
+
     def test(self,node,actor):
         results=[]
         for k,v in node:
@@ -197,7 +208,8 @@ class PeaceReview(unittest.TestCase):
     def test_cambodia_colonial_creation_needs_phnom_penh(self):
         w=ready();w.countries.discard('CMB');w.countries.add('FRA');w.groups['FRA']='Allies';w.addwar('JAP','FRA')
         w.owned[1400]='FRA';w.controlled[1400]='JAP';w.owned[1401]=w.controlled[1401]='FRA'
-        self.assertTrue(w.action('cambodia',1));w.advance(10)
+        # No reserved ports: the duplicate second puppet choice is retired.
+        self.assertTrue(w.action('cambodia',0));w.advance(10)
         self.assertEqual(w.masters.get('CMB'),'JAP');self.assertIn('JX_cambodia_SETTLED',w.flags)
         self.assertEqual(w.owned[1401],'FRA')
 

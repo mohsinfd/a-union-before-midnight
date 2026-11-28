@@ -1,0 +1,52 @@
+{
+  "version": "JX 1.1 ALPHA 2 R15.4",
+  "passed": true,
+  "events": 3108,
+  "registered_decisions": 128,
+  "modules": 43,
+  "original_ids_preserved": 3107,
+  "unchanged_unit_files": 106,
+  "inlined_authorisation_calls": 1,
+  "foreign_ai_authorisations": 4896,
+  "country_sequences": [
+    "china",
+    "india",
+    "philippines",
+    "malaya",
+    "brunei",
+    "sarawak",
+    "thailand",
+    "burma",
+    "australia",
+    "newzealand",
+    "persia",
+    "iraq",
+    "egypt",
+    "indonesia",
+    "vietnam",
+    "laos",
+    "cambodia"
+  ],
+  "ai_global_watchers": 34,
+  "starter_reserves": 240,
+  "suites": {
+    "SEQUENCE": {
+      "passed": true,
+      "tests": 10
+    },
+    "PEACE": {
+      "passed": true,
+      "tests": 27
+    },
+    "TOOLTIP": {
+      "passed": true,
+      "tests": 4
+    },
+    "COPY": {
+      "passed": true,
+      "tests": 7
+    }
+  },
+  "game_run": false,
+  "qualification": "File-driven adversarial state tests and installed source parity; no engine launch or long-campaign guarantee."
+}

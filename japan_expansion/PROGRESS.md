@@ -1,3 +1,7 @@
+# R15.4 country settlement repair
+
+Shared country releases now use one choice and one result. Per-province player callbacks removed; native AI_EVENT text restored. Puppet verification accepts the actual puppet relationship. Starter defenders use earmarked recruits. Separate April 17 continuation prepared; original untouched. Game not run.
+
 # R15.3 tooltip crash repair
 
 Crash address exactly matches bytes 256-259 of the old Mixed Brigade tooltip. Specialist text now has strict byte limits; owned percentage text is format-safe. Gameplay and save hashes are checked against R15.2. No game launch.

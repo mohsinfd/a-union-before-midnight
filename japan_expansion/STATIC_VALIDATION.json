@@ -1,8 +1,8 @@
 {
   "result": "PASS",
   "event_files": 147,
-  "all_event_blocks": 7369,
-  "new_event_blocks": 3107,
+  "all_event_blocks": 7370,
+  "new_event_blocks": 3108,
   "new_decisions": 128,
   "errors": [],
   "warnings": [],

@@ -360,6 +360,8 @@ def prepare_catalog():
     player_copy.apply()
     timer_reliability.apply()
     purchase_reliability.apply()
+    import settlement_reliability
+    settlement_reliability.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
@@ -382,6 +384,8 @@ def compiled_event(e):
     large=hidden and any(len(a.commands)>20 or len(a.gate)>3000 for a in e.actions)
     title='"AI_EVENT"' if large or getattr(e,'engine_hidden',False) else "JX_"+e.key+"_NAME"
     lines=[f"# {e.key}: {e.purpose}","event = {",f" id = {e.id}"," random = no",f" country = {e.country}"," save_date = yes",f" name = {title}"]
+    if not e.country:
+        lines.remove(" country = ")
     lines += [f" desc = JX_{e.key}_DESC"," style = 2",f' picture = "jx_{e.art}"']
     if e.persistent or e.triggered:
         lines.append(" persistent = yes")
@@ -421,7 +425,7 @@ def localisation():
         for i,a in enumerate(e.actions):
             if a.name:row("JX_"+e.key+"_A"+str(i),a.name)
     row("JX_1933_SCENARIO",f"Japan Rising 1933 - {VERSION}")
-    row('AI_EVENT','Military orders')
+    row('AI_EVENT','AI_EVENT')
     row("JX_GUARDS_0","Imperial Guards Field Division 1935")
     row("JX_GUARDS_1","Imperial Guards Field Division 1939")
     for trait,pid,position,name,desc,commands in japan_personnel.PERSONALITIES:

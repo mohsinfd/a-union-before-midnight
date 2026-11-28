@@ -1,0 +1,9 @@
+test_every_specialist_model_fits_with_margin (__main__.TooltipReview.test_every_specialist_model_fits_with_margin) ... ok
+test_future_oversized_text_fails_instead_of_shipping (__main__.TooltipReview.test_future_oversized_text_fails_instead_of_shipping) ... ok
+test_original_payload_matches_the_crash_instruction_address (__main__.TooltipReview.test_original_payload_matches_the_crash_instruction_address) ... ok
+test_owned_narrative_has_no_raw_percent_or_colour_codes (__main__.TooltipReview.test_owned_narrative_has_no_raw_percent_or_colour_codes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.118s
+
+OK

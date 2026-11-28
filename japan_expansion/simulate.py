@@ -172,7 +172,19 @@ class World:
         elif typ=="setflag":self.flags[which]=int(value or 1)
         elif typ=="clrflag":self.flags.pop(which,None)
         elif typ=="event":
-            key=BY_ID[which].key;self.sequence+=1
+            key=BY_ID[which].key
+            # Native contract: when=0 executes immediately for the explicit
+            # recipient. Generic events have no fixed country of their own.
+            # Older fixtures did not exercise this documented command form.
+            if not BY_KEY[key].country and int(get(n,'when',0))==0:
+                target=get(n,'where',actor)
+                if target=='-1':target=actor
+                if target not in self.countries:return
+                e=BY_KEY[key];previous=e.country;e.country=target
+                try:self.dispatch(key)
+                finally:e.country=previous
+                return
+            self.sequence+=1
             heapq.heappush(self.queue,(self.day+int(get(n,"when",0)),self.sequence,key))
         elif typ=="trigger":
             if which in BY_ID:self.dispatch(BY_ID[which].key)

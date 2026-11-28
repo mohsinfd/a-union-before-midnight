@@ -1,0 +1,15 @@
+test_brunei_and_sarawak_one_choice_one_result (__main__.SettlementReview.test_brunei_and_sarawak_one_choice_one_result) ... ok
+test_cancelled_or_completed_cached_choices_do_nothing (__main__.SettlementReview.test_cancelled_or_completed_cached_choices_do_nothing) ... ok
+test_double_click_does_not_queue_or_pay_twice (__main__.SettlementReview.test_double_click_does_not_queue_or_pay_twice) ... ok
+test_failed_creation_has_one_result_and_no_retry (__main__.SettlementReview.test_failed_creation_has_one_result_and_no_retry) ... ok
+test_global_maintenance_is_never_addressed_to_japan (__main__.SettlementReview.test_global_maintenance_is_never_addressed_to_japan) ... ok
+test_missing_redundant_access_does_not_fail_a_puppet (__main__.SettlementReview.test_missing_redundant_access_does_not_fail_a_puppet) ... ok
+test_neutral_still_needs_reciprocal_access (__main__.SettlementReview.test_neutral_still_needs_reciprocal_access) ... ok
+test_occupation_authority_is_refreshed_in_same_stream (__main__.SettlementReview.test_occupation_authority_is_refreshed_in_same_stream) ... ok
+test_sarawak_earmarked_defence_survives_empty_pool_once (__main__.SettlementReview.test_sarawak_earmarked_defence_survives_empty_pool_once) ... ok
+test_stale_capture_cannot_force_existing_country_out_of_war (__main__.SettlementReview.test_stale_capture_cannot_force_existing_country_out_of_war) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 11.806s
+
+OK
