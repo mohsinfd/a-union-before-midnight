@@ -15,7 +15,7 @@ class World(simulate.World):
     def test(self,node,actor):
         results=[]
         for k,v in node:
-            if k=='ai':results.append((actor=='JAP') if v=='no' else actor!='JAP')
+            if k=='ai':results.append((actor=='JAP') if v=='no' else (actor!='JAP') if v=='yes' else v!='JAP')
             else:results.append(super().test([(k,v)],actor))
         return all(results)
 
@@ -135,5 +135,36 @@ class SettlementReview(unittest.TestCase):
                     self.assertFalse(b.get(n,'type')=='trigger' and str(b.get(n,'which')) in {
                         str(x.id) for x in b.EVENTS if x.key.startswith('r14_authorise_')},e.key)
 
+
+
+class SustainmentReview(unittest.TestCase):
+    def test_puppet_stabilisation_is_finite(self):
+        class LocalWorld(World):
+            def test(self,node,actor):
+                return all(self.properties[actor,'dissent',None,None]>=float(v) if k=='dissent' else super(LocalWorld,self).test([(k,v)],actor) for k,v in node)
+        w=LocalWorld();w.countries.add('SAR');w.masters['SAR']='JAP'
+        w.resources['SAR']['supplies']=50;w.resources['SAR']['oil']=50
+        w.properties['SAR','dissent',None,None]=10
+        w.dispatch('r155_stable_SAR')
+        self.assertEqual(w.properties['SAR','dissent',None,None],2)
+        self.assertEqual(w.resources['SAR']['supplies'],1050)
+        before=copy.deepcopy(w.resources)
+        w.cached('r155_stable_SAR',0)
+        self.assertEqual(w.resources,before)
+    def test_axis_shipment_charges_japan_and_delivers_once(self):
+        w=World();before=copy.deepcopy(w.resources['GER']);oil=w.resources['JAP']['oil']=20000
+        self.assertTrue(w.action('r155_aid_GER',0))
+        self.assertEqual(w.resources['JAP']['oil'],oil-12000)
+        queue=copy.deepcopy(w.queue);w.cached('r155_aid_GER',0);self.assertEqual(w.queue,queue)
+        w.advance(1)
+        self.assertEqual(w.resources['GER']['oil'],before['oil']+10000)
+    def test_second_enemy_wave_has_a_finite_receipt(self):
+        w=World();w.year=1943;w.flags['JX_R155_READY_HAWAII']=1
+        w.flags['JX_R15_E_HAWAII_CLOSED']=1
+        w.dispatch('r155_second_hawaii')
+        self.assertIn('JX_R155_SECOND_HAWAII',w.flags)
+        self.assertNotIn('JX_R15_E_HAWAII_CLOSED',w.flags)
+        before=copy.deepcopy(w.flags);w.cached('r155_second_hawaii',0)
+        self.assertEqual(w.flags,before)
 
 if __name__=='__main__':unittest.main(verbosity=2)

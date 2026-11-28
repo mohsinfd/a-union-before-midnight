@@ -128,7 +128,7 @@ class World:
         return all(checks)
 
     def action(self,key,index=0):
-        e=BY_KEY[key];actor=e.country
+        e=BY_KEY[key];actor=e.country or "MAN"
         if actor not in self.countries:return False
         a=e.actions[index]
         if a.gate and not self.test(parse(resolve(a.gate)),actor):return False

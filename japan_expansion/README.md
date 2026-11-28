@@ -1,3 +1,7 @@
+# R15.5 sustainment and event reliability
+
+Load JAPAN_R15_5_CONTINUE.eug for the repaired current campaign. Details: R15_5_CHANGES.md.
+
 # Japan Rising - JX 1.1 ALPHA 2 R15.4
 
 Current release: **R15.4**. See [R15_4_CHANGES.md](R15_4_CHANGES.md) for country settlements, acknowledgement removal and the April 17 continuation repair. See [R15_3_CHANGES.md](R15_3_CHANGES.md) for the specialist tooltip crash repair; existing saves continue without migration. See [R15_2_CHANGES.md](R15_2_CHANGES.md) for the shared callback and paid-contract repair. The timing repair and February 1934 save recovery are described in [R15_1_CHANGES.md](R15_1_CHANGES.md). See [R15_README.md](R15_README.md) for enemy responses, recovery after naval losses and competing military preparations. R14.1 systems are preserved. See [R14_CHANGES.md](R14_CHANGES.md) for the complete cold-review repairs, tougher Chinese surrender, coalition-safe peace and postwar continuation. Start a new 1933 campaign. No game was run; source and installed checks do not certify long-campaign stability.

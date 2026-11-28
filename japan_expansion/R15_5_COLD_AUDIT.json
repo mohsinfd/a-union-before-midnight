@@ -1,0 +1,12 @@
+{
+  "version": "JX 1.1 ALPHA 2 R15.5",
+  "passed": true,
+  "events": 3137,
+  "registered_decisions": 130,
+  "retained_ids": 3108,
+  "technical_handlers_moved": 365,
+  "technical_calls_routed": 5275,
+  "unchanged_unit_files": 106,
+  "tests": 13,
+  "game_run": false
+}

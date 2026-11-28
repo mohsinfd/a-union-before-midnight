@@ -1,14 +1,14 @@
-# Japan Rising - R15.4
+# Japan Rising - R15.5
 
 A human-Japan campaign for **Darkest Hour 1.05.2 + Blood and Iron v1.1**, beginning in 1933. Historical diplomacy through Pearl Harbor leads into alternative Pacific, Indian Ocean, Chinese, Soviet and American campaigns through 1950.
 
 This is the **japan-rising** branch of `mohsinfd/a-union-before-midnight`. The India project remains on its existing branches; this branch contains the separate Japan mod.
 
-R15.4 repairs repeated country settlements and province-check acknowledgements. One country offer leads to one result; existing Japanese puppets are recognised, and starter-defence recruits are reserved for their promised units. The R15.3 tooltip repair is retained. See [the repair details](japan_expansion/R15_4_CHANGES.md).
+R15.5 improves puppet recovery, separates Army and Navy preparation capacity, preserves recovery opportunities after interrupted deliveries, adds paid Axis aid and finite second enemy reserves, and routes resource-free technical callbacks through AI recipients. See [the changes](japan_expansion/R15_5_CHANGES.md).
 
 ## Download and install
 
-Download the source ZIP from [Releases](https://github.com/mohsinfd/a-union-before-midnight/releases/tag/japan-rising-r15.4), or clone this branch:
+Download the source ZIP from [Releases](https://github.com/mohsinfd/a-union-before-midnight/releases/tag/japan-rising-r15.5), or clone this branch:
 
 ```powershell
 git clone --branch japan-rising --single-branch https://github.com/mohsinfd/a-union-before-midnight.git

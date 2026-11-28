@@ -33,7 +33,9 @@ audit=json.loads((project/'R14_COLD_AUDIT.json').read_text(encoding='utf-8'))
 catalogue=ast.parse((project/'catalog.py').read_text(encoding='utf-8'))
 version=next(ast.literal_eval(n.value) for n in catalogue.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='VERSION' for t in n.targets))
 assert audit['passed']
-if version.endswith('R15.4'):
+if version.endswith('R15.5'):
+    audit=json.loads((project/'R15_5_COLD_AUDIT.json').read_text(encoding='utf-8'))
+elif version.endswith('R15.4'):
     audit=json.loads((project/'R15_4_COLD_AUDIT.json').read_text(encoding='utf-8'))
 elif version.endswith('R15.3'):
     audit=json.loads((project/'R15_3_COLD_AUDIT.json').read_text(encoding='utf-8'))
@@ -44,8 +46,8 @@ elif version.endswith('R15.1'):
 assert audit['version']==version
 r15_audit=json.loads((project/'R15_COLD_AUDIT.json').read_text(encoding='utf-8'))
 assert r15_audit['passed']
-if not version.endswith(('R15.1','R15.2','R15.3','R15.4')):assert r15_audit['version']==version and r15_audit['events']==audit['events']
-if version.endswith(('R15.3','R15.4')):
+if not version.endswith(('R15.1','R15.2','R15.3','R15.4','R15.5')):assert r15_audit['version']==version and r15_audit['events']==audit['events']
+if version.endswith(('R15.3','R15.4','R15.5')):
     tooltip_rows=json.loads((project/'R15_3_TOOLTIPS.json').read_text(encoding='utf-8'))
     for entry in tooltip_rows:
         payload=(entry['description']+'\n'+entry['label']+'\0').encode('latin1')
