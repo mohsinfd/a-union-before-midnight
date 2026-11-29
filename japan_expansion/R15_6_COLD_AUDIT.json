@@ -1,0 +1,11 @@
+{
+  "version": "JX 1.1 ALPHA 2 R15.6",
+  "passed": true,
+  "events": 3140,
+  "registered_decisions": 130,
+  "retained_ids": 3137,
+  "tests": 18,
+  "unchanged_unit_files": 106,
+  "game_run": false,
+  "qualification": "Offline documented-command tests and installed checks; no engine execution."
+}

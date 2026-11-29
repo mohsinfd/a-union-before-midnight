@@ -1,10 +1,10 @@
 {
-  "version": "JX 1.1 ALPHA 2 R15.5",
+  "version": "JX 1.1 ALPHA 2 R15.6",
   "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
   "state": "installed-offline-validated",
-  "events": 3137,
+  "events": 3140,
   "modules": 43,
-  "loaded_english_matches": 7891,
+  "loaded_english_matches": 7902,
   "game_launched": false,
   "save_edits": false,
   "source_path": "C:\\Users\\Mohsin Dingankar\\Downloads\\Blood and Iron v1.1",
@@ -21,17 +21,16 @@
     "db\\units\\brigades\\b_03.txt": "51a0fa62cd55c8fa2b909f11ac6b34997b7d19ab10970d898d89523bd1a9da0c"
   },
   "fresh_offline_checks": {
-    "R15_5_COLD_AUDIT.json": {
-      "version": "JX 1.1 ALPHA 2 R15.5",
+    "R15_6_COLD_AUDIT.json": {
+      "version": "JX 1.1 ALPHA 2 R15.6",
       "passed": true,
-      "events": 3137,
+      "events": 3140,
       "registered_decisions": 130,
-      "retained_ids": 3108,
-      "technical_handlers_moved": 365,
-      "technical_calls_routed": 5275,
+      "retained_ids": 3137,
+      "tests": 18,
       "unchanged_unit_files": 106,
-      "tests": 13,
-      "game_run": false
+      "game_run": false,
+      "qualification": "Offline documented-command tests and installed checks; no engine execution."
     }
   },
   "qualification": "Source/event/model/localisation/art parity and fresh documented-command tests; no running-engine or long-campaign guarantee."

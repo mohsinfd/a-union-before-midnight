@@ -154,10 +154,10 @@ class SustainmentReview(unittest.TestCase):
     def test_axis_shipment_charges_japan_and_delivers_once(self):
         w=World();before=copy.deepcopy(w.resources['GER']);oil=w.resources['JAP']['oil']=20000
         self.assertTrue(w.action('r155_aid_GER',0))
-        self.assertEqual(w.resources['JAP']['oil'],oil-12000)
+        self.assertEqual(w.resources['JAP']['oil'],oil-6000)
         queue=copy.deepcopy(w.queue);w.cached('r155_aid_GER',0);self.assertEqual(w.queue,queue)
         w.advance(1)
-        self.assertEqual(w.resources['GER']['oil'],before['oil']+10000)
+        self.assertEqual(w.resources['GER']['oil'],before['oil']+5000)
     def test_second_enemy_wave_has_a_finite_receipt(self):
         w=World();w.year=1943;w.flags['JX_R155_READY_HAWAII']=1
         w.flags['JX_R15_E_HAWAII_CLOSED']=1

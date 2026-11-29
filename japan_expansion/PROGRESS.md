@@ -1,3 +1,7 @@
+# R15.6 OCK endgame repair
+
+India delayed handoff; attainable American terms; finite replacement/refining reserves; earlier paid fuel orders; lower Axis aid costs and OCK price credit. Original save preserved. Game not run.
+
 # R15.5 sustainment and callback routing
 
 Installed and verified without running the game. Load JAPAN_R15_5_CONTINUE.eug. See R15_5_CHANGES.md and R15_5_COLD_AUDIT.json.

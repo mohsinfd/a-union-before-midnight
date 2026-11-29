@@ -1,3 +1,7 @@
+# Japan Rising R15.6
+
+Current release: **R15.6**. Load **JAPAN_R15_6_OCK_CONTINUE.eug** for the repaired OCK campaign. See [R15_6_CHANGES.md](R15_6_CHANGES.md) for India, American terms, replacement reserves, fuel and aid prices.
+
 # R15.5 sustainment and event reliability
 
 Load JAPAN_R15_5_CONTINUE.eug for the repaired current campaign. Details: R15_5_CHANGES.md.

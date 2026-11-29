@@ -364,6 +364,8 @@ def prepare_catalog():
     settlement_reliability.apply()
     import campaign_sustainment
     campaign_sustainment.apply()
+    import endgame_repair
+    endgame_repair.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
