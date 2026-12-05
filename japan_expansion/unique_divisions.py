@@ -92,17 +92,20 @@ def models(unit):
                      'airdetectioncapability':native.num(m,'airdetectioncapability')+1}
         elif unit=='d_14':
             longest_range=max(longest_range,round(native.num(m,'range')*2.2))
-            strongest_naval_attack=max(strongest_naval_attack,round(native.num(m,'navalattack')*.4,2))
+            strongest_naval_attack=max(strongest_naval_attack,round(native.num(m,'navalattack')*.35,2))
             changes={'cost':round(native.num(m,'cost')*.9,2),'buildtime':round(native.num(m,'buildtime')*.9),
                      'range':longest_range,'surfacedetectioncapability':native.num(m,'surfacedetectioncapability')+5,
                      'navalattack':strongest_naval_attack,
                      'softattack':0,'hardattack':0,'fuelconsumption':round(native.num(m,'fuelconsumption')*.85,3)}
         elif unit=='d_15':
-            changes={'cost':round(native.num(m,'cost')*1.15,2),
-                     'buildtime':round(native.num(m,'buildtime')*1.10),
+            changes={'cost':round(native.num(m,'cost')*.85,2),'buildtime':round(native.num(m,'buildtime')*.85),
+                     'manpower':6,'softattack':round(native.num(m,'softattack')*.85,2),
+                     'hardattack':round(native.num(m,'hardattack')*.8,2),
                      'defaultorganisation':native.num(m,'defaultorganisation')+8,
-                     'morale':native.num(m,'morale')+8,
-                     'supplyconsumption':round(native.num(m,'supplyconsumption')*.9,3)}
+                     'morale':native.num(m,'morale')+8,'defensiveness':round(native.num(m,'defensiveness')*1.1,2),
+                     'toughness':round(native.num(m,'toughness')*1.05,2),
+                     'transportweight':round(native.num(m,'transportweight')*.65,2),
+                     'supplyconsumption':round(native.num(m,'supplyconsumption')*.7,3)}
         elif unit=='d_16':
             longest_range=max(longest_range,round(native.num(m,'range')*2))
             changes={'cost':round(native.num(m,'cost')*1.05,2),'buildtime':round(native.num(m,'buildtime')*.95),
@@ -110,8 +113,8 @@ def models(unit):
                      'maxspeed':round(native.num(m,'maxspeed')*.95),'fuelconsumption':round(native.num(m,'fuelconsumption')*1.1,3)}
         elif unit=='d_17':
             longest_range=max(longest_range,round(native.num(m,'range')*1.6))
-            strongest_naval_attack=max(strongest_naval_attack,round(native.num(m,'navalattack')*1.3,2))
-            changes={'cost':round(native.num(m,'cost')*.95,2),'buildtime':round(native.num(m,'buildtime')*.95),
+            strongest_naval_attack=max(strongest_naval_attack,round(native.num(m,'navalattack')*1.15,2))
+            changes={'cost':round(native.num(m,'cost')*1.05,2),'buildtime':native.num(m,'buildtime'),
                      'range':longest_range,'navalattack':strongest_naval_attack,
                      'airdefence':round(native.num(m,'airdefence')*1.3,2),
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*1.25,3),
@@ -145,7 +148,21 @@ def models(unit):
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*.55,3),
                      'supplyconsumption':round(native.num(m,'supplyconsumption')*.8,3),
                      'transportweight':round(native.num(m,'transportweight')*.6,2)}
-        if unit in {'d_20','d_21'}:m[:]=[(k,v) for k,v in m if k!='equipment']
+        elif unit=='d_22':
+            changes={'cost':round(native.num(m,'cost')*.9,2),'buildtime':native.num(m,'buildtime'),
+                     'range':round(native.num(m,'range')*1.25),'maxspeed':round(native.num(m,'maxspeed')*.85),
+                     'airattack':round(native.num(m,'airattack')*1.15,2),
+                     'airdefence':round(native.num(m,'airdefence')*1.25,2),
+                     'fuelconsumption':round(native.num(m,'fuelconsumption')*1.15,3)}
+        elif unit=='d_23':
+            changes={'cost':round(native.num(m,'cost')*.75,2),'buildtime':round(native.num(m,'buildtime')*.85),
+                     'manpower':6,'softattack':round(native.num(m,'softattack')*.8,2),
+                     'hardattack':round(native.num(m,'hardattack')*.7,2),
+                     'defensiveness':round(native.num(m,'defensiveness')*1.2,2),'toughness':round(native.num(m,'toughness')*1.1,2),
+                     'defaultorganisation':native.num(m,'defaultorganisation')+5,'morale':native.num(m,'morale')+5,
+                     'transportweight':round(native.num(m,'transportweight')*.65,2),
+                     'supplyconsumption':round(native.num(m,'supplyconsumption')*.7,3)}
+        if unit in {'d_15','d_20','d_21','d_23'}:m[:]=[(k,v) for k,v in m if k!='equipment']
         for key,value in changes.items(): _replace(m,key,value)
         out.append(m)
     return out
@@ -153,6 +170,8 @@ def models(unit):
 
 def _clone(command,base,unit):
     c=deepcopy(command); _replace(c,'which',unit)
+    if _get(c,'type')=='naval_attack' and unit in ('d_14','d_17'):
+        _replace(c,'value',f"{native.num(c,'value')*(.25 if unit=='d_14' else 1.1):g}")
     if _get(c,'type') in {'build_cost','build_time','manpower'} and _get(c,'where')=='relative':
         first=native.getall(_root(base),'model')[0]
         field={'build_cost':'cost','build_time':'buildtime','manpower':'manpower'}[_get(c,'type')]
@@ -193,12 +212,17 @@ def _model_commands(unit,index,assume_tech=False):
         native.parse(cmd('scrap_model',which=unit,value=i)) for i in range(index)]
 
 
+def research_gate(info,index):
+    tech=info['techpairs'][index][0];alternative=info.get('alt_techpairs',{}).get(index)
+    return ('OR = { technology = '+str(tech)+' technology = '+str(alternative)+' }') if alternative else 'technology = '+str(tech)
+
+
 def latest_model_conditions(unit):
     """Ascending (custom-model, year+research+no-newer-eligible predicate)."""
     info=CLASSES[unit]; rows=[]
     for tech,index in info['techpairs']:
-        gate=f'year = {info["years"][index]} technology = {tech}'
-        later=[f'AND = {{ year = {info["years"][i]} technology = {t} }}'
+        gate=f'year = {info["years"][index]} '+research_gate(info,index)
+        later=[f'AND = {{ year = {info["years"][i]} '+research_gate(info,i)+' }'
                for t,i in info['techpairs'] if i>index]
         if later:gate+=' NOT = { OR = { '+' '.join(later)+' } }'
         rows.append((index,gate))
@@ -213,7 +237,7 @@ def upgrade_event_specs():
         for tech,index in info['techpairs'][1:]:
             year=info['years'][index]
             if year>1950:continue  # Retain data/tech hook beyond campaign end.
-            gate=(_gate(unit)+f' year = {year} technology = {tech} '
+            gate=(_gate(unit)+f' year = {year} '+research_gate(info,index)+' '
                   f'NOT = {{ flag = JX_{_model_ledger(unit,index)} }}')
             commands=[serialise(_trigger(c,gate)) for c in _model_commands(unit,index)]
             commands.append(cond(gate,flag(_model_ledger(unit,index))))
@@ -227,11 +251,11 @@ def activation_commands(unit):
     from build import serialise
     info=CLASSES[unit]
     first=('country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE '
-           f'year = {info["year"]} technology = {info["tech"]} ')
+           f'year = {info["year"]} '+research_gate(info,0)+' ')
     new=first+' NOT = { flag = JX_'+active_flag(unit)+' }'
     commands=[cond(new,cmd('activate_unit_type',which=unit)),cond(new,flag(active_flag(unit)))]
     for tech,index in info['techpairs']:
-        gate=(_gate(unit)+f' year = {info["years"][index]} technology = {tech} '
+        gate=(_gate(unit)+f' year = {info["years"][index]} '+research_gate(info,index)+' '
               f'NOT = {{ flag = JX_{_model_ledger(unit,index)} }}')
         commands += [serialise(_trigger(c,gate)) for c in _model_commands(unit,index)]
         commands.append(cond(gate,flag(_model_ledger(unit,index))))
@@ -274,7 +298,7 @@ def localisation_rows():
     descriptions.update(tooltip_safety.DESCRIPTIONS)
     return [(key,value) for unit,info in CLASSES.items()
             for key,value in (('JX_'+unit+'_NAME',info['name']),('JX_'+unit+'_SHORT',info['short']),
-                              ('JX_'+unit+'_DESC',descriptions[unit]))]
+                              ('JX_'+unit+'_DESC',descriptions.get(unit,tooltip_safety.DESCRIPTIONS[unit])))]
 
 
 def install_personnel(target,read,write,parse,serialise):

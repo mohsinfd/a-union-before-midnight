@@ -9,8 +9,11 @@ LABELS={'defensiveness':'Defensive vulnerability','toughness':'Offensive vulnera
         'airdefence':'Air vulnerability','seadefence':'Naval vulnerability',
         'surfacedefence':'Ground vulnerability'}
 
-def export():
+def export(stem_name='R17_2_UNIT_STATS'):
  u.CLASSES.update(r17_campaign.NEW_CLASSES)
+ if b.VERSION.endswith('R18'):
+  import r18_campaign
+  u.CLASSES.update(r18_campaign.NEW_CLASSES)
  result=[]
  for attachment,registry in ((False,u.CLASSES),(True,a.ATTACHMENTS)):
   folder='brigades' if attachment else 'divisions'
@@ -25,13 +28,13 @@ def export():
    column=table[0].index(unit)
    terrain={r[0]:r[column] for r in table[1:] if r and len(r)>column and r[column] and not r[0].startswith('#')}
    result.append(dict(unit=unit,name=info['name'],base=info['base'],attachment=attachment,
-                      techs=info['techpairs'],models=rows,terrain_modifiers=terrain,
+                      techs=info['techpairs'],alternate_techs=info.get('alt_techpairs',{}),models=rows,terrain_modifiers=terrain,
                       attachments=list(info.get('compatible',b.getall(root,'allowed_brigades')))))
- assert sum(len(r['models']) for r in result)==51
- stem=b.HERE/'R17_2_UNIT_STATS'
+ assert sum(len(r['models']) for r in result)==(60 if b.VERSION.endswith('R18') else 51)
+ stem=b.HERE/stem_name
  stem.with_suffix('.json').write_text(json.dumps(result,indent=2)+'\n')
- lines=['# R17.2 installed specialist statistics','',
- 'All 51 models, extracted from the installed unit files. Lower defensive, offensive, air, ground and naval vulnerability is better. Attachment values add to the host unit. These are base templates before national bonuses, research, doctrines, experience or current strength. Speed is a game statistic, not an arrival forecast. Supply and oil consumption depend on activity.','']
+ lines=['# '+b.VERSION+' installed specialist statistics','',
+ 'All specialist models, extracted from the installed unit files. Lower defensive, offensive, air, ground and naval vulnerability is better. Attachment values add to the host unit. These are base templates before national bonuses, research, doctrines, experience or current strength. Speed is a game statistic, not an arrival forecast. Supply and oil consumption depend on activity.','']
  for record in result:
   lines += ['## '+record['name']+' ('+record['unit']+')','',
             'Ordinary counterpart: '+record['base']+'. Research gates: '+', '.join(str(t)+' → model '+str(i) for t,i in record['techs'])+'.','']

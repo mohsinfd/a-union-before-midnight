@@ -1,0 +1,23 @@
+[
+  {
+    "key": "r18_snlf",
+    "path": "art/r18_snlf.png",
+    "sha256": "1efd0f9807d22c4817b26a748d1776dd3c16f6d2aad63b2b364395ca5555e905",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: historical-scene. Original unit-card artwork for a WWII grand strategy game, Japanese Special Naval Landing Force assault group, 1937-1943. Wide landscape military-history oil painting. Compact group of naval infantry in credible khaki WWII Japanese field uniforms and steel helmets landing from a wooden Daihatsu landing craft onto a coral island beach, light machine gun team and a small infantry gun being unloaded. Determined purposeful troops, no atrocities, no modern equipment, no flags or text. Strong readable central silhouettes, muted sand olive and blue-grey palette, excellent detail but legible at 192x104 pixels. Central group with generous background margins for a wide 400x116 event crop. Full-bleed painting, no black bands, no border, no lettering or watermark."
+  },
+  {
+    "key": "r18_night",
+    "path": "art/r18_night.png",
+    "sha256": "affff8a33760331d42563c1fdcafd563494488d2fc2c0a3978fe80d69d977b7b",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: historical-scene. Original WWII grand-strategy unit-card artwork: Japanese Nakajima J1N1-S Gekko twin-engine night fighter, 1943, dark green camouflage, twin radial propeller engines, long sleek fuselage and single vertical tail. Three-quarter side view clearly showing both engines as it climbs above moonlit clouds toward distant bomber silhouettes. Gunfire absent, dramatic moonlight outlines the whole aircraft; subdued blue-grey night scene bright enough to remain readable at tiny 192x104 size, not a black silhouette on a black background. Realistic military-history oil painting, no jets, no modern radar dishes, no modern equipment. Aircraft central with generous margins for a wide 400x116 crop. Full bleed, no text, lettering, watermark or border."
+  },
+  {
+    "key": "r18_kaibokan",
+    "path": "art/r18_kaibokan.png",
+    "sha256": "e37b472559850a1e6cc9e2ab5d73c2200d87fcfb27e0e23134bc14f3f3519647",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: historical-scene. Original WWII grand strategy event artwork, Japanese Kaibokan coastal escort protecting merchant tankers and freighters, 1943 Pacific. Wide panoramic military-history oil painting. Primary subject a small credible Japanese Type C escort ship: short low grey hull, single funnel, modest open gun mounts and depth-charge racks, visibly smaller and slower than a fleet destroyer, no missile systems. Three-quarter side view in choppy blue-grey sea beside two merchant cargo ships and a tanker under soft morning light. Emphasize practical convoy protection and civilian shipping. Clear central escort silhouette readable at 192x104 pixels, enough horizontal background for 400x116 event crop, entire small escort visible. Muted realistic vintage palette. Full bleed, no black bands, no borders, no flags with text, no captions or watermark."
+  }
+]

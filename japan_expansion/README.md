@@ -1,3 +1,7 @@
+# R18 - Airborne raids, island assaults and convoy protection
+
+See R18_SPEC.md and R18_CHANGES.md. A new 1933 campaign is recommended. Transport balance changes apply to all countries within Japan Rising; the donor and other installed mods are not edited.
+
 # R17.2 - Vulnerability direction corrected
 
 All 51 active specialist model entries reviewed. See R17_2_CHANGES.md and R17_2_VULNERABILITY_AUDIT.json. Prices, unlocks and first issues are preserved.

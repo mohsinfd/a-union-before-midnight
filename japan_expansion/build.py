@@ -374,6 +374,8 @@ def prepare_catalog():
     background_events.apply()
     import r17_campaign
     r17_campaign.apply()
+    import r18_campaign
+    r18_campaign.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
@@ -755,12 +757,14 @@ def graphics(teams):
         ImageOps.fit(im,icon_size,method=Image.Resampling.LANCZOS).save(TARGET/"gfx/interface/models"/f"JAP_model_41_{model}.bmp")
 
 
-def compile_mod(digest,china_cores):
+def compile_mod(digest,china_cores,isolated=False):
     # Do not replace files under a running player session. This is an inventory
     # query only; it never launches or closes the game.
     processes=subprocess.run(['tasklist.exe','/FI','IMAGENAME eq Darkest Hour.exe','/FO','CSV','/NH'],capture_output=True,text=True)
     if processes.returncode:raise RuntimeError('Cannot verify whether Darkest Hour is open; installation was not changed.')
-    if any(line.lower().startswith('"darkest hour.exe"') for line in processes.stdout.splitlines()):
+    if isolated and not TARGET.resolve().is_relative_to((HERE.parent/'.staging').resolve()):
+        raise RuntimeError('Isolated builds must stay inside the workspace staging folder.')
+    if not isolated and any(line.lower().startswith('"darkest hour.exe"') for line in processes.stdout.splitlines()):
         raise RuntimeError('Darkest Hour is open. Source changes are ready, but installation is deferred until it is closed.')
     install_sources()
     # A partial installation must never retain the previous launchable receipt.
@@ -785,9 +789,11 @@ def compile_mod(digest,china_cores):
     graphics(teams)
     japan_personnel.graphics(TARGET,HERE/'art')
     specialist_units.install(SOURCE,TARGET,write,serialise)
+    import global_unit_balance
+    global_unit_balance.install(TARGET,read,write,parse,serialise)
     unique_divisions.install(SOURCE,TARGET,read,write,parse,serialise)
     japan_personnel.apply_roster(SOURCE,TARGET,read,write,parse,serialise)
-    import r17_campaign
+    import r17_campaign,r18_campaign
     r17_campaign.install_personnel(SOURCE,TARGET,read,write,parse,serialise)
     force_value.apply_personnel(TARGET,read,write,parse,serialise)
     force_delivery_audit.apply_personnel(TARGET,read,write,parse,serialise)
@@ -795,6 +801,7 @@ def compile_mod(digest,china_cores):
     unique_attachments.install(SOURCE,TARGET,read,write,parse,serialise)
     minister_integrity.apply_personnel(TARGET,read,write,parse,serialise)
     unique_art.install_cards(TARGET,HERE,unique_divisions.CLASSES,{})
+    r18_campaign.install(TARGET,read,write,parse,serialise)
     docs=TARGET/"Japan Rising Documentation";docs.mkdir(exist_ok=True)
     for name in ("EVENT_SPEC.md","events.json","README.md","SPECIALIST_REVIEW.md","R9_CHANGE_REGISTER.json",
                  "READINESS_ASSESSMENT.md","CONSTRUCTION_BALANCE.md","ENDURANCE_AUDIT.md","ENDURANCE_AUDIT.json",
@@ -816,7 +823,7 @@ def compile_mod(digest,china_cores):
                  "R15_README.md","R15_ENEMY.md","R15_RECOVERY.md","R15_STRATEGY.md"):
         shutil.copy2(HERE/name,docs/name)
     shutil.copy2(WORKSPACE/"JAPAN_EXPANSION_SPEC.md",docs/"DESIGN_AND_AUDIT.md")
-    if VERSION.endswith(("R16","R16.1","R17","R17.1","R17.2")):
+    if VERSION.endswith(("R16","R16.1","R17","R17.1","R17.2","R18")):
         import r16_foundation
         r16_foundation.install(TARGET,read,write,SOURCE)
     manifest={"version":VERSION,"mod_name":MOD_NAME,"source":str(SOURCE),"target":str(TARGET),"state":"built-awaiting-validation","spec_sha256":digest,"events":len(EVENTS),"decisions":sum(e.decision for e in EVENTS),"patches":PATCHES,"art":list(ART_INPUTS),"excluded":"All Indian overhaul/terrain/compact code and installed Indian team overrides"}

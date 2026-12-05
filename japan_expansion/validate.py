@@ -59,6 +59,9 @@ def run():
     allowed_commands={
         "setflag","clrflag","local_setflag","local_clrflag","event","trigger","money","supplies","oilpool",
         "manpowerpool","construct","build_time","build_cost","industrial_modifier","tc_mod","attrition_mod",
+        # Shipped event commands.txt documents escort activation, positive
+        # construction-time bonuses and additive convoy-defence efficiency.
+        "allow_convoy_escorts","convoy_prod_mod","convoy_def_eff",
         "gain_tech","max_organization","morale","transport_pool","escort_pool","build_division","add_corps",
         "add_division","add_brigade","activate_unit_type","deactivate_unit_type","activate_division","lock_division","unlock_division","remove_units","new_model","add_prov_resource","range","fuel_consumption",
         "dissent","leave_alliance","peace","end_puppet","country","make_puppet","independence","access",
