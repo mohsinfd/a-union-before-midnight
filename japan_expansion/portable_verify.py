@@ -37,7 +37,7 @@ def verify():
                 with Image.open(path) as picture:assert picture.size==(192,104)
     with Image.open(target/'gfx/map/hoi_counter_strip.bmp') as image:assert image.size==((53+len(d.CLASSES))*32,34)
     reports={}
-    audit_names=(('R18_COLD_AUDIT.json',) if b.VERSION.endswith('R18') else ('R17_COLD_AUDIT.json',) if b.VERSION.endswith(('R17','R17.1','R17.2')) else ('R16_COLD_AUDIT.json',) if b.VERSION.endswith(('R16','R16.1')) else ('R15_7_COLD_AUDIT.json',) if b.VERSION.endswith('R15.7') else ('R15_6_COLD_AUDIT.json',) if b.VERSION.endswith('R15.6') else ('R15_5_COLD_AUDIT.json',) if b.VERSION.endswith('R15.5') else ('R15_4_COLD_AUDIT.json',) if b.VERSION.endswith('R15.4') else ('R15_3_COLD_AUDIT.json',) if b.VERSION.endswith('R15.3') else ('R15_2_COLD_AUDIT.json',) if b.VERSION.endswith('R15.2') else ('R15_1_COLD_AUDIT.json',) if b.VERSION.endswith('R15.1') else
+    audit_names=(('R19_COLD_AUDIT.json',) if b.VERSION.endswith('R19') else ('R18_COLD_AUDIT.json',) if b.VERSION.endswith('R18') else ('R17_COLD_AUDIT.json',) if b.VERSION.endswith(('R17','R17.1','R17.2')) else ('R16_COLD_AUDIT.json',) if b.VERSION.endswith(('R16','R16.1')) else ('R15_7_COLD_AUDIT.json',) if b.VERSION.endswith('R15.7') else ('R15_6_COLD_AUDIT.json',) if b.VERSION.endswith('R15.6') else ('R15_5_COLD_AUDIT.json',) if b.VERSION.endswith('R15.5') else ('R15_4_COLD_AUDIT.json',) if b.VERSION.endswith('R15.4') else ('R15_3_COLD_AUDIT.json',) if b.VERSION.endswith('R15.3') else ('R15_2_COLD_AUDIT.json',) if b.VERSION.endswith('R15.2') else ('R15_1_COLD_AUDIT.json',) if b.VERSION.endswith('R15.1') else
                  ('UNIQUE_UNIT_COLD_AUDIT.json','ENEMY_TRANSPORT_AI_AUDIT.json','R14_COLD_AUDIT.json','R15_COLD_AUDIT.json'))
     for filename in audit_names:
         report=json.loads((b.HERE/filename).read_text());assert report['passed'],filename
@@ -52,6 +52,9 @@ def verify():
                      'R15_README.md','R15_ENEMY.md','R15_RECOVERY.md','R15_STRATEGY.md',
                      'R15_COLD_AUDIT.json','R15_COST_AUDIT.json','R15_COST_AUDIT.md'):
         shutil.copy2(b.HERE/filename,docs/filename)
+    if b.VERSION.endswith('R19'):
+        for filename in ('R19_COLD_AUDIT.json','R19_AI_AUDIT.json','R19_CHANGES.md','R19_UNIT_STATS.md','R19_UNIT_STATS.json','R19_SPEC.md'):
+            shutil.copy2(b.HERE/filename,docs/filename)
     if b.VERSION.endswith('R18'):
         for filename in ('R18_COLD_AUDIT.json','R18_CHANGES.md','R18_UNIT_STATS.md','R18_UNIT_STATS.json','R18_GLOBAL_BALANCE_AUDIT.json','R18_ART_MANIFEST.json','R18_SPEC.md','R18_CONSTRUCTION_AUDIT.json','R18_CONSTRUCTION_AUDIT.md'):
             shutil.copy2(b.HERE/filename,docs/filename)

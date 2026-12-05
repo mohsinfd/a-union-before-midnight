@@ -31,6 +31,8 @@ def main():
         stages=(('run_r17.py',['--install','--portable']),('R17_CONSTRUCTION_review.py',[]))
     if VERSION.endswith('R18'):
         stages=(('run_r18.py',['--install','--portable']),)
+    if VERSION.endswith('R19'):
+        stages=(('run_r19.py',['--install','--portable']),)
     for script,tail in stages:
         print('Running '+script+' '+' '.join(tail),flush=True)
         subprocess.run([sys.executable,str(HERE/script),*tail],cwd=HERE,check=True)

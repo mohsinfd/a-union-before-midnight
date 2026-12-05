@@ -1,3 +1,7 @@
+# R19 - Axis endurance and regional defence
+
+See R19_CHANGES.md and R19_AI_AUDIT.json. Preserves R18 Japanese units; updates Axis AI switching, logistics and regional priorities. Start a new 1933 campaign.
+
 # R18 - Airborne raids, island assaults and convoy protection
 
 See R18_SPEC.md and R18_CHANGES.md. A new 1933 campaign is recommended. Transport balance changes apply to all countries within Japan Rising; the donor and other installed mods are not edited.

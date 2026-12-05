@@ -18,3 +18,6 @@ dist/
 .env
 Thumbs.db
 desktop.ini
+
+# Private local evidence, logs and save hashes
+*.local.*

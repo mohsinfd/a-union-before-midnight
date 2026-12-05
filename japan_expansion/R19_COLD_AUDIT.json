@@ -1,0 +1,18 @@
+{
+  "version": "JX 1.1 ALPHA 2 R19",
+  "passed": true,
+  "tests": 61,
+  "events": 3222,
+  "registered_decisions": 131,
+  "retained_ids": 3213,
+  "specialist_models": 60,
+  "game_run": false,
+  "installed": true,
+  "qualification": "Offline command-contract tests; not engine or long-campaign validation.",
+  "axis_profiles": 85,
+  "ordinary_models_reviewed": 584,
+  "global_changed_models": 7,
+  "stage_validated": false,
+  "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
+  "construction_scenarios": 77
+}

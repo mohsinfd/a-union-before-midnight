@@ -1,0 +1,40 @@
+{
+  "version": "JX 1.1 ALPHA 2 R19",
+  "passed": true,
+  "game_run": false,
+  "reviews": [
+    {
+      "scope": "German deployment and seasonal policy",
+      "result": "No confirmed release blocker",
+      "checks": [
+        "US-war spring switch",
+        "Recurring seasons",
+        "Main and partial profile limits",
+        "Limited Finnish support and recall"
+      ],
+      "remaining": "Legacy invasion staging may contribute to concentrations at Kiel; cold inspection cannot establish that cause. Invasions were retained to permit Norway recovery."
+    },
+    {
+      "scope": "Italy, Finland and Norway",
+      "result": "No confirmed release blocker",
+      "checks": [
+        "Original four northern formations, two corps and leaders 49/691",
+        "Mixed Finnish/German control and safe fallbacks",
+        "No deployment when every site is hostile",
+        "British fronts recognised in Greece",
+        "Finnish reinforcement and regional ignore lists"
+      ]
+    },
+    {
+      "scope": "Release integrity",
+      "result": "No confirmed release blocker",
+      "checks": [
+        "All 3213 R18 IDs retained",
+        "Portable installer routing",
+        "Japanese unit events preserved",
+        "Private artifact exclusion"
+      ]
+    }
+  ],
+  "limits": "Independent source/installed-file reviews, not live AI or long-campaign playtests."
+}

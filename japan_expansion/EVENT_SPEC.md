@@ -1,8 +1,8 @@
-# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R18
+# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R19
 
 This catalogue is compiled into the installed event files. It lists every event, including technical receivers, cooldowns and verification. IDs and conditions below are generated from the same objects used by the build.
 
-Total: 3213 events; 131 actionable decision entries. Counts include alternative paths and technical follow-ups; a campaign does not display them all.
+Total: 3222 events; 131 actionable decision entries. Counts include alternative paths and technical follow-ups; a campaign does not display them all.
 
 ## Cascade rules
 
@@ -3228,10 +3228,19 @@ Total: 3213 events; 131 actionable decision entries. Counts include alternative 
 | 28603211 | r18_kaibokan_2 | JAP | navy | automatic |  |
 | 28603212 | r18_kaibokan_3 | JAP | navy | automatic |  |
 | 28603213 | r18_research_guide | JAP | preparation | automatic |  |
+| 28603214 | r19_refinery_order | GER | r19_axis | automatic | r19_refinery_finish (28603215) |
+| 28603215 | r19_refinery_finish | GER | r19_axis | receiver |  |
+| 28603216 | r19_refinery2_order | GER | r19_axis | automatic | r19_refinery2_finish (28603217) |
+| 28603217 | r19_refinery2_finish | GER | r19_axis | receiver |  |
+| 28603218 | r19_recruiting | GER | r19_axis | automatic |  |
+| 28603219 | r19_recruiting_end | GER | r19_axis | automatic |  |
+| 28603220 | r19_ger_summer | GER | r19_axis | automatic |  |
+| 28603221 | r19_ger_winter | GER | r19_axis | automatic |  |
+| 28603222 | r19_ita_shipping | ITA | r19_axis | automatic |  |
 
 ## Exact events, gates and actions
 
-### 28600001: Japan Rising - JX 1.1 ALPHA 2 R18
+### 28600001: Japan Rising - JX 1.1 ALPHA 2 R19
 
 Country: JAP. Module: opening. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
@@ -55348,7 +55357,7 @@ event = {
 
 ### 28600557: Equipment reaches Finland
 
-Country: FIN. Module: axis. Earliest year: 1941. Triggered receiver: False. Persistent: False.
+Country: FIN. Module: axis. Earliest year: 1939. Triggered receiver: False. Persistent: False.
 
 Technical follow-up; it can appear in a human campaign and has localised text.
 
@@ -55363,8 +55372,8 @@ event = {
  desc = JX_finland_support_DESC
  style = 2
  picture = "jx_naval"
- trigger = { ai = yes flag = JX_ACTIVE war = { country = FIN country = SOV } war = { country = GER country = SOV } }
- date = { day = 0 month = january year = 1941 }
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = FIN country = SOV } }
+ date = { day = 0 month = january year = 1939 }
  offset = 7
  deathdate = { day = 29 month = december year = 1950 }
  action = {
@@ -55372,7 +55381,7 @@ event = {
   ai_chance = 0
   command = { type = supplies value = 1500 }
   command = { type = manpowerpool value = 35 }
-  command = { type = frozen_defense which = land value = 5 }
+  command = { type = frozen_defense which = land value = -5 }
  }
 }
 ```
@@ -175833,7 +175842,7 @@ event = {
  desc = JX_ita_recover_b1_DESC
  style = 2
  picture = "jx_army"
- trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } NOT = { flag = JX_ITA_RECOVERY_B1 } OR = { NOT = { oil = 500 } NOT = { army = { country = ITA size = 30 } } AND = { NOT = { control = { province = 750 data = ITA } control = { province = 761 data = ITA } control = { province = 765 data = ITA } } } } }
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } NOT = { flag = JX_ITA_RECOVERY_B1 } }
  date = { day = 0 month = january year = 1940 }
  offset = 7
  deathdate = { day = 29 month = december year = 1950 }
@@ -175866,7 +175875,7 @@ event = {
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } NOT = { flag = JX_ITA_RECOVERY_B1 } OR = { NOT = { oil = 500 } NOT = { army = { country = ITA size = 30 } } AND = { NOT = { control = { province = 750 data = ITA } control = { province = 761 data = ITA } control = { province = 765 data = ITA } } } } }
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } NOT = { flag = JX_ITA_RECOVERY_B1 } }
   command = { type = setflag which = JX_ITA_RECOVERY_B1 }
   command = { type = oilpool value = 4000 }
   command = { type = supplies value = 4000 }
@@ -525839,6 +525848,348 @@ event = {
   command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE NOT = { flag = JX_R18_RESEARCH_GUIDE } } type = setflag which = JX_R14_EXEC_1399 }
   command = { trigger = { flag = JX_R14_EXEC_1399 } type = setflag which = JX_R18_RESEARCH_GUIDE }
   command = { type = clrflag which = JX_R14_EXEC_1399 }
+ }
+}
+```
+
+### 28603214: Military preparations
+
+Country: GER. Module: r19_axis. Earliest year: 1940. Triggered receiver: False. Persistent: False.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_refinery_order:
+event = {
+ id = 28603214
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_refinery_order_DESC
+ style = 2
+ picture = "jx_naval"
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = ENG } control = { province = 163 data = GER } energy = 5000 supplies = 1200 money = 75 NOT = { flag = JX_R19_REFINERY_ORDERED } }
+ date = { day = 0 month = january year = 1940 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = ENG } control = { province = 163 data = GER } energy = 5000 supplies = 1200 money = 75 NOT = { flag = JX_R19_REFINERY_ORDERED } }
+  command = { trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = ENG } control = { province = 163 data = GER } energy = 5000 supplies = 1200 money = 75 NOT = { flag = JX_R19_REFINERY_ORDERED } } type = setflag which = JX_R14_EXEC_1400 }
+  command = { trigger = { flag = JX_R14_EXEC_1400 } type = energypool value = -5000 }
+  command = { trigger = { flag = JX_R14_EXEC_1400 } type = supplies value = -1200 }
+  command = { trigger = { flag = JX_R14_EXEC_1400 } type = money value = -75 }
+  command = { trigger = { flag = JX_R14_EXEC_1400 } type = setflag which = JX_R19_REFINERY_ORDERED }
+  command = { trigger = { flag = JX_R14_EXEC_1400 } type = event which = 28603215 where = GER when = 180 }
+  command = { type = clrflag which = JX_R14_EXEC_1400 }
+ }
+}
+```
+
+### 28603215: Synthetic fuel plants open
+
+Country: GER. Module: r19_axis. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_refinery_finish:
+event = {
+ id = 28603215
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_refinery_finish_DESC
+ style = 2
+ picture = "jx_naval"
+ persistent = yes
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { flag = JX_R19_REFINERY_ORDERED NOT = { flag = JX_R19_REFINERY_FINISHED } control = { province = 163 data = GER } }
+  command = { trigger = { flag = JX_R19_REFINERY_ORDERED NOT = { flag = JX_R19_REFINERY_FINISHED } control = { province = 163 data = GER } } type = setflag which = JX_R14_EXEC_1401 }
+  command = { trigger = { flag = JX_R14_EXEC_1401 } type = free_oil value = 20 }
+  command = { trigger = { flag = JX_R14_EXEC_1401 } type = free_energy value = -60 }
+  command = { trigger = { flag = JX_R14_EXEC_1401 } type = setflag which = JX_R19_REFINERY_READY }
+  command = { trigger = { flag = JX_R14_EXEC_1401 } type = setflag which = JX_R19_REFINERY_FINISHED }
+  command = { type = clrflag which = JX_R14_EXEC_1401 }
+ }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { flag = JX_R19_REFINERY_ORDERED NOT = { flag = JX_R19_REFINERY_FINISHED control = { province = 163 data = GER } } }
+  command = { trigger = { flag = JX_R19_REFINERY_ORDERED NOT = { flag = JX_R19_REFINERY_FINISHED control = { province = 163 data = GER } } } type = setflag which = JX_R14_EXEC_1402 }
+  command = { trigger = { flag = JX_R14_EXEC_1402 } type = energypool value = 2500 }
+  command = { trigger = { flag = JX_R14_EXEC_1402 } type = supplies value = 600 }
+  command = { trigger = { flag = JX_R14_EXEC_1402 } type = money value = 75 }
+  command = { trigger = { flag = JX_R14_EXEC_1402 } type = setflag which = JX_R19_REFINERY_FINISHED }
+  command = { type = clrflag which = JX_R14_EXEC_1402 }
+ }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { flag = JX_R19_REFINERY_FINISHED }
+  command = { }
+ }
+}
+```
+
+### 28603216: Military preparations
+
+Country: GER. Module: r19_axis. Earliest year: 1942. Triggered receiver: False. Persistent: False.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_refinery2_order:
+event = {
+ id = 28603216
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_refinery2_order_DESC
+ style = 2
+ picture = "jx_naval"
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } year = 1942 flag = JX_R19_REFINERY_READY control = { province = 163 data = GER } energy = 6000 supplies = 1500 money = 100 NOT = { oil = 2000 flag = JX_R19_REFINERY2_ORDERED } }
+ date = { day = 0 month = january year = 1942 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } year = 1942 flag = JX_R19_REFINERY_READY control = { province = 163 data = GER } energy = 6000 supplies = 1500 money = 100 NOT = { oil = 2000 flag = JX_R19_REFINERY2_ORDERED } }
+  command = { trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } year = 1942 flag = JX_R19_REFINERY_READY control = { province = 163 data = GER } energy = 6000 supplies = 1500 money = 100 NOT = { oil = 2000 flag = JX_R19_REFINERY2_ORDERED } } type = setflag which = JX_R14_EXEC_1403 }
+  command = { trigger = { flag = JX_R14_EXEC_1403 } type = energypool value = -6000 }
+  command = { trigger = { flag = JX_R14_EXEC_1403 } type = supplies value = -1500 }
+  command = { trigger = { flag = JX_R14_EXEC_1403 } type = money value = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1403 } type = setflag which = JX_R19_REFINERY2_ORDERED }
+  command = { trigger = { flag = JX_R14_EXEC_1403 } type = event which = 28603217 where = GER when = 180 }
+  command = { type = clrflag which = JX_R14_EXEC_1403 }
+ }
+}
+```
+
+### 28603217: Additional synthetic fuel plants open
+
+Country: GER. Module: r19_axis. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_refinery2_finish:
+event = {
+ id = 28603217
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_refinery2_finish_DESC
+ style = 2
+ picture = "jx_naval"
+ persistent = yes
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { flag = JX_R19_REFINERY2_ORDERED NOT = { flag = JX_R19_REFINERY2_FINISHED } control = { province = 163 data = GER } }
+  command = { trigger = { flag = JX_R19_REFINERY2_ORDERED NOT = { flag = JX_R19_REFINERY2_FINISHED } control = { province = 163 data = GER } } type = setflag which = JX_R14_EXEC_1404 }
+  command = { trigger = { flag = JX_R14_EXEC_1404 } type = free_oil value = 20 }
+  command = { trigger = { flag = JX_R14_EXEC_1404 } type = free_energy value = -60 }
+  command = { trigger = { flag = JX_R14_EXEC_1404 } type = setflag which = JX_R19_REFINERY2_FINISHED }
+  command = { type = clrflag which = JX_R14_EXEC_1404 }
+ }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { flag = JX_R19_REFINERY2_ORDERED NOT = { flag = JX_R19_REFINERY2_FINISHED control = { province = 163 data = GER } } }
+  command = { trigger = { flag = JX_R19_REFINERY2_ORDERED NOT = { flag = JX_R19_REFINERY2_FINISHED control = { province = 163 data = GER } } } type = setflag which = JX_R14_EXEC_1405 }
+  command = { trigger = { flag = JX_R14_EXEC_1405 } type = energypool value = 3000 }
+  command = { trigger = { flag = JX_R14_EXEC_1405 } type = supplies value = 750 }
+  command = { trigger = { flag = JX_R14_EXEC_1405 } type = money value = 100 }
+  command = { trigger = { flag = JX_R14_EXEC_1405 } type = setflag which = JX_R19_REFINERY2_FINISHED }
+  command = { type = clrflag which = JX_R14_EXEC_1405 }
+ }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { flag = JX_R19_REFINERY2_FINISHED }
+  command = { }
+ }
+}
+```
+
+### 28603218: Military preparations
+
+Country: GER. Module: r19_axis. Earliest year: 1941. Triggered receiver: False. Persistent: False.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_recruiting:
+event = {
+ id = 28603218
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_recruiting_DESC
+ style = 2
+ picture = "jx_naval"
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } NOT = { flag = JX_R19_RECRUIT_ACTIVE flag = JX_R19_RECRUIT_ENDED } NOT = { year = 1945 } }
+ date = { day = 0 month = january year = 1941 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } NOT = { flag = JX_R19_RECRUIT_ACTIVE flag = JX_R19_RECRUIT_ENDED } NOT = { year = 1945 } }
+  command = { trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } NOT = { flag = JX_R19_RECRUIT_ACTIVE flag = JX_R19_RECRUIT_ENDED } NOT = { year = 1945 } } type = setflag which = JX_R14_EXEC_1406 }
+  command = { trigger = { flag = JX_R14_EXEC_1406 } type = free_manpower value = 0.35 }
+  command = { trigger = { flag = JX_R14_EXEC_1406 } type = setflag which = JX_R19_RECRUIT_ACTIVE }
+  command = { type = clrflag which = JX_R14_EXEC_1406 }
+ }
+}
+```
+
+### 28603219: Military preparations
+
+Country: GER. Module: r19_axis. Earliest year: 1941. Triggered receiver: False. Persistent: False.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_recruiting_end:
+event = {
+ id = 28603219
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_recruiting_end_DESC
+ style = 2
+ picture = "jx_naval"
+ trigger = { ai = yes flag = JX_R19_RECRUIT_ACTIVE OR = { NOT = { war = { country = GER country = SOV } } year = 1945 } }
+ date = { day = 0 month = january year = 1941 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_R19_RECRUIT_ACTIVE OR = { NOT = { war = { country = GER country = SOV } } year = 1945 } }
+  command = { trigger = { ai = yes flag = JX_R19_RECRUIT_ACTIVE OR = { NOT = { war = { country = GER country = SOV } } year = 1945 } } type = setflag which = JX_R14_EXEC_1407 }
+  command = { trigger = { flag = JX_R14_EXEC_1407 } type = free_manpower value = -0.35 }
+  command = { trigger = { flag = JX_R14_EXEC_1407 } type = clrflag which = JX_R19_RECRUIT_ACTIVE }
+  command = { trigger = { flag = JX_R14_EXEC_1407 } type = setflag which = JX_R19_RECRUIT_ENDED }
+  command = { type = clrflag which = JX_R14_EXEC_1407 }
+ }
+}
+```
+
+### 28603220: Military preparations
+
+Country: GER. Module: r19_axis. Earliest year: 1941. Triggered receiver: False. Persistent: True.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_ger_summer:
+event = {
+ id = 28603220
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_ger_summer_DESC
+ style = 2
+ picture = "jx_naval"
+ persistent = yes
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } month = 3 NOT = { month = 10 } NOT = { local_flag = R19_SUMMER } }
+ date = { day = 0 month = january year = 1941 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } month = 3 NOT = { month = 10 } NOT = { local_flag = R19_SUMMER } }
+  command = { trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } month = 3 NOT = { month = 10 } NOT = { local_flag = R19_SUMMER } } type = setflag which = JX_R14_EXEC_1408 }
+  command = { trigger = { flag = JX_R14_EXEC_1408 } type = ai which = "jx/r19_ger_summer.ai" }
+  command = { trigger = { flag = JX_R14_EXEC_1408 } type = local_setflag which = R19_SUMMER }
+  command = { trigger = { flag = JX_R14_EXEC_1408 } type = local_clrflag which = R19_WINTER }
+  command = { type = clrflag which = JX_R14_EXEC_1408 }
+ }
+}
+```
+
+### 28603221: Military preparations
+
+Country: GER. Module: r19_axis. Earliest year: 1941. Triggered receiver: False. Persistent: True.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_ger_winter:
+event = {
+ id = 28603221
+ random = no
+ country = GER
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_ger_winter_DESC
+ style = 2
+ picture = "jx_naval"
+ persistent = yes
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } OR = { month = 10 NOT = { month = 3 } } NOT = { local_flag = R19_WINTER } }
+ date = { day = 0 month = january year = 1941 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } OR = { month = 10 NOT = { month = 3 } } NOT = { local_flag = R19_WINTER } }
+  command = { trigger = { ai = yes flag = JX_ACTIVE war = { country = GER country = SOV } OR = { month = 10 NOT = { month = 3 } } NOT = { local_flag = R19_WINTER } } type = setflag which = JX_R14_EXEC_1409 }
+  command = { trigger = { flag = JX_R14_EXEC_1409 } type = ai which = "jx/r19_ger_winter.ai" }
+  command = { trigger = { flag = JX_R14_EXEC_1409 } type = local_setflag which = R19_WINTER }
+  command = { trigger = { flag = JX_R14_EXEC_1409 } type = local_clrflag which = R19_SUMMER }
+  command = { type = clrflag which = JX_R14_EXEC_1409 }
+ }
+}
+```
+
+### 28603222: Military preparations
+
+Country: ITA. Module: r19_axis. Earliest year: 1940. Triggered receiver: False. Persistent: False.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r19_ita_shipping:
+event = {
+ id = 28603222
+ random = no
+ country = ITA
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r19_ita_shipping_DESC
+ style = 2
+ picture = "jx_naval"
+ trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } supplies = 300 money = 25 NOT = { flag = JX_R19_ITA_SHIPPING } OR = { control = { province = 750 data = ITA } control = { province = 761 data = ITA } control = { province = 765 data = ITA } } }
+ date = { day = 0 month = january year = 1940 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } supplies = 300 money = 25 NOT = { flag = JX_R19_ITA_SHIPPING } OR = { control = { province = 750 data = ITA } control = { province = 761 data = ITA } control = { province = 765 data = ITA } } }
+  command = { trigger = { ai = yes flag = JX_ACTIVE war = { country = ITA country = ENG } supplies = 300 money = 25 NOT = { flag = JX_R19_ITA_SHIPPING } OR = { control = { province = 750 data = ITA } control = { province = 761 data = ITA } control = { province = 765 data = ITA } } } type = setflag which = JX_R14_EXEC_1410 }
+  command = { trigger = { flag = JX_R14_EXEC_1410 } type = supplies value = -300 }
+  command = { trigger = { flag = JX_R14_EXEC_1410 } type = money value = -25 }
+  command = { trigger = { flag = JX_R14_EXEC_1410 } type = transport_pool which = -1 value = 100 }
+  command = { trigger = { flag = JX_R14_EXEC_1410 } type = escort_pool which = -1 value = 40 }
+  command = { trigger = { flag = JX_R14_EXEC_1410 } type = setflag which = JX_R19_ITA_SHIPPING }
+  command = { type = clrflag which = JX_R14_EXEC_1410 }
  }
 }
 ```

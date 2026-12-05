@@ -11,7 +11,7 @@ LABELS={'defensiveness':'Defensive vulnerability','toughness':'Offensive vulnera
 
 def export(stem_name='R17_2_UNIT_STATS'):
  u.CLASSES.update(r17_campaign.NEW_CLASSES)
- if b.VERSION.endswith('R18'):
+ if b.VERSION.endswith(('R18','R19')):
   import r18_campaign
   u.CLASSES.update(r18_campaign.NEW_CLASSES)
  result=[]
@@ -30,7 +30,7 @@ def export(stem_name='R17_2_UNIT_STATS'):
    result.append(dict(unit=unit,name=info['name'],base=info['base'],attachment=attachment,
                       techs=info['techpairs'],alternate_techs=info.get('alt_techpairs',{}),models=rows,terrain_modifiers=terrain,
                       attachments=list(info.get('compatible',b.getall(root,'allowed_brigades')))))
- assert sum(len(r['models']) for r in result)==(60 if b.VERSION.endswith('R18') else 51)
+ assert sum(len(r['models']) for r in result)==(60 if b.VERSION.endswith(('R18','R19')) else 51)
  stem=b.HERE/stem_name
  stem.with_suffix('.json').write_text(json.dumps(result,indent=2)+'\n')
  lines=['# '+b.VERSION+' installed specialist statistics','',

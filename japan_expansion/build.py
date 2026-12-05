@@ -155,7 +155,11 @@ def event_spans(source):
             elif t=="}":
                 depth-=1
                 if depth==0:
-                    yield m.start(),tok.end(),get(parse(source[m.start():tok.end()]),"event")
+                    node=get(parse(source[m.start():tok.end()]),"event")
+                    # Timed event-history predicates also use event = { id = X }.
+                    # They are references, not definitions to patch by ID.
+                    if any(k.startswith('action') and isinstance(v,list) for k,v in node):
+                        yield m.start(),tok.end(),node
                     break
 
 
@@ -376,6 +380,8 @@ def prepare_catalog():
     r17_campaign.apply()
     import r18_campaign
     r18_campaign.apply()
+    import r19_axis
+    r19_axis.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
@@ -802,6 +808,8 @@ def compile_mod(digest,china_cores,isolated=False):
     minister_integrity.apply_personnel(TARGET,read,write,parse,serialise)
     unique_art.install_cards(TARGET,HERE,unique_divisions.CLASSES,{})
     r18_campaign.install(TARGET,read,write,parse,serialise)
+    import r19_axis
+    r19_axis.install(TARGET,read,write,parse,serialise)
     docs=TARGET/"Japan Rising Documentation";docs.mkdir(exist_ok=True)
     for name in ("EVENT_SPEC.md","events.json","README.md","SPECIALIST_REVIEW.md","R9_CHANGE_REGISTER.json",
                  "READINESS_ASSESSMENT.md","CONSTRUCTION_BALANCE.md","ENDURANCE_AUDIT.md","ENDURANCE_AUDIT.json",
@@ -823,7 +831,7 @@ def compile_mod(digest,china_cores,isolated=False):
                  "R15_README.md","R15_ENEMY.md","R15_RECOVERY.md","R15_STRATEGY.md"):
         shutil.copy2(HERE/name,docs/name)
     shutil.copy2(WORKSPACE/"JAPAN_EXPANSION_SPEC.md",docs/"DESIGN_AND_AUDIT.md")
-    if VERSION.endswith(("R16","R16.1","R17","R17.1","R17.2","R18")):
+    if VERSION.endswith(("R16","R16.1","R17","R17.1","R17.2","R18","R19")):
         import r16_foundation
         r16_foundation.install(TARGET,read,write,SOURCE)
     manifest={"version":VERSION,"mod_name":MOD_NAME,"source":str(SOURCE),"target":str(TARGET),"state":"built-awaiting-validation","spec_sha256":digest,"events":len(EVENTS),"decisions":sum(e.decision for e in EVENTS),"patches":PATCHES,"art":list(ART_INPUTS),"excluded":"All Indian overhaul/terrain/compact code and installed Indian team overrides"}
