@@ -1,5 +1,5 @@
 {
-  "version": "JX 1.1 ALPHA 2 R17.1",
+  "version": "JX 1.1 ALPHA 2 R17.2",
   "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
   "state": "installed-offline-validated",
   "events": 3198,
@@ -10,17 +10,17 @@
   "source_path": "C:\\Users\\Mohsin Dingankar\\Downloads\\Blood and Iron v1.1",
   "installed_model_hashes": {
     "db\\units\\divisions\\d_13.txt": "6c69c7b308012eac17913ff063ef8a4a382d558b3c5c379b58bc2f048c436e98",
-    "db\\units\\divisions\\d_14.txt": "1d94cbf2a1b283f2fcb7c4520009a6645d36af1b504475566006ca1f4f35a452",
+    "db\\units\\divisions\\d_14.txt": "1c2a6403d91ecd9fd2ddd09b4c794cd94d9cbae1149c8bcaafca9462b0f0bcde",
     "db\\units\\divisions\\d_15.txt": "9c40464c93a5b7ad62007c5afbde25333db14b37deb773864065662bd939f152",
     "db\\units\\divisions\\d_16.txt": "1281664529e5eb4ab97bf0587f5656a870522bc214fcb6ef35aa4c924ef03aab",
-    "db\\units\\divisions\\d_17.txt": "f52d4023e0898bc54000abe9b5143a42b119562ceba9fb8d611ebef8f19c8260",
+    "db\\units\\divisions\\d_17.txt": "e77ae8ad36e4aff42da3d75bdf03f4f502f4d3a5c499f99f6a3501f09ca0e18a",
     "db\\units\\divisions\\d_18.txt": "4b75c83df1bfbe4537b8dab45e3ab27a2685ccce6b4bd188fe42226571e91921",
-    "db\\units\\divisions\\d_19.txt": "80af1b98a7e8ac1ecc48fbd9a3f679d384ea5a04c1bb8931c5ade64f45013b4f",
-    "db\\units\\divisions\\d_20.txt": "a22d5ddd091e88a9f57dc120600fdfcea540b742ab839dddd5244b5857e27ebe",
-    "db\\units\\divisions\\d_21.txt": "c3ff9723733f0b581ce04692400f37cf1919c147c3aa4792fa387458634afece",
+    "db\\units\\divisions\\d_19.txt": "73d0df3f1a7fddc8071b0bcdbd60950eb06a318a98875ac4cea657a22e028fd9",
+    "db\\units\\divisions\\d_20.txt": "240e4f981214418071e6a20548de7b3613bf9ad2d4d52de08b71cb84e81e8067",
+    "db\\units\\divisions\\d_21.txt": "2592ff315f3037039e5bb32eafe0d755ecb8db106319e24a1f0a0942270ed25e",
     "db\\units\\brigades\\b_01.txt": "dfc4b97184601bdc5466764cfa46001eba5002d85ad3646dee626998a2f52345",
-    "db\\units\\brigades\\b_02.txt": "798b0d47f3620762c2091e457d19e3601f60bb8df88bc84cc6c0ed53d1a62a37",
-    "db\\units\\brigades\\b_03.txt": "51a0fa62cd55c8fa2b909f11ac6b34997b7d19ab10970d898d89523bd1a9da0c"
+    "db\\units\\brigades\\b_02.txt": "463945baf9aedfbd6e8712328d703c1799172379656e1f0210fcd84db446b6ba",
+    "db\\units\\brigades\\b_03.txt": "d59111a8f6004a8f9faca02c567118c4986f7217e48e4fe64e7ac6fae42c8e6a"
   },
   "fresh_offline_checks": {
     "R17_COLD_AUDIT.json": {
@@ -33,732 +33,7 @@
         "programme_mirrors": 10,
         "additional_base_ic": 18,
         "subsidised_hulls": 2,
-        "bb_ic_per_line": 2,
-        "team_changes": [
-          {
-            "id": 50013,
-            "name": "Tokyo Arsenal",
-            "skill": 6,
-            "skills": [
-              "munitions",
-              "training",
-              "general_equipment",
-              "artillery",
-              "electronics"
-            ]
-          },
-          {
-            "id": 50065,
-            "name": "Imperial Submarines",
-            "skill": 7,
-            "skills": [
-              "decentralized_execution",
-              "submarine_tactics",
-              "small_taskforce_tactics",
-              "centralized_execution",
-              "seamanship",
-              "naval_training"
-            ]
-          },
-          {
-            "id": 50019,
-            "name": "Shunroku Hata",
-            "skill": 7,
-            "skills": [
-              "bomber_tactics",
-              "centralized_execution",
-              "piloting",
-              "training",
-              "general_equipment"
-            ]
-          },
-          {
-            "id": 50047,
-            "name": "Imperial Japanese Army Air Force",
-            "skill": 6,
-            "skills": [
-              "centralized_execution",
-              "fighter_tactics",
-              "training",
-              "bomber_tactics",
-              "piloting"
-            ]
-          },
-          {
-            "id": 50048,
-            "name": "Imperial Japanese Army Air Force",
-            "skill": 8,
-            "skills": [
-              "centralized_execution",
-              "decentralized_execution",
-              "fighter_tactics",
-              "training",
-              "bomber_tactics",
-              "piloting"
-            ]
-          },
-          {
-            "id": 50049,
-            "name": "Imperial Japanese Navy Air Service",
-            "skill": 7,
-            "skills": [
-              "centralized_execution",
-              "individual_courage",
-              "training",
-              "carrier_tactics",
-              "piloting"
-            ]
-          },
-          {
-            "id": 50050,
-            "name": "Imperial Japanese Navy Air Service",
-            "skill": 9,
-            "skills": [
-              "centralized_execution",
-              "individual_courage",
-              "training",
-              "carrier_tactics",
-              "piloting",
-              "bomber_tactics"
-            ]
-          },
-          {
-            "id": 50052,
-            "name": "Mitsuo Fuchida",
-            "skill": 8,
-            "skills": [
-              "decentralized_execution",
-              "individual_courage",
-              "bomber_tactics",
-              "carrier_tactics",
-              "piloting",
-              "training"
-            ]
-          },
-          {
-            "id": 50015,
-            "name": "Hideki Tojo",
-            "skill": 7,
-            "skills": [
-              "large_unit_tactics",
-              "individual_courage",
-              "centralized_execution",
-              "training",
-              "infantry_focus"
-            ]
-          },
-          {
-            "id": 286010,
-            "name": "Kaigun Daigakko",
-            "skill": 8,
-            "skills": [
-              "carrier_tactics",
-              "large_taskforce_tactics",
-              "naval_training",
-              "centralized_execution",
-              "seamanship",
-              "small_taskforce_tactics"
-            ]
-          },
-          {
-            "id": 286012,
-            "name": "Shanhai Kaigun Tokubetsu Rikusentai",
-            "skill": 8,
-            "skills": [
-              "marine_training",
-              "small_unit_tactics",
-              "general_equipment",
-              "vehicle_engineering",
-              "training",
-              "artillery"
-            ]
-          },
-          {
-            "id": 286015,
-            "name": "Kaigun Gijutsu Kenkyujo",
-            "skill": 7,
-            "skills": [
-              "electronics",
-              "naval_engineering",
-              "aircraft_testing",
-              "management",
-              "combined_arms_focus",
-              "technical_efficiency",
-              "mathematics"
-            ]
-          },
-          {
-            "id": 286018,
-            "name": "Rikugun Hohei Gakko",
-            "skill": 7,
-            "skills": [
-              "mountain_training",
-              "small_unit_tactics",
-              "artillery",
-              "vehicle_engineering",
-              "training",
-              "general_equipment"
-            ]
-          }
-        ],
-        "tech_team_count": 66,
-        "team_portraits": [
-          {
-            "id": 50011,
-            "name": "Sumitomo",
-            "original_portrait": "T1910",
-            "installed": "jx_research_50011.bmp",
-            "sha256": "ce33b5eb3277444a65cf15c1e90557d2d13717dbda1b5255de7bd39d2282174a"
-          },
-          {
-            "id": 50008,
-            "name": "Mitsui",
-            "original_portrait": "T1907",
-            "installed": "jx_research_50008.bmp",
-            "sha256": "3ee1904461914e7386f4f2382a3a5abc4c97cd082a19b933fcdb394b0b3be4fd"
-          },
-          {
-            "id": 50029,
-            "name": "Mitsui",
-            "original_portrait": "T1907",
-            "installed": "jx_research_50029.bmp",
-            "sha256": "3ee1904461914e7386f4f2382a3a5abc4c97cd082a19b933fcdb394b0b3be4fd"
-          },
-          {
-            "id": 50010,
-            "name": "Nissan",
-            "original_portrait": "T1909",
-            "installed": "jx_research_50010.bmp",
-            "sha256": "f1efbfa276e35c87ed0762abfe9f9a39bd33143ff05901c551544c011c67cb0d"
-          },
-          {
-            "id": 50032,
-            "name": "Komatsu",
-            "original_portrait": "100208",
-            "installed": "jx_research_50032.bmp",
-            "sha256": "2d042f955af4ed430364187cecfaecd435263e593f57937b430a8d236c46ff7d"
-          },
-          {
-            "id": 50012,
-            "name": "Teiji Takagi",
-            "original_portrait": "T1911",
-            "installed": "jx_research_50012.bmp",
-            "sha256": "d2f162d21dc7fb6adb578e935baabf65f4f650587928193fa20d166f15b1dc56"
-          },
-          {
-            "id": 50014,
-            "name": "Yoshio Nishina",
-            "original_portrait": "T1913",
-            "installed": "jx_research_50014.bmp",
-            "sha256": "ed087f2f94506cc966fbe4bcbf1707d050a450578b2889aaf8688a0d351a8b74"
-          },
-          {
-            "id": 50021,
-            "name": "Sin-Itiro Tomonaga",
-            "original_portrait": "T1920",
-            "installed": "jx_research_50021.bmp",
-            "sha256": "6d0ad342736ba93c0eead0a42b92e791231e453ef75a4f90eb65cf25c3f6407b"
-          },
-          {
-            "id": 50026,
-            "name": "Nippon Electric Company",
-            "original_portrait": "T1925",
-            "installed": "jx_research_50026.bmp",
-            "sha256": "632b8dac6add1dd0cd2ce23e2624379f03bb155e049a519e34f7942dff6356d6"
-          },
-          {
-            "id": 50059,
-            "name": "Nitobe Inazo",
-            "original_portrait": "100228",
-            "installed": "jx_research_50059.bmp",
-            "sha256": "b91ec06f00847edf9bcf6746e4f983009c8f29b69217dbdc04e5ce770e0c7c80"
-          },
-          {
-            "id": 50060,
-            "name": "Tokyo Imperial University",
-            "original_portrait": "100229",
-            "installed": "jx_research_50060.bmp",
-            "sha256": "ddd282c5c58df755cd95d0b2db293f0c80ad6a8404c871ae3c9619b29d263d45"
-          },
-          {
-            "id": 50061,
-            "name": "Tokyo Imperial University",
-            "original_portrait": "100229",
-            "installed": "jx_research_50061.bmp",
-            "sha256": "ddd282c5c58df755cd95d0b2db293f0c80ad6a8404c871ae3c9619b29d263d45"
-          },
-          {
-            "id": 50002,
-            "name": "Tokyo Gas and Electric Industry",
-            "original_portrait": "T1901",
-            "installed": "jx_research_50002.bmp",
-            "sha256": "ab9efc68674fa36e94dac01ede719ffd33c26369bb0f571941b8162537a6cae8"
-          },
-          {
-            "id": 50006,
-            "name": "Mitsubishi Jukogyo",
-            "original_portrait": "T1905",
-            "installed": "jx_research_50006.bmp",
-            "sha256": "243781cc09ce314bb2ed382d9dc9cae6ebeadf1a8081a9e9dd708e973189ec78"
-          },
-          {
-            "id": 50013,
-            "name": "Tokyo Arsenal",
-            "original_portrait": "T1912",
-            "installed": "jx_research_50013.bmp",
-            "sha256": "e88367e282688fc641ca4599c2153da155f391ad25e77b7928f51e08525209bc"
-          },
-          {
-            "id": 50033,
-            "name": "Kwaishinsha",
-            "original_portrait": "100209",
-            "installed": "jx_research_50033.bmp",
-            "sha256": "261c354eb6c4e9df36853ff7f980c02465b094adfc835a6306a830a3aa9d97c9"
-          },
-          {
-            "id": 50034,
-            "name": "Kwaishinsha",
-            "original_portrait": "100210",
-            "installed": "jx_research_50034.bmp",
-            "sha256": "22525bc1f59ef73e751857a5884ba764c5e26baadf141c1460785e03cff3ab23"
-          },
-          {
-            "id": 50062,
-            "name": "Kijiro Nambu",
-            "original_portrait": "100230",
-            "installed": "jx_research_50062.bmp",
-            "sha256": "aa428a08e3dc6836d852c1c45e67741d40026ba453fc4a32423a7b9199dff6fa"
-          },
-          {
-            "id": 50063,
-            "name": "Nambu Arms Manufacturing Company",
-            "original_portrait": "100231",
-            "installed": "jx_research_50063.bmp",
-            "sha256": "6c61c684cf24fb42f04963ad059d47197ab9b385d4d2124c0400cb7e3151c35d"
-          },
-          {
-            "id": 50003,
-            "name": "Kawasaki Jukogyo",
-            "original_portrait": "T1902",
-            "installed": "jx_research_50003.bmp",
-            "sha256": "9aedd81dc3ba281e31d35514442205ebe8419da229f8e7b31f0ca347f57289d3"
-          },
-          {
-            "id": 50036,
-            "name": "Yokosuka Naval Yard",
-            "original_portrait": "100211",
-            "installed": "jx_research_50036.bmp",
-            "sha256": "b4291280796d5815f0fc330485a427328aeac113e9593ebc1984a8a1cc8867b7"
-          },
-          {
-            "id": 50037,
-            "name": "Yokosuka Naval Yard",
-            "original_portrait": "100211",
-            "installed": "jx_research_50037.bmp",
-            "sha256": "b4291280796d5815f0fc330485a427328aeac113e9593ebc1984a8a1cc8867b7"
-          },
-          {
-            "id": 50004,
-            "name": "Kure Naval Yard",
-            "original_portrait": "100203",
-            "installed": "jx_research_50004.bmp",
-            "sha256": "823cca7ede8a0ce5420c5e3fb722f2afb851b06a056cfc4f3c875f3d9ce0ff5b"
-          },
-          {
-            "id": 50007,
-            "name": "Mitsubishi Zousensho",
-            "original_portrait": "T1906",
-            "installed": "jx_research_50007.bmp",
-            "sha256": "e7e5b1fb0b26787e6ff29ce7bba785d688918ebe3e84d79ae6c3c257fb96a2d4"
-          },
-          {
-            "id": 50001,
-            "name": "Aichi Kokuki",
-            "original_portrait": "T1900",
-            "installed": "jx_research_50001.bmp",
-            "sha256": "9cba8ac3b220366e84afbea64d583dc071deeafd960df3c2b5aa93e196d1ee5a"
-          },
-          {
-            "id": 50005,
-            "name": "Mitsubishi Hikoki",
-            "original_portrait": "T1904",
-            "installed": "jx_research_50005.bmp",
-            "sha256": "109e552d4ed4bdeadd5ebb3aaebf150fe1510ec16f512f85c42c484a1d628ad7"
-          },
-          {
-            "id": 50009,
-            "name": "Nakajima",
-            "original_portrait": "100204",
-            "installed": "jx_research_50009.bmp",
-            "sha256": "9403a9ee6d8ecb435a930ab977b8660145e3f74ebdf388efef07191504b315dd"
-          },
-          {
-            "id": 50028,
-            "name": "Kawasaki Hikoki",
-            "original_portrait": "jx_aircraft_works_team",
-            "installed": "jx_research_50028.bmp",
-            "sha256": "ae95f347940323ca1c2f3308f5d11ad962d7095f2bf895d66f6a9b662794dab8"
-          },
-          {
-            "id": 50064,
-            "name": "Kugisho",
-            "original_portrait": "100232",
-            "installed": "jx_research_50064.bmp",
-            "sha256": "dfd787e44c184cad065b08969acc61913c87df49d4a29cf18bf1849cd67c4d05"
-          },
-          {
-            "id": 50038,
-            "name": "Kamimura Hikonojo",
-            "original_portrait": "100212",
-            "installed": "jx_research_50038.bmp",
-            "sha256": "a1bc3fbf7ce1c71937b21dbde20b403a12f71c5cda8abd48fb15c72c86a01e6e"
-          },
-          {
-            "id": 50035,
-            "name": "Togo Heihachiro",
-            "original_portrait": "T1907",
-            "installed": "jx_research_50035.bmp",
-            "sha256": "3ee1904461914e7386f4f2382a3a5abc4c97cd082a19b933fcdb394b0b3be4fd"
-          },
-          {
-            "id": 50018,
-            "name": "Osami Nagano",
-            "original_portrait": "T1917",
-            "installed": "jx_research_50018.bmp",
-            "sha256": "145062de7146398a83b285b208780f7259d505c847dd87cca3ab3a9ba3e747ed"
-          },
-          {
-            "id": 50017,
-            "name": "Isoroku Yamamoto",
-            "original_portrait": "T1916",
-            "installed": "jx_research_50017.bmp",
-            "sha256": "fdd29fbf4dd838ad20ac170e3a777d7af73d858bca37e147d4607f2e05a2d9f1"
-          },
-          {
-            "id": 50022,
-            "name": "Shigetaro Shimada",
-            "original_portrait": "T1921",
-            "installed": "jx_research_50022.bmp",
-            "sha256": "55c930f12e3cc7fa93fe4f62f4939f5cf4bc071de0be735733ff3d58554be467"
-          },
-          {
-            "id": 50024,
-            "name": "Maritime Self-Defence Force",
-            "original_portrait": "T1923",
-            "installed": "jx_research_50024.bmp",
-            "sha256": "50932a2c6d8e62e9f30037ed8ae8312e68a70fce4ac5e4928eb2bb0ea2e11128"
-          },
-          {
-            "id": 50065,
-            "name": "Imperial Submarines",
-            "original_portrait": "100233",
-            "installed": "jx_research_50065.bmp",
-            "sha256": "497198d9c912ade8c003f2ae1f906b14e2ab1c82a0908beeda2b86f8906a8270"
-          },
-          {
-            "id": 50019,
-            "name": "Shunroku Hata",
-            "original_portrait": "T1918",
-            "installed": "jx_research_50019.bmp",
-            "sha256": "14bede03a6e58607a377dc288330185e192b94572520dca6fc27f45d71376988"
-          },
-          {
-            "id": 50020,
-            "name": "Tomoyuki Yamashita",
-            "original_portrait": "T1919",
-            "installed": "jx_research_50020.bmp",
-            "sha256": "3032d4ac67b68e1e05580e5d7d09459ec268c5b1c4786ac4bfb085afaf54e3db"
-          },
-          {
-            "id": 50025,
-            "name": "Air Self-Defence Force",
-            "original_portrait": "T1924",
-            "installed": "jx_research_50025.bmp",
-            "sha256": "e265fb15732cd8566f5b8aaf3c36ce1eb4c87c74409ef4152cb0b33e5a8037e9"
-          },
-          {
-            "id": 50047,
-            "name": "Imperial Japanese Army Air Force",
-            "original_portrait": "100220",
-            "installed": "jx_research_50047.bmp",
-            "sha256": "4a6c8197490cffd3fa4404572eb28b9b4bf80b29c1cf9a6d836bacbfbe0e2031"
-          },
-          {
-            "id": 50048,
-            "name": "Imperial Japanese Army Air Force",
-            "original_portrait": "100220",
-            "installed": "jx_research_50048.bmp",
-            "sha256": "4a6c8197490cffd3fa4404572eb28b9b4bf80b29c1cf9a6d836bacbfbe0e2031"
-          },
-          {
-            "id": 50049,
-            "name": "Imperial Japanese Navy Air Service",
-            "original_portrait": "100221",
-            "installed": "jx_research_50049.bmp",
-            "sha256": "a0cc5a229d75aa3563f6002a9d7befe372caa0377b4a064e2b49319d8ab3b1f3"
-          },
-          {
-            "id": 50050,
-            "name": "Imperial Japanese Navy Air Service",
-            "original_portrait": "100221",
-            "installed": "jx_research_50050.bmp",
-            "sha256": "a0cc5a229d75aa3563f6002a9d7befe372caa0377b4a064e2b49319d8ab3b1f3"
-          },
-          {
-            "id": 50052,
-            "name": "Mitsuo Fuchida",
-            "original_portrait": "100222",
-            "installed": "jx_research_50052.bmp",
-            "sha256": "d205e4db25724e7d997ca010ddedad1b1fb4c70dd29eb0758e15960e85d573df"
-          },
-          {
-            "id": 50044,
-            "name": "Klemens Wilhelm Jacob Meckel",
-            "original_portrait": "100217",
-            "installed": "jx_research_50044.bmp",
-            "sha256": "7494b1c28368cc3e769e7ce6d20796fa9ac0149033746099bbed14b892cd06e9"
-          },
-          {
-            "id": 50045,
-            "name": "Katsura Taro",
-            "original_portrait": "100218",
-            "installed": "jx_research_50045.bmp",
-            "sha256": "37605884b406b2984d9116073dd2c99b529ec196b4575aa3c45364e32a980dac"
-          },
-          {
-            "id": 50041,
-            "name": "Army War College",
-            "original_portrait": "100215",
-            "installed": "jx_research_50041.bmp",
-            "sha256": "4e02b618e21aeb75cd00a4383b529bd58e24bee5fde19fb635bbe2e929c92d90"
-          },
-          {
-            "id": 50042,
-            "name": "Army War College",
-            "original_portrait": "100215",
-            "installed": "jx_research_50042.bmp",
-            "sha256": "4e02b618e21aeb75cd00a4383b529bd58e24bee5fde19fb635bbe2e929c92d90"
-          },
-          {
-            "id": 50039,
-            "name": "Oyama Iwao",
-            "original_portrait": "100213",
-            "installed": "jx_research_50039.bmp",
-            "sha256": "b855b23333c2fd8126d89e8e1294b2120b83f9f1faa05e01a4e0592b790c0d0c"
-          },
-          {
-            "id": 50043,
-            "name": "Yamagata Aritomo",
-            "original_portrait": "100216",
-            "installed": "jx_research_50043.bmp",
-            "sha256": "92853cf2ca06355fd08c30ffc2acd478128e2276d73a4be56e1a69d19fc49e3b"
-          },
-          {
-            "id": 50016,
-            "name": "Hisaichi Terauchi",
-            "original_portrait": "T1915",
-            "installed": "jx_research_50016.bmp",
-            "sha256": "fde286b747d25938601ba15bf5428024ca89431f978bf3e878b9290f3250200b"
-          },
-          {
-            "id": 50015,
-            "name": "Hideki Tojo",
-            "original_portrait": "T1914",
-            "installed": "jx_research_50015.bmp",
-            "sha256": "1081b7fbed9d4f724337d30606b0a8e6a65e180c460169094220fced42fbf5b9"
-          },
-          {
-            "id": 50027,
-            "name": "Tokubetsu Heigakk\u00f4",
-            "original_portrait": "100205",
-            "installed": "jx_research_50027.bmp",
-            "sha256": "e8bf439620de4b5d06b8c693f97b322c73256aa23ecbf226df367e7e664df886"
-          },
-          {
-            "id": 50023,
-            "name": "Ground Self-Defence Force",
-            "original_portrait": "T1922",
-            "installed": "jx_research_50023.bmp",
-            "sha256": "9272d96cca0667545a0e32e7fb07dfc048efb4f3eb96cb3cb8fb3c035381dacf"
-          },
-          {
-            "id": 286010,
-            "name": "Kaigun Daigakko",
-            "original_portrait": "jx_team_286010",
-            "installed": "jx_research_286010.bmp",
-            "sha256": "828a1d0627abea03ab1474be7e46aa6f343ec50852036ce0bf7c28a64f064500"
-          },
-          {
-            "id": 286011,
-            "name": "Kaijo Goei Soshireibu",
-            "original_portrait": "jx_team_286011",
-            "installed": "jx_research_286011.bmp",
-            "sha256": "7831a92ddb5a0d5299b269e56d7261ca8aeac6247feaa1f5e1cfd234362e6de9"
-          },
-          {
-            "id": 286012,
-            "name": "Shanhai Kaigun Tokubetsu Rikusentai",
-            "original_portrait": "jx_team_286012",
-            "installed": "jx_research_286012.bmp",
-            "sha256": "6d0acc6329c1fa9cc433b81f0fc92f0086ef42f72d29e8af143895375b80de2f"
-          },
-          {
-            "id": 286013,
-            "name": "Rikugun Jidosha Gakko",
-            "original_portrait": "jx_team_286013",
-            "installed": "jx_research_286013.bmp",
-            "sha256": "052c648a4961afd44fbfdcfad56e5d05926f8661be513722fb657947aaa60974"
-          },
-          {
-            "id": 286014,
-            "name": "Rikugun Koku Gijutsu Kenkyujo",
-            "original_portrait": "jx_team_286014",
-            "installed": "jx_research_286014.bmp",
-            "sha256": "fd2b25342dfd72078eda03757dca848dfaf4d4ad28383abd8de9bc26eda116a3"
-          },
-          {
-            "id": 286015,
-            "name": "Kaigun Gijutsu Kenkyujo",
-            "original_portrait": "jx_team_286015",
-            "installed": "jx_research_286015.bmp",
-            "sha256": "9d280114ffdd01e82cd30f060ddd546df8f87133579d80536150230efd39626a"
-          },
-          {
-            "id": 286016,
-            "name": "Chiba Rikugun Sensha Gakko",
-            "original_portrait": "jx_team_286016",
-            "installed": "jx_research_286016.bmp",
-            "sha256": "b78dfdc2560995a4b702e292f94923433a630c7771e186427e60452f23c841dc"
-          },
-          {
-            "id": 286017,
-            "name": "Gunjusho",
-            "original_portrait": "jx_team_286017",
-            "installed": "jx_research_286017.bmp",
-            "sha256": "fe23798b27b9f17d79f835da415cd253a99c6b4a551a41f17be45db02d7e0d29"
-          },
-          {
-            "id": 286018,
-            "name": "Rikugun Hohei Gakko",
-            "original_portrait": "jx_team_286018",
-            "installed": "jx_research_286018.bmp",
-            "sha256": "bfb7df9451907a80c75a4a18b81bae9801225a1fcf7097a63a34653c6201e60a"
-          },
-          {
-            "id": 286019,
-            "name": "Rikugun Heiki Gyosei Honbu",
-            "original_portrait": "jx_team_286019",
-            "installed": "jx_research_286019.bmp",
-            "sha256": "fd8a572dc67153aeefbafdcabbfdfc0e32b2c740f0f503634c1549aac5965d48"
-          },
-          {
-            "id": 286020,
-            "name": "Genda Minoru",
-            "original_portrait": "L101307",
-            "installed": "jx_research_286020.bmp",
-            "sha256": "1d7f19c0317a3741a23f7810e711c54bcf9d7a0f30d0e17e0ed3310901130b4f"
-          },
-          {
-            "id": 286021,
-            "name": "Rikugun Koku Shikan Gakko",
-            "original_portrait": "jx_r17_air_academy",
-            "installed": "jx_research_286021.bmp",
-            "sha256": "12325808434ff9ca6f74dfe759bd5a87f8929d511deef85dcf9b12bfe47824bd"
-          }
-        ],
-        "appointments": [
-          {
-            "id": 50131,
-            "name": "Abe Nobuyuki",
-            "start": 1910,
-            "trait": "jx joint logistics",
-            "portrait": "jx_minister_50131.bmp"
-          },
-          {
-            "id": 50164,
-            "name": "Sugawara Michio",
-            "start": 1923,
-            "trait": "jx pilot continuity",
-            "portrait": "jx_minister_50164.bmp"
-          },
-          {
-            "id": 286120,
-            "name": "Nomura Naokuni",
-            "start": 1937,
-            "trait": "jx escort priorities",
-            "portrait": "jx_minister_286120.bmp"
-          },
-          {
-            "id": 286121,
-            "name": "Ikeda Shigeaki",
-            "start": 1933,
-            "trait": "jx materials first",
-            "portrait": "jx_minister_286121.bmp"
-          },
-          {
-            "id": 286122,
-            "name": "Fujiwara Ginjiro",
-            "start": 1934,
-            "trait": "jx civil construction",
-            "portrait": "jx_minister_286122.bmp"
-          },
-          {
-            "id": 286123,
-            "name": "Kishi Nobusuke",
-            "start": 1936,
-            "trait": "jx army workshops",
-            "portrait": "jx_minister_286123.bmp"
-          },
-          {
-            "id": 286124,
-            "name": "Shigemitsu Mamoru",
-            "start": 1933,
-            "trait": "jx commercial diplomacy",
-            "portrait": "jx_minister_286124.bmp"
-          },
-          {
-            "id": 286125,
-            "name": "Kobayashi Seizo",
-            "start": 1933,
-            "trait": "jx civilian bargain",
-            "portrait": "jx_minister_286125.bmp"
-          },
-          {
-            "id": 286126,
-            "name": "Maeda Minoru",
-            "start": 1935,
-            "trait": "jx technical intelligence",
-            "portrait": "jx_minister_286126.bmp"
-          },
-          {
-            "id": 286127,
-            "name": "Nagano Osami",
-            "start": 1937,
-            "trait": "jx heavy fleet",
-            "portrait": "jx_minister_286127.bmp"
-          },
-          {
-            "id": 286128,
-            "name": "Ozawa Jisaburo",
-            "start": 1937,
-            "trait": "jx carrier concentration",
-            "portrait": "jx_minister_286128.bmp"
-          },
-          {
-            "id": 286129,
-            "name": "Tsukahara Nishizo",
-            "start": 1936,
-            "trait": "jx fighter priority",
-            "portrait": "jx_minister_286129.bmp"
-          },
-          {
-            "id": 286130,
-            "name": "Umezu Yoshijiro",
-            "start": 1937,
-            "trait": "jx army cohesion",
-            "portrait": "jx_minister_286130.bmp"
-          }
-        ]
+        "bb_ic_per_line": 2
       },
       "background_ui": {
         "moved": [
@@ -880,38 +155,882 @@
         "routed": 88,
         "remaining_native_outcomes": "Japanese country-scoped deliveries and India establishment retain one outcome notice; no technical verification choice is attached."
       },
-      "version": "JX 1.1 ALPHA 2 R17.1",
+      "version": "JX 1.1 ALPHA 2 R17.2",
       "passed": true,
       "events": 3198,
       "registered_decisions": 131,
       "retained_ids": 3184,
-      "tests": 31,
+      "tests": 40,
       "rendered_modules": 43,
       "installed": true,
       "game_run": false,
       "qualification": "Offline source, rendered and installed checks; no engine execution.",
-      "unchanged_unit_files": 99,
+      "unchanged_unit_files": 97,
       "destroyer_model_stats_unchanged": true,
       "team_portraits_checked": 66,
       "minister_traits_checked": 90,
       "new_class_conversions_and_research_hooks": "PASS",
-      "unchanged_saves": 28,
-      "construction_stress_scenarios": 30,
-      "research_gap_projects_checked": 4,
-      "original_artworks": 3,
-      "asset_only_update": {
-        "version": "JX 1.1 ALPHA 2 R17.1",
+      "vulnerability_audit": {
+        "version": "JX 1.1 ALPHA 2 R17.2",
         "passed": true,
-        "unit_cards_and_icons": 78,
-        "research_portraits": 66,
-        "unchanged_gameplay_and_save_files": 1422,
-        "stock_large_card_frame_preserved": true,
-        "decision_and_counter_assets_unchanged": true,
-        "game_run": false,
-        "qualification": "Pixel, format and file-hash checks; no in-game visual execution."
-      },
-      "mechanics_test_version": "R17",
-      "mechanics_retested": false
+        "model_entries": 51,
+        "changed_model_entries": 25,
+        "changes": [
+          {
+            "unit": "d_14",
+            "model": 3,
+            "fields": [
+              "navalattack"
+            ]
+          },
+          {
+            "unit": "d_17",
+            "model": 3,
+            "fields": [
+              "navalattack"
+            ]
+          },
+          {
+            "unit": "d_19",
+            "model": 0,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_19",
+            "model": 1,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_19",
+            "model": 2,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_19",
+            "model": 3,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_19",
+            "model": 4,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_20",
+            "model": 0,
+            "fields": [
+              "defensiveness"
+            ]
+          },
+          {
+            "unit": "d_20",
+            "model": 1,
+            "fields": [
+              "defensiveness"
+            ]
+          },
+          {
+            "unit": "d_20",
+            "model": 2,
+            "fields": [
+              "defensiveness"
+            ]
+          },
+          {
+            "unit": "d_20",
+            "model": 3,
+            "fields": [
+              "defensiveness"
+            ]
+          },
+          {
+            "unit": "d_20",
+            "model": 4,
+            "fields": [
+              "defensiveness"
+            ]
+          },
+          {
+            "unit": "d_21",
+            "model": 0,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_21",
+            "model": 1,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_21",
+            "model": 2,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_21",
+            "model": 3,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "d_21",
+            "model": 4,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_02",
+            "model": 0,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_02",
+            "model": 1,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_02",
+            "model": 2,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_02",
+            "model": 3,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_02",
+            "model": 4,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_03",
+            "model": 0,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_03",
+            "model": 1,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          },
+          {
+            "unit": "b_03",
+            "model": 2,
+            "fields": [
+              "defensiveness",
+              "toughness"
+            ]
+          }
+        ],
+        "prices_and_other_model_fields_unchanged": true,
+        "models": [
+          {
+            "unit": "d_13",
+            "year": 1942,
+            "model": 0,
+            "stats": {
+              "airdefence": 24.0,
+              "seadefence": 34.0
+            },
+            "ordinary": {
+              "airdefence": 24.0,
+              "seadefence": 34.0
+            }
+          },
+          {
+            "unit": "d_13",
+            "year": 1945,
+            "model": 1,
+            "stats": {
+              "airdefence": 23.0,
+              "seadefence": 33.0
+            },
+            "ordinary": {
+              "airdefence": 23.0,
+              "seadefence": 33.0
+            }
+          },
+          {
+            "unit": "d_13",
+            "year": 1955,
+            "model": 2,
+            "stats": {
+              "airdefence": 21.0,
+              "seadefence": 33.0
+            },
+            "ordinary": {
+              "airdefence": 21.0,
+              "seadefence": 33.0
+            }
+          },
+          {
+            "unit": "d_14",
+            "year": 1938,
+            "model": 0,
+            "stats": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            },
+            "ordinary": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            }
+          },
+          {
+            "unit": "d_14",
+            "year": 1942,
+            "model": 1,
+            "stats": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            },
+            "ordinary": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            }
+          },
+          {
+            "unit": "d_14",
+            "year": 1943,
+            "model": 2,
+            "stats": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            },
+            "ordinary": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            }
+          },
+          {
+            "unit": "d_14",
+            "year": 1945,
+            "model": 3,
+            "stats": {
+              "airdefence": 18.0,
+              "surfacedefence": 12.0
+            },
+            "ordinary": {
+              "airdefence": 18.0,
+              "surfacedefence": 12.0
+            }
+          },
+          {
+            "unit": "d_14",
+            "year": 1949,
+            "model": 4,
+            "stats": {
+              "airdefence": 12.0,
+              "surfacedefence": 10.0
+            },
+            "ordinary": {
+              "airdefence": 12.0,
+              "surfacedefence": 10.0
+            }
+          },
+          {
+            "unit": "d_15",
+            "year": 1942,
+            "model": 0,
+            "stats": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_15",
+            "year": 1944,
+            "model": 1,
+            "stats": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_15",
+            "year": 1947,
+            "model": 2,
+            "stats": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_15",
+            "year": 1950,
+            "model": 3,
+            "stats": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_16",
+            "year": 1940,
+            "model": 0,
+            "stats": {
+              "airdefence": 10.35,
+              "surfacedefence": 6.0
+            },
+            "ordinary": {
+              "airdefence": 9.0,
+              "surfacedefence": 6.0
+            }
+          },
+          {
+            "unit": "d_16",
+            "year": 1943,
+            "model": 1,
+            "stats": {
+              "airdefence": 9.2,
+              "surfacedefence": 6.0
+            },
+            "ordinary": {
+              "airdefence": 8.0,
+              "surfacedefence": 6.0
+            }
+          },
+          {
+            "unit": "d_16",
+            "year": 1945,
+            "model": 2,
+            "stats": {
+              "airdefence": 8.05,
+              "surfacedefence": 6.0
+            },
+            "ordinary": {
+              "airdefence": 7.0,
+              "surfacedefence": 6.0
+            }
+          },
+          {
+            "unit": "d_16",
+            "year": 1948,
+            "model": 3,
+            "stats": {
+              "airdefence": 6.9,
+              "surfacedefence": 3.0
+            },
+            "ordinary": {
+              "airdefence": 6.0,
+              "surfacedefence": 3.0
+            }
+          },
+          {
+            "unit": "d_17",
+            "year": 1938,
+            "model": 0,
+            "stats": {
+              "airdefence": 39.0,
+              "surfacedefence": 16.0
+            },
+            "ordinary": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            }
+          },
+          {
+            "unit": "d_17",
+            "year": 1941,
+            "model": 1,
+            "stats": {
+              "airdefence": 39.0,
+              "surfacedefence": 16.0
+            },
+            "ordinary": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            }
+          },
+          {
+            "unit": "d_17",
+            "year": 1943,
+            "model": 2,
+            "stats": {
+              "airdefence": 39.0,
+              "surfacedefence": 16.0
+            },
+            "ordinary": {
+              "airdefence": 30.0,
+              "surfacedefence": 16.0
+            }
+          },
+          {
+            "unit": "d_17",
+            "year": 1945,
+            "model": 3,
+            "stats": {
+              "airdefence": 23.4,
+              "surfacedefence": 12.0
+            },
+            "ordinary": {
+              "airdefence": 18.0,
+              "surfacedefence": 12.0
+            }
+          },
+          {
+            "unit": "d_17",
+            "year": 1949,
+            "model": 4,
+            "stats": {
+              "airdefence": 15.6,
+              "surfacedefence": 10.0
+            },
+            "ordinary": {
+              "airdefence": 12.0,
+              "surfacedefence": 10.0
+            }
+          },
+          {
+            "unit": "d_18",
+            "year": 1944,
+            "model": 0,
+            "stats": {
+              "airdefence": 24.0,
+              "seadefence": 34.0
+            },
+            "ordinary": {
+              "airdefence": 24.0,
+              "seadefence": 34.0
+            }
+          },
+          {
+            "unit": "d_18",
+            "year": 1945,
+            "model": 1,
+            "stats": {
+              "airdefence": 23.0,
+              "seadefence": 33.0
+            },
+            "ordinary": {
+              "airdefence": 23.0,
+              "seadefence": 33.0
+            }
+          },
+          {
+            "unit": "d_18",
+            "year": 1955,
+            "model": 2,
+            "stats": {
+              "airdefence": 21.0,
+              "seadefence": 33.0
+            },
+            "ordinary": {
+              "airdefence": 21.0,
+              "seadefence": 33.0
+            }
+          },
+          {
+            "unit": "d_19",
+            "year": 1937,
+            "model": 0,
+            "stats": {
+              "defensiveness": 36.75,
+              "toughness": 32.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_19",
+            "year": 1939,
+            "model": 1,
+            "stats": {
+              "defensiveness": 36.75,
+              "toughness": 32.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_19",
+            "year": 1942,
+            "model": 2,
+            "stats": {
+              "defensiveness": 36.75,
+              "toughness": 32.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_19",
+            "year": 1945,
+            "model": 3,
+            "stats": {
+              "defensiveness": 36.75,
+              "toughness": 32.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_19",
+            "year": 1948,
+            "model": 4,
+            "stats": {
+              "defensiveness": 36.75,
+              "toughness": 32.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_20",
+            "year": 1935,
+            "model": 0,
+            "stats": {
+              "defensiveness": 40.25,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_20",
+            "year": 1939,
+            "model": 1,
+            "stats": {
+              "defensiveness": 40.25,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_20",
+            "year": 1942,
+            "model": 2,
+            "stats": {
+              "defensiveness": 40.25,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_20",
+            "year": 1945,
+            "model": 3,
+            "stats": {
+              "defensiveness": 40.25,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_20",
+            "year": 1948,
+            "model": 4,
+            "stats": {
+              "defensiveness": 40.25,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            },
+            "ordinary": {
+              "defensiveness": 35.0,
+              "toughness": 40.0,
+              "airdefence": 14.0
+            }
+          },
+          {
+            "unit": "d_21",
+            "year": 1937,
+            "model": 0,
+            "stats": {
+              "defensiveness": 25.3,
+              "toughness": 32.2,
+              "airdefence": 7.0
+            },
+            "ordinary": {
+              "defensiveness": 22.0,
+              "toughness": 28.0,
+              "airdefence": 7.0
+            }
+          },
+          {
+            "unit": "d_21",
+            "year": 1939,
+            "model": 1,
+            "stats": {
+              "defensiveness": 25.3,
+              "toughness": 32.2,
+              "airdefence": 7.0
+            },
+            "ordinary": {
+              "defensiveness": 22.0,
+              "toughness": 28.0,
+              "airdefence": 7.0
+            }
+          },
+          {
+            "unit": "d_21",
+            "year": 1942,
+            "model": 2,
+            "stats": {
+              "defensiveness": 25.3,
+              "toughness": 32.2,
+              "airdefence": 7.0
+            },
+            "ordinary": {
+              "defensiveness": 22.0,
+              "toughness": 28.0,
+              "airdefence": 7.0
+            }
+          },
+          {
+            "unit": "d_21",
+            "year": 1945,
+            "model": 3,
+            "stats": {
+              "defensiveness": 25.3,
+              "toughness": 32.2,
+              "airdefence": 7.0
+            },
+            "ordinary": {
+              "defensiveness": 22.0,
+              "toughness": 28.0,
+              "airdefence": 7.0
+            }
+          },
+          {
+            "unit": "d_21",
+            "year": 1948,
+            "model": 4,
+            "stats": {
+              "defensiveness": 25.3,
+              "toughness": 32.2,
+              "airdefence": 7.0
+            },
+            "ordinary": {
+              "defensiveness": 22.0,
+              "toughness": 28.0,
+              "airdefence": 7.0
+            }
+          },
+          {
+            "unit": "b_01",
+            "year": 1935,
+            "model": 0,
+            "additive_stats": {
+              "airdefence": 0.0
+            }
+          },
+          {
+            "unit": "b_01",
+            "year": 1942,
+            "model": 1,
+            "additive_stats": {
+              "airdefence": 0.0
+            }
+          },
+          {
+            "unit": "b_01",
+            "year": 1945,
+            "model": 2,
+            "additive_stats": {
+              "airdefence": 0.0
+            }
+          },
+          {
+            "unit": "b_01",
+            "year": 1948,
+            "model": 3,
+            "additive_stats": {
+              "airdefence": 0.0
+            }
+          },
+          {
+            "unit": "b_02",
+            "year": 1937,
+            "model": 0,
+            "additive_stats": {
+              "defensiveness": -8.0,
+              "toughness": -2.0
+            }
+          },
+          {
+            "unit": "b_02",
+            "year": 1939,
+            "model": 1,
+            "additive_stats": {
+              "defensiveness": -9.0,
+              "toughness": -3.0
+            }
+          },
+          {
+            "unit": "b_02",
+            "year": 1942,
+            "model": 2,
+            "additive_stats": {
+              "defensiveness": -10.0,
+              "toughness": -4.0
+            }
+          },
+          {
+            "unit": "b_02",
+            "year": 1945,
+            "model": 3,
+            "additive_stats": {
+              "defensiveness": -11.0,
+              "toughness": -5.0
+            }
+          },
+          {
+            "unit": "b_02",
+            "year": 1948,
+            "model": 4,
+            "additive_stats": {
+              "defensiveness": -12.0,
+              "toughness": -6.0
+            }
+          },
+          {
+            "unit": "b_03",
+            "year": 1942,
+            "model": 0,
+            "additive_stats": {
+              "defensiveness": -2.0,
+              "toughness": -2.0
+            }
+          },
+          {
+            "unit": "b_03",
+            "year": 1944,
+            "model": 1,
+            "additive_stats": {
+              "defensiveness": -3.0,
+              "toughness": -3.0
+            }
+          },
+          {
+            "unit": "b_03",
+            "year": 1949,
+            "model": 2,
+            "additive_stats": {
+              "defensiveness": -4.0,
+              "toughness": -4.0
+            }
+          }
+        ],
+        "brigade_terrain_checked": true,
+        "existing_naval_protection_events_checked": [
+          "prewar_deck_commission_finish_1",
+          "tomozuru1934",
+          "typhoon1935"
+        ],
+        "minister_defence_semantics": "Positive minister defence bonuses preserved, as required by the shipped minister command schema.",
+        "game_run": false
+      }
     }
   },
   "qualification": "Source/event/model/localisation/art parity and fresh documented-command tests; no running-engine or long-campaign guarantee."

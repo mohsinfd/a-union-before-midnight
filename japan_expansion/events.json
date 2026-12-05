@@ -1,7 +1,7 @@
 [
   {
     "key": "welcome",
-    "title": "Japan Rising - JX 1.1 ALPHA 2 R17.1",
+    "title": "Japan Rising - JX 1.1 ALPHA 2 R17.2",
     "desc": "Japan enters 1933 with a powerful fleet, limited industrial resources and competing demands from the Army and Navy. Invest in factories, shipping, training and reserves to prepare for conflict in China and across the Pacific. Choose Japan's future alliances and peace terms from the position we build.\n\nGarrisons defend local bases, Mountain Infantry handle difficult terrain and Marines lead opposed landings. Production priorities and regional agreements can support the forces you build.\n\nExpanded recruiting starts with 250 manpower and 0.6 extra manpower daily. The supplement rises to 1.5 in the Chinese war or 2.6 against Britain, America or the USSR. Rates replace one another; equipment and reinforcement still require industry and supplies.",
     "country": "JAP",
     "gate": "ai = no NOT = { ispuppet = JAP } NOT = { flag = JX_ACTIVE }",
@@ -184169,7 +184169,7 @@
   {
     "key": "unique_intro_d_19",
     "title": "Expeditionary Assault Division enters Japanese service",
-    "desc": "Assault infantry bring stronger firepower, offensive endurance and engineers for jungle, river and urban fighting. They cost more than ordinary infantry and sacrifice some defence. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.",
+    "desc": "Assault infantry bring stronger firepower, reduced attacking vulnerability and engineers for jungle, river and urban fighting. They cost more than ordinary infantry and sacrifice some defence. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.",
     "country": "JAP",
     "gate": "ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1100 NOT = { flag = JX_UNIQUE_INTRO_D_19_DONE } OR = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } AND = { owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } } } NOT = { flag = JX_UNIQUE_INTRO_D_19_IN_PROGRESS }",
     "actions": [

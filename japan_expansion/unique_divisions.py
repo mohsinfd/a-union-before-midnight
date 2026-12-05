@@ -79,6 +79,7 @@ def _gate(unit): return 'country = JAP flag = JX_'+active_flag(unit)
 def models(unit):
     info=CLASSES[unit]; templates=native.getall(_root(info['base']),'model'); out=[]
     longest_range=0
+    strongest_naval_attack=0
     for index in info['base_models']:
         m=deepcopy(templates[index])
         changes={}
@@ -91,9 +92,10 @@ def models(unit):
                      'airdetectioncapability':native.num(m,'airdetectioncapability')+1}
         elif unit=='d_14':
             longest_range=max(longest_range,round(native.num(m,'range')*2.2))
+            strongest_naval_attack=max(strongest_naval_attack,round(native.num(m,'navalattack')*.4,2))
             changes={'cost':round(native.num(m,'cost')*.9,2),'buildtime':round(native.num(m,'buildtime')*.9),
                      'range':longest_range,'surfacedetectioncapability':native.num(m,'surfacedetectioncapability')+5,
-                     'navalattack':round(native.num(m,'navalattack')*.4,2),
+                     'navalattack':strongest_naval_attack,
                      'softattack':0,'hardattack':0,'fuelconsumption':round(native.num(m,'fuelconsumption')*.85,3)}
         elif unit=='d_15':
             changes={'cost':round(native.num(m,'cost')*1.15,2),
@@ -108,8 +110,9 @@ def models(unit):
                      'maxspeed':round(native.num(m,'maxspeed')*.95),'fuelconsumption':round(native.num(m,'fuelconsumption')*1.1,3)}
         elif unit=='d_17':
             longest_range=max(longest_range,round(native.num(m,'range')*1.6))
+            strongest_naval_attack=max(strongest_naval_attack,round(native.num(m,'navalattack')*1.3,2))
             changes={'cost':round(native.num(m,'cost')*.95,2),'buildtime':round(native.num(m,'buildtime')*.95),
-                     'range':longest_range,'navalattack':round(native.num(m,'navalattack')*1.3,2),
+                     'range':longest_range,'navalattack':strongest_naval_attack,
                      'airdefence':round(native.num(m,'airdefence')*1.3,2),
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*1.25,3),
                      'softattack':round(native.num(m,'softattack')*.5,2),'hardattack':round(native.num(m,'hardattack')*.5,2)}
@@ -122,23 +125,23 @@ def models(unit):
         elif unit=='d_19':
             changes={'cost':round(native.num(m,'cost')*1.2,2),'buildtime':round(native.num(m,'buildtime')*1.05),
                      'softattack':round(native.num(m,'softattack')*1.25,2),
-                     'toughness':round(native.num(m,'toughness')*1.2,2),
+                     'toughness':round(native.num(m,'toughness')*.8,2),
                      'maxspeed':native.num(m,'maxspeed')+1,
                      'supplyconsumption':round(native.num(m,'supplyconsumption')*.8,3),
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*.75,3),
-                     'defensiveness':round(native.num(m,'defensiveness')*.95,2)}
+                     'defensiveness':round(native.num(m,'defensiveness')*1.05,2)}
         elif unit=='d_20':
             changes={'cost':round(native.num(m,'cost')*.85,2),'buildtime':round(native.num(m,'buildtime')*.85),
                      'manpower':9,'maxspeed':native.num(m,'maxspeed')+1,
                      'softattack':round(native.num(m,'softattack')*.85,2),'hardattack':round(native.num(m,'hardattack')*.65,2),
-                     'defensiveness':round(native.num(m,'defensiveness')*.85,2),
+                     'defensiveness':round(native.num(m,'defensiveness')*1.15,2),
                      'supplyconsumption':round(native.num(m,'supplyconsumption')*.65,3),
                      'transportweight':round(native.num(m,'transportweight')*.7,2)}
         elif unit=='d_21':
             changes={'cost':round(native.num(m,'cost')*.7,2),'buildtime':round(native.num(m,'buildtime')*.8),
                      'manpower':10,'maxspeed':round(native.num(m,'maxspeed')*.85,2),
                      'softattack':round(native.num(m,'softattack')*.85,2),'hardattack':round(native.num(m,'hardattack')*.7,2),
-                     'toughness':round(native.num(m,'toughness')*.85,2),'defensiveness':round(native.num(m,'defensiveness')*.85,2),
+                     'toughness':round(native.num(m,'toughness')*1.15,2),'defensiveness':round(native.num(m,'defensiveness')*1.15,2),
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*.55,3),
                      'supplyconsumption':round(native.num(m,'supplyconsumption')*.8,3),
                      'transportweight':round(native.num(m,'transportweight')*.6,2)}

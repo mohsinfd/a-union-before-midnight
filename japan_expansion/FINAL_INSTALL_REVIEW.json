@@ -1,5 +1,5 @@
 {
-  "version": "JX 1.1 ALPHA 2 R17.1",
+  "version": "JX 1.1 ALPHA 2 R17.2",
   "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
   "selected_mod": "Germany Overhaul Campaign",
   "shortcut": {
@@ -12,8 +12,8 @@
   "registered_modules": 43,
   "loaded_english_matches": 7965,
   "hashes": {
-    "JAPAN_RISING_BUILD.json": "42fe40ff2828d81b30b85832270bec8bb230d6324e47a53610aea2ee685ff128",
-    "config/mods.csv": "aea529d9d2f991dd58b0726c33c81a8c66cd02f79a50270a85f9dc8b67a97e0d",
+    "JAPAN_RISING_BUILD.json": "21dfb6a820d34700eadd414bf81bc2e1c973ac7f5f1c0c60cd0accbab22a7ba3",
+    "config/mods.csv": "6b21614307d5efdb48d6fd9ab89d6efb0fc4d1cf7d12b85b2682e2fa426ee28c",
     "db/events.txt": "6893d903da9edfb01a27d27d81874ed6a60d612767ed9651385e95759d758bf2",
     "db/events/japan_rising/activities.txt": "c92272fe0449b63e108ddd63bb1a656aed95050d903256d6e9e2b2196851858c",
     "db/events/japan_rising/air.txt": "994b7dc26a53d231540b9fba3ecbdad854c6a634e0dfe3ae578fcdb27b3261b9",

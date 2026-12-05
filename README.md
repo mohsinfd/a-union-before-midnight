@@ -1,8 +1,10 @@
-# Japan Rising - R17.1
+# Japan Rising - R17.2
 
 A human-Japan campaign for **Darkest Hour 1.05.2 + Blood and Iron v1.1**, beginning in 1933. Historical diplomacy through Pearl Harbor leads into alternative Pacific, Indian Ocean, Chinese, Soviet and American campaigns through 1950.
 
 This is the **japan-rising** branch of `mohsinfd/a-union-before-midnight`. The India project remains on its existing branches; this branch contains the separate Japan mod.
+
+R17.2 corrects vulnerability benefits and drawbacks across all specialist upgrades. All 51 model entries were reviewed; prices and research gates remain unchanged. See [the corrections](japan_expansion/R17_2_CHANGES.md) and [full unit statistics](japan_expansion/R17_2_UNIT_STATS.md).
 
 R17.1 removes added dark padding from unit cards, icons and research portraits. Existing saves remain compatible. See [the graphics fix](japan_expansion/R17_1_CHANGES.md).
 
@@ -10,7 +12,7 @@ R17 adds useful light mountain and motorised land formations, stronger assault i
 
 ## Download and install
 
-Download the source ZIP from [Releases](https://github.com/mohsinfd/a-union-before-midnight/releases/tag/japan-rising-r17.1), or clone this branch:
+Download the source ZIP from [Releases](https://github.com/mohsinfd/a-union-before-midnight/releases/tag/japan-rising-r17.2), or clone this branch:
 
 ```powershell
 git clone --branch japan-rising --single-branch https://github.com/mohsinfd/a-union-before-midnight.git
@@ -26,7 +28,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -GameRoot "C:\
 
 Alternatively, double-click **INSTALL.bat** and enter the two folder paths when prompted. The installer checks your local folders, clones the foundation into **Mods\Japan Rising JX1 Alpha2**, applies the mod, runs offline verification and creates a desktop shortcut. It **does not launch the game**. Close the game before installing; the builder refuses to overwrite a running session. The destination must be writable.
 
-For a new campaign, start **1933 as Japan** through **Japan Rising JX1 Alpha2**. Confirm **R15.3** in the scenario and welcome event. R15.3 also works with existing Japan Rising saves; restart the game after installing. The installer does not repair campaign state. Keep the extracted source folder because the shortcut uses its launcher.
+For a new campaign, start **1933 as Japan** through **Japan Rising JX1 Alpha2**. Confirm **R17.2** in the scenario and welcome event. R15.3 also works with existing Japan Rising saves; restart the game after installing. The installer does not repair campaign state. Keep the extracted source folder because the shortcut uses its launcher.
 
 R15 adds three geography-based enemy reactions and five situational military choices, with one shared staff commitment, costly voluntary cancellation and guarded delivery/refunds. Recover after carrier losses, choose Pacific defence or an Indian Ocean expedition, and fund a follow-up army for America. All R14.1 event IDs and logic are preserved. See [the R15 walkthrough](japan_expansion/R15_README.md).
 

@@ -1,4 +1,4 @@
-# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R17.1
+# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R17.2
 
 This catalogue is compiled into the installed event files. It lists every event, including technical receivers, cooldowns and verification. IDs and conditions below are generated from the same objects used by the build.
 
@@ -3216,7 +3216,7 @@ Total: 3198 events; 131 actionable decision entries. Counts include alternative 
 
 ## Exact events, gates and actions
 
-### 28600001: Japan Rising - JX 1.1 ALPHA 2 R17.1
+### 28600001: Japan Rising - JX 1.1 ALPHA 2 R17.2
 
 Country: JAP. Module: opening. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
@@ -348481,7 +348481,7 @@ event = {
 
 Country: JAP. Module: unique_unit_introductions. Earliest year: 1937. Triggered receiver: False. Persistent: True.
 
-Assault infantry bring stronger firepower, offensive endurance and engineers for jungle, river and urban fighting. They cost more than ordinary infantry and sacrifice some defence. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.
+Assault infantry bring stronger firepower, reduced attacking vulnerability and engineers for jungle, river and urban fighting. They cost more than ordinary infantry and sacrifice some defence. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.
 
 ```text
 # unique_intro_d_19:

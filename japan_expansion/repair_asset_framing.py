@@ -49,7 +49,7 @@ def main():
  for p in (b.HERE/'R17_PERSONNEL.json',docs/'R17_PERSONNEL.json'):p.write_text(json.dumps(personnel,indent=2)+'\n')
  result=dict(version=b.VERSION,passed=True,unit_cards_and_icons=len(cards),research_portraits=len(personnel['team_portraits']),unchanged_gameplay_and_save_files=len(before),stock_large_card_frame_preserved=True,decision_and_counter_assets_unchanged=True,game_run=False,qualification='Pixel, format and file-hash checks; no in-game visual execution.')
  (b.HERE/'R17_1_ASSET_AUDIT.json').write_text(json.dumps(result,indent=2)+'\n')
- report=json.loads((b.HERE/'R17_COLD_AUDIT.json').read_text());report.update(version=b.VERSION,asset_only_update=result,mechanics_test_version='R17',mechanics_retested=False)
+ report=json.loads((b.HERE/'R17_COLD_AUDIT.json').read_text());report.update(version=b.VERSION,asset_only_update=result,mechanics_test_version=report.get('mechanics_test_version',report['version']),mechanics_retested=False)
  (b.HERE/'R17_COLD_AUDIT.json').write_text(json.dumps(report,indent=2)+'\n')
  manifest=json.loads((b.TARGET/'JAPAN_RISING_BUILD.json').read_text());manifest.update(version=b.VERSION,spec_sha256=digest,state='installed-offline-validated',asset_revision='R17.1 no added dark padding');(b.TARGET/'JAPAN_RISING_BUILD.json').write_text(json.dumps(manifest,indent=2)+'\n')
  import portable_verify,FINAL_INSTALL_review

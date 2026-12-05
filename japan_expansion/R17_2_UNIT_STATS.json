@@ -1,0 +1,4874 @@
+[
+  {
+    "unit": "d_13",
+    "name": "Akizuki Anti-Air Escort Flotilla",
+    "base": "destroyer",
+    "attachment": false,
+    "techs": [
+      [
+        12000,
+        0
+      ],
+      [
+        3080,
+        1
+      ],
+      [
+        3090,
+        2
+      ]
+    ],
+    "models": [
+      {
+        "year": 1942,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.5",
+          "maxspeed": "34",
+          "surfacedetectioncapability": "3",
+          "subdetectioncapability": "12",
+          "visibility": "50",
+          "seadefence": "34",
+          "airdefence": "24",
+          "subattack": "14",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "8000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1500"
+            ]
+          ],
+          "cost": "1.495",
+          "buildtime": "598",
+          "airattack": "9.0",
+          "seaattack": "5.6",
+          "convoyattack": "5.6",
+          "airdetectioncapability": "7.0"
+        },
+        "ordinary_fields": {
+          "cost": "1.3",
+          "buildtime": "570",
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.5",
+          "maxspeed": "34",
+          "surfacedetectioncapability": "3",
+          "airdetectioncapability": "6",
+          "subdetectioncapability": "12",
+          "visibility": "50",
+          "seadefence": "34",
+          "airdefence": "24",
+          "seaattack": "7",
+          "convoyattack": "7",
+          "subattack": "14",
+          "airattack": "6",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "8000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1500"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.6",
+          "maxspeed": "35",
+          "surfacedetectioncapability": "4",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "23",
+          "subattack": "16",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "9000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1600"
+            ]
+          ],
+          "cost": "1.61",
+          "buildtime": "598",
+          "airattack": "10.5",
+          "seaattack": "6.4",
+          "convoyattack": "6.4",
+          "airdetectioncapability": "8.0"
+        },
+        "ordinary_fields": {
+          "cost": "1.4",
+          "buildtime": "570",
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.6",
+          "maxspeed": "35",
+          "surfacedetectioncapability": "4",
+          "airdetectioncapability": "7",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "23",
+          "seaattack": "8",
+          "convoyattack": "8",
+          "subattack": "16",
+          "airattack": "7",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "9000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1955,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.65",
+          "maxspeed": "35",
+          "surfacedetectioncapability": "4",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "21",
+          "subattack": "16",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "10000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.22",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1650"
+            ]
+          ],
+          "cost": "1.84",
+          "buildtime": "598",
+          "airattack": "13.5",
+          "seaattack": "6.4",
+          "convoyattack": "6.4",
+          "airdetectioncapability": "10.0"
+        },
+        "ordinary_fields": {
+          "cost": "1.6",
+          "buildtime": "570",
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.65",
+          "maxspeed": "35",
+          "surfacedetectioncapability": "4",
+          "airdetectioncapability": "9",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "21",
+          "seaattack": "8",
+          "convoyattack": "8",
+          "subattack": "16",
+          "airattack": "9",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "10000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.22",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1650"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-99",
+      "ATT_SNOW": "-50",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "-20",
+      "ATT_STORM": "-99",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "-50",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "0",
+      "ATT_HILL": "0",
+      "ATT_FOREST": "0",
+      "ATT_JUNGLE": "0",
+      "ATT_SWAMP": "0",
+      "ATT_URBAN": "0",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-99",
+      "DEF_SNOW": "-50",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "-20",
+      "DEF_STORM": "-99",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-50",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "0",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-80",
+      "MOV_SNOW": "-40",
+      "MOV_FROZEN": "-90",
+      "MOV_RAIN": "-30",
+      "MOV_STORM": "-70",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "0",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "0",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": [
+      "b_01",
+      "naval_asw",
+      "naval_anti_air_s",
+      "naval_radar_s",
+      "naval_fire_controll_s",
+      "naval_improved_hull_s"
+    ]
+  },
+  {
+    "unit": "d_14",
+    "name": "Maritime Flying Boat Wing",
+    "base": "naval_bomber",
+    "attachment": false,
+    "techs": [
+      [
+        4190,
+        0
+      ],
+      [
+        4200,
+        1
+      ],
+      [
+        4210,
+        2
+      ],
+      [
+        15140,
+        3
+      ],
+      [
+        15150,
+        4
+      ]
+    ],
+    "models": [
+      {
+        "year": 1938,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "300",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "2",
+          "strategicattack": "0",
+          "supplyconsumption": "1.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "13.5",
+          "buildtime": "216",
+          "range": "2750",
+          "surfacedetectioncapability": "6.0",
+          "navalattack": "1.6",
+          "softattack": "0",
+          "hardattack": "0",
+          "fuelconsumption": "2.55"
+        },
+        "ordinary_fields": {
+          "cost": "15",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "300",
+          "surfacedetectioncapability": "1",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "2",
+          "strategicattack": "0",
+          "softattack": "1",
+          "hardattack": "1",
+          "navalattack": "4",
+          "range": "1250",
+          "supplyconsumption": "1.0",
+          "fuelconsumption": "3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1942,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "350",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "3",
+          "strategicattack": "0",
+          "supplyconsumption": "1.2",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "14.4",
+          "buildtime": "216",
+          "range": "3300",
+          "surfacedetectioncapability": "7.0",
+          "navalattack": "2.4",
+          "softattack": "0",
+          "hardattack": "0",
+          "fuelconsumption": "2.55"
+        },
+        "ordinary_fields": {
+          "cost": "16",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "350",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "3",
+          "strategicattack": "0",
+          "softattack": "1",
+          "hardattack": "2",
+          "navalattack": "6",
+          "range": "1500",
+          "supplyconsumption": "1.2",
+          "fuelconsumption": "3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1943,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "400",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "3",
+          "strategicattack": "0",
+          "supplyconsumption": "1.4",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "16.2",
+          "buildtime": "216",
+          "range": "4400",
+          "surfacedetectioncapability": "7.0",
+          "navalattack": "2.8",
+          "softattack": "0",
+          "hardattack": "0",
+          "fuelconsumption": "2.72"
+        },
+        "ordinary_fields": {
+          "cost": "18",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "400",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "3",
+          "strategicattack": "0",
+          "softattack": "2",
+          "hardattack": "3",
+          "navalattack": "7",
+          "range": "2000",
+          "supplyconsumption": "1.4",
+          "fuelconsumption": "3.2",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 3,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "500",
+          "airdetectioncapability": "1",
+          "surfacedefence": "12",
+          "airdefence": "18",
+          "airattack": "3",
+          "strategicattack": "2",
+          "supplyconsumption": "2.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "18.9",
+          "buildtime": "216",
+          "range": "4400",
+          "surfacedetectioncapability": "7.0",
+          "navalattack": "2.8",
+          "softattack": "0",
+          "hardattack": "0",
+          "fuelconsumption": "2.975"
+        },
+        "ordinary_fields": {
+          "cost": "21",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "500",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "12",
+          "airdefence": "18",
+          "airattack": "3",
+          "strategicattack": "2",
+          "softattack": "3",
+          "hardattack": "3",
+          "navalattack": "6",
+          "range": "1500",
+          "supplyconsumption": "2.0",
+          "fuelconsumption": "3.5",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1949,
+        "model": 4,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "700",
+          "airdetectioncapability": "1",
+          "surfacedefence": "10",
+          "airdefence": "12",
+          "airattack": "3",
+          "strategicattack": "3",
+          "supplyconsumption": "2.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "19.8",
+          "buildtime": "216",
+          "range": "4400",
+          "surfacedetectioncapability": "7.0",
+          "navalattack": "3.2",
+          "softattack": "0",
+          "hardattack": "0",
+          "fuelconsumption": "2.975"
+        },
+        "ordinary_fields": {
+          "cost": "22",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "700",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "10",
+          "airdefence": "12",
+          "airattack": "3",
+          "strategicattack": "3",
+          "softattack": "4",
+          "hardattack": "4",
+          "navalattack": "8",
+          "range": "2000",
+          "supplyconsumption": "2.0",
+          "fuelconsumption": "3.5",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-99",
+      "ATT_SNOW": "-50",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "-30",
+      "ATT_STORM": "-99",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "-30",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-20",
+      "ATT_JUNGLE": "-20",
+      "ATT_SWAMP": "-20",
+      "ATT_URBAN": "-50",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-99",
+      "DEF_SNOW": "-50",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "-30",
+      "DEF_STORM": "-99",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "0",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-80",
+      "MOV_SNOW": "-40",
+      "MOV_FROZEN": "0",
+      "MOV_RAIN": "-30",
+      "MOV_STORM": "-70",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "0",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "0",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": [
+      "escort"
+    ]
+  },
+  {
+    "unit": "d_15",
+    "name": "Teishin Airborne Division",
+    "base": "paratrooper",
+    "attachment": false,
+    "techs": [
+      [
+        1680,
+        0
+      ],
+      [
+        1690,
+        1
+      ],
+      [
+        1700,
+        2
+      ],
+      [
+        1710,
+        3
+      ]
+    ],
+    "models": [
+      {
+        "year": 1942,
+        "model": 0,
+        "fields": {
+          "manpower": "9",
+          "maxspeed": "6",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "12",
+          "hardattack": "1",
+          "airattack": "1",
+          "transportweight": "7",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "8"
+            ],
+            [
+              "anti_tank",
+              "4"
+            ],
+            [
+              "anti_air",
+              "28"
+            ]
+          ],
+          "cost": "11.5",
+          "buildtime": "451",
+          "defaultorganisation": "43.0",
+          "morale": "48.0",
+          "supplyconsumption": "0.81"
+        },
+        "ordinary_fields": {
+          "cost": "10",
+          "buildtime": "410",
+          "manpower": "9",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "12",
+          "hardattack": "1",
+          "airattack": "1",
+          "transportweight": "7",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "8"
+            ],
+            [
+              "anti_tank",
+              "4"
+            ],
+            [
+              "anti_air",
+              "28"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1944,
+        "model": 1,
+        "fields": {
+          "manpower": "9",
+          "maxspeed": "6",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "13",
+          "hardattack": "4",
+          "airattack": "2",
+          "transportweight": "7",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "16"
+            ],
+            [
+              "anti_tank",
+              "5"
+            ],
+            [
+              "anti_air",
+              "45"
+            ]
+          ],
+          "cost": "11.5",
+          "buildtime": "451",
+          "defaultorganisation": "43.0",
+          "morale": "48.0",
+          "supplyconsumption": "0.81"
+        },
+        "ordinary_fields": {
+          "cost": "10",
+          "buildtime": "410",
+          "manpower": "9",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "13",
+          "hardattack": "4",
+          "airattack": "2",
+          "transportweight": "7",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "16"
+            ],
+            [
+              "anti_tank",
+              "5"
+            ],
+            [
+              "anti_air",
+              "45"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1947,
+        "model": 2,
+        "fields": {
+          "manpower": "9",
+          "maxspeed": "6",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "14",
+          "hardattack": "4",
+          "airattack": "2",
+          "transportweight": "7",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "28"
+            ],
+            [
+              "heavy_artillery",
+              "6"
+            ],
+            [
+              "anti_tank",
+              "12"
+            ],
+            [
+              "anti_air",
+              "44"
+            ]
+          ],
+          "cost": "11.5",
+          "buildtime": "451",
+          "defaultorganisation": "43.0",
+          "morale": "48.0",
+          "supplyconsumption": "0.9"
+        },
+        "ordinary_fields": {
+          "cost": "10",
+          "buildtime": "410",
+          "manpower": "9",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "14",
+          "hardattack": "4",
+          "airattack": "2",
+          "transportweight": "7",
+          "supplyconsumption": "1",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "28"
+            ],
+            [
+              "heavy_artillery",
+              "6"
+            ],
+            [
+              "anti_tank",
+              "12"
+            ],
+            [
+              "anti_air",
+              "44"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1950,
+        "model": 3,
+        "fields": {
+          "manpower": "9",
+          "maxspeed": "6",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "14",
+          "hardattack": "5",
+          "airattack": "3",
+          "transportweight": "7",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "34"
+            ],
+            [
+              "heavy_artillery",
+              "6"
+            ],
+            [
+              "anti_tank",
+              "14"
+            ],
+            [
+              "anti_air",
+              "52"
+            ]
+          ],
+          "cost": "11.5",
+          "buildtime": "451",
+          "defaultorganisation": "43.0",
+          "morale": "48.0",
+          "supplyconsumption": "0.9"
+        },
+        "ordinary_fields": {
+          "cost": "10",
+          "buildtime": "410",
+          "manpower": "9",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "14",
+          "hardattack": "5",
+          "airattack": "3",
+          "transportweight": "7",
+          "supplyconsumption": "1",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.15",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.55",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "9000"
+            ],
+            [
+              "artillery",
+              "34"
+            ],
+            [
+              "heavy_artillery",
+              "6"
+            ],
+            [
+              "anti_tank",
+              "14"
+            ],
+            [
+              "anti_air",
+              "52"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-85",
+      "ATT_SNOW": "-40",
+      "ATT_FROZEN": "-25",
+      "ATT_RAIN": "-20",
+      "ATT_STORM": "-65",
+      "ATT_MUDDY": "-15",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "-65",
+      "ATT_MOUNTAIN": "-40",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-25",
+      "ATT_JUNGLE": "-65",
+      "ATT_SWAMP": "-55",
+      "ATT_URBAN": "-30",
+      "ATT_RIVER": "-25",
+      "ATT_SHORE": "-40",
+      "ATT_FORT": "-20",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-85",
+      "DEF_SNOW": "-40",
+      "DEF_FROZEN": "-25",
+      "DEF_RAIN": "-20",
+      "DEF_STORM": "-65",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "5",
+      "DEF_DESERT": "-59",
+      "DEF_MOUNTAIN": "-20",
+      "DEF_HILL": "4",
+      "DEF_FOREST": "-7",
+      "DEF_JUNGLE": "-51",
+      "DEF_SWAMP": "-41",
+      "DEF_URBAN": "-2",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-90",
+      "MOV_SNOW": "-15",
+      "MOV_FROZEN": "-12",
+      "MOV_RAIN": "-18",
+      "MOV_STORM": "-35",
+      "MOV_MUDDY": "-65",
+      "MOV_NIGHT": "-70",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "-20",
+      "MOV_MOUNTAIN": "-15",
+      "MOV_HILL": "-8",
+      "MOV_FOREST": "-10",
+      "MOV_JUNGLE": "-30",
+      "MOV_SWAMP": "-20",
+      "MOV_URBAN": "-5"
+    },
+    "attachments": [
+      "glider_armor",
+      "glider_artillery"
+    ]
+  },
+  {
+    "unit": "d_16",
+    "name": "Naval Long-Range Fighter Wing",
+    "base": "multi_role",
+    "attachment": false,
+    "techs": [
+      [
+        4070,
+        0
+      ],
+      [
+        4100,
+        1
+      ],
+      [
+        4350,
+        2
+      ],
+      [
+        15030,
+        3
+      ]
+    ],
+    "models": [
+      {
+        "year": 1940,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "surfacedetectioncapability": "6",
+          "airdetectioncapability": "8",
+          "surfacedefence": "6",
+          "airattack": "6",
+          "strategicattack": "0",
+          "softattack": "4",
+          "hardattack": "1",
+          "navalattack": "1",
+          "supplyconsumption": "1.2",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ],
+          "cost": "21.0",
+          "buildtime": "200",
+          "range": "1100",
+          "airdefence": "10.35",
+          "maxspeed": "570",
+          "fuelconsumption": "2.09"
+        },
+        "ordinary_fields": {
+          "cost": "20",
+          "buildtime": "210",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "maxspeed": "600",
+          "surfacedetectioncapability": "6",
+          "airdetectioncapability": "8",
+          "surfacedefence": "6",
+          "airdefence": "9",
+          "airattack": "6",
+          "strategicattack": "0",
+          "softattack": "4",
+          "hardattack": "1",
+          "navalattack": "1",
+          "range": "550",
+          "supplyconsumption": "1.2",
+          "fuelconsumption": "1.9",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1943,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "surfacedetectioncapability": "7",
+          "airdetectioncapability": "9",
+          "surfacedefence": "6",
+          "airattack": "7",
+          "strategicattack": "0",
+          "softattack": "5",
+          "hardattack": "3",
+          "navalattack": "2",
+          "supplyconsumption": "1.3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ],
+          "cost": "22.05",
+          "buildtime": "200",
+          "range": "1500",
+          "airdefence": "9.2",
+          "maxspeed": "618",
+          "fuelconsumption": "2.2"
+        },
+        "ordinary_fields": {
+          "cost": "21",
+          "buildtime": "210",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "maxspeed": "650",
+          "surfacedetectioncapability": "7",
+          "airdetectioncapability": "9",
+          "surfacedefence": "6",
+          "airdefence": "8",
+          "airattack": "7",
+          "strategicattack": "0",
+          "softattack": "5",
+          "hardattack": "3",
+          "navalattack": "2",
+          "range": "750",
+          "supplyconsumption": "1.3",
+          "fuelconsumption": "2.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "surfacedetectioncapability": "8",
+          "airdetectioncapability": "10",
+          "surfacedefence": "6",
+          "airattack": "8",
+          "strategicattack": "0",
+          "softattack": "5",
+          "hardattack": "3",
+          "navalattack": "2",
+          "supplyconsumption": "1.3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ],
+          "cost": "23.1",
+          "buildtime": "200",
+          "range": "1500",
+          "airdefence": "8.05",
+          "maxspeed": "618",
+          "fuelconsumption": "2.2"
+        },
+        "ordinary_fields": {
+          "cost": "22",
+          "buildtime": "210",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "maxspeed": "650",
+          "surfacedetectioncapability": "8",
+          "airdetectioncapability": "10",
+          "surfacedefence": "6",
+          "airdefence": "7",
+          "airattack": "8",
+          "strategicattack": "0",
+          "softattack": "5",
+          "hardattack": "3",
+          "navalattack": "2",
+          "range": "650",
+          "supplyconsumption": "1.3",
+          "fuelconsumption": "2.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1948,
+        "model": 3,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "surfacedetectioncapability": "7",
+          "airdetectioncapability": "11",
+          "surfacedefence": "3",
+          "airattack": "8",
+          "strategicattack": "0",
+          "softattack": "5",
+          "hardattack": "2",
+          "navalattack": "2",
+          "supplyconsumption": "1.6",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ],
+          "cost": "25.2",
+          "buildtime": "200",
+          "range": "1500",
+          "airdefence": "6.9",
+          "maxspeed": "808",
+          "fuelconsumption": "2.53"
+        },
+        "ordinary_fields": {
+          "cost": "24",
+          "buildtime": "210",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "manpower": "1",
+          "maxspeed": "850",
+          "surfacedetectioncapability": "7",
+          "airdetectioncapability": "11",
+          "surfacedefence": "3",
+          "airdefence": "6",
+          "airattack": "8",
+          "strategicattack": "0",
+          "softattack": "5",
+          "hardattack": "2",
+          "navalattack": "2",
+          "range": "700",
+          "supplyconsumption": "1.6",
+          "fuelconsumption": "2.3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "fighter",
+              "100"
+            ],
+            [
+              "manpower",
+              "100"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-99",
+      "ATT_SNOW": "-50",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "-30",
+      "ATT_STORM": "-99",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "-30",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-20",
+      "ATT_JUNGLE": "-20",
+      "ATT_SWAMP": "-20",
+      "ATT_URBAN": "-50",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-99",
+      "DEF_SNOW": "-50",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "-30",
+      "DEF_STORM": "-99",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "0",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-80",
+      "MOV_SNOW": "-40",
+      "MOV_FROZEN": "0",
+      "MOV_RAIN": "-30",
+      "MOV_STORM": "-70",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "0",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "0",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": []
+  },
+  {
+    "unit": "d_17",
+    "name": "Long-Range Naval Attack Wing",
+    "base": "naval_bomber",
+    "attachment": false,
+    "techs": [
+      [
+        4190,
+        0
+      ],
+      [
+        4200,
+        1
+      ],
+      [
+        4210,
+        2
+      ],
+      [
+        15140,
+        3
+      ],
+      [
+        15150,
+        4
+      ]
+    ],
+    "models": [
+      {
+        "year": 1938,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "300",
+          "surfacedetectioncapability": "1",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airattack": "2",
+          "strategicattack": "0",
+          "supplyconsumption": "1.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "14.25",
+          "buildtime": "228",
+          "range": "2000",
+          "navalattack": "5.2",
+          "airdefence": "39.0",
+          "fuelconsumption": "3.75",
+          "softattack": "0.5",
+          "hardattack": "0.5"
+        },
+        "ordinary_fields": {
+          "cost": "15",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "300",
+          "surfacedetectioncapability": "1",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "2",
+          "strategicattack": "0",
+          "softattack": "1",
+          "hardattack": "1",
+          "navalattack": "4",
+          "range": "1250",
+          "supplyconsumption": "1.0",
+          "fuelconsumption": "3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1941,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "350",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airattack": "3",
+          "strategicattack": "0",
+          "supplyconsumption": "1.2",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "15.2",
+          "buildtime": "228",
+          "range": "2400",
+          "navalattack": "7.8",
+          "airdefence": "39.0",
+          "fuelconsumption": "3.75",
+          "softattack": "0.5",
+          "hardattack": "1.0"
+        },
+        "ordinary_fields": {
+          "cost": "16",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "350",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "3",
+          "strategicattack": "0",
+          "softattack": "1",
+          "hardattack": "2",
+          "navalattack": "6",
+          "range": "1500",
+          "supplyconsumption": "1.2",
+          "fuelconsumption": "3",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1943,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "400",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airattack": "3",
+          "strategicattack": "0",
+          "supplyconsumption": "1.4",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "17.1",
+          "buildtime": "228",
+          "range": "3200",
+          "navalattack": "9.1",
+          "airdefence": "39.0",
+          "fuelconsumption": "4.0",
+          "softattack": "1.0",
+          "hardattack": "1.5"
+        },
+        "ordinary_fields": {
+          "cost": "18",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "400",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "16",
+          "airdefence": "30",
+          "airattack": "3",
+          "strategicattack": "0",
+          "softattack": "2",
+          "hardattack": "3",
+          "navalattack": "7",
+          "range": "2000",
+          "supplyconsumption": "1.4",
+          "fuelconsumption": "3.2",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 3,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "500",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "12",
+          "airattack": "3",
+          "strategicattack": "2",
+          "supplyconsumption": "2.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "19.95",
+          "buildtime": "228",
+          "range": "3200",
+          "navalattack": "9.1",
+          "airdefence": "23.4",
+          "fuelconsumption": "4.375",
+          "softattack": "1.5",
+          "hardattack": "1.5"
+        },
+        "ordinary_fields": {
+          "cost": "21",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "500",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "12",
+          "airdefence": "18",
+          "airattack": "3",
+          "strategicattack": "2",
+          "softattack": "3",
+          "hardattack": "3",
+          "navalattack": "6",
+          "range": "1500",
+          "supplyconsumption": "2.0",
+          "fuelconsumption": "3.5",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1949,
+        "model": 4,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "700",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "10",
+          "airattack": "3",
+          "strategicattack": "3",
+          "supplyconsumption": "2.0",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ],
+          "cost": "20.9",
+          "buildtime": "228",
+          "range": "3200",
+          "navalattack": "10.4",
+          "airdefence": "15.6",
+          "fuelconsumption": "4.375",
+          "softattack": "2.0",
+          "hardattack": "2.0"
+        },
+        "ordinary_fields": {
+          "cost": "22",
+          "buildtime": "240",
+          "defaultorganisation": "30",
+          "morale": "25",
+          "manpower": "2.2",
+          "maxspeed": "700",
+          "surfacedetectioncapability": "2",
+          "airdetectioncapability": "1",
+          "surfacedefence": "10",
+          "airdefence": "12",
+          "airattack": "3",
+          "strategicattack": "3",
+          "softattack": "4",
+          "hardattack": "4",
+          "navalattack": "8",
+          "range": "2000",
+          "supplyconsumption": "2.0",
+          "fuelconsumption": "3.5",
+          "upgrade_time_factor": "0.60",
+          "upgrade_cost_factor": "0.50",
+          "reinforce_time": "0.60",
+          "reinforce_cost": "0.50",
+          "equipment": [
+            [
+              "bomber",
+              "100"
+            ],
+            [
+              "manpower",
+              "600"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-99",
+      "ATT_SNOW": "-50",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "-30",
+      "ATT_STORM": "-99",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "-30",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-20",
+      "ATT_JUNGLE": "-20",
+      "ATT_SWAMP": "-20",
+      "ATT_URBAN": "-50",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-99",
+      "DEF_SNOW": "-50",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "-30",
+      "DEF_STORM": "-99",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "0",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-80",
+      "MOV_SNOW": "-40",
+      "MOV_FROZEN": "0",
+      "MOV_RAIN": "-30",
+      "MOV_STORM": "-70",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "0",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "0",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": [
+      "escort"
+    ]
+  },
+  {
+    "unit": "d_18",
+    "name": "Economical Escort Flotilla",
+    "base": "destroyer",
+    "attachment": false,
+    "techs": [
+      [
+        12000,
+        0
+      ],
+      [
+        3080,
+        1
+      ],
+      [
+        3090,
+        2
+      ]
+    ],
+    "models": [
+      {
+        "year": 1944,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.5",
+          "surfacedetectioncapability": "3",
+          "airdetectioncapability": "6",
+          "subdetectioncapability": "12",
+          "visibility": "50",
+          "seadefence": "34",
+          "airdefence": "24",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "supplyconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1500"
+            ]
+          ],
+          "cost": "1.04",
+          "buildtime": "456",
+          "range": "5200",
+          "maxspeed": "27.2",
+          "seaattack": "3.85",
+          "convoyattack": "3.85",
+          "airattack": "4.8",
+          "subattack": "16.8",
+          "fuelconsumption": "0.225"
+        },
+        "ordinary_fields": {
+          "cost": "1.3",
+          "buildtime": "570",
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.5",
+          "maxspeed": "34",
+          "surfacedetectioncapability": "3",
+          "airdetectioncapability": "6",
+          "subdetectioncapability": "12",
+          "visibility": "50",
+          "seadefence": "34",
+          "airdefence": "24",
+          "seaattack": "7",
+          "convoyattack": "7",
+          "subattack": "14",
+          "airattack": "6",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "8000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1500"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.6",
+          "surfacedetectioncapability": "4",
+          "airdetectioncapability": "7",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "23",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "supplyconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1600"
+            ]
+          ],
+          "cost": "1.12",
+          "buildtime": "456",
+          "range": "5850",
+          "maxspeed": "28.0",
+          "seaattack": "4.4",
+          "convoyattack": "4.4",
+          "airattack": "5.6",
+          "subattack": "19.2",
+          "fuelconsumption": "0.225"
+        },
+        "ordinary_fields": {
+          "cost": "1.4",
+          "buildtime": "570",
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.6",
+          "maxspeed": "35",
+          "surfacedetectioncapability": "4",
+          "airdetectioncapability": "7",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "23",
+          "seaattack": "8",
+          "convoyattack": "8",
+          "subattack": "16",
+          "airattack": "7",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "9000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.2",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1600"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1955,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.65",
+          "surfacedetectioncapability": "4",
+          "airdetectioncapability": "9",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "21",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "supplyconsumption": "0.3",
+          "distance": "0.22",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1650"
+            ]
+          ],
+          "cost": "1.28",
+          "buildtime": "456",
+          "range": "6500",
+          "maxspeed": "28.0",
+          "seaattack": "4.4",
+          "convoyattack": "4.4",
+          "airattack": "7.2",
+          "subattack": "19.2",
+          "fuelconsumption": "0.225"
+        },
+        "ordinary_fields": {
+          "cost": "1.6",
+          "buildtime": "570",
+          "defaultorganisation": "20",
+          "morale": "30",
+          "manpower": "1.65",
+          "maxspeed": "35",
+          "surfacedetectioncapability": "4",
+          "airdetectioncapability": "9",
+          "subdetectioncapability": "14",
+          "visibility": "50",
+          "seadefence": "33",
+          "airdefence": "21",
+          "seaattack": "8",
+          "convoyattack": "8",
+          "subattack": "16",
+          "airattack": "9",
+          "shorebombardment": "2",
+          "transportcapability": "0",
+          "range": "10000",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.3",
+          "distance": "0.22",
+          "reinforce_time": "0.4",
+          "reinforce_cost": "0.6",
+          "equipment": [
+            [
+              "destroyer",
+              "5"
+            ],
+            [
+              "manpower",
+              "1650"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-99",
+      "ATT_SNOW": "-50",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "-20",
+      "ATT_STORM": "-99",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "-50",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "0",
+      "ATT_HILL": "0",
+      "ATT_FOREST": "0",
+      "ATT_JUNGLE": "0",
+      "ATT_SWAMP": "0",
+      "ATT_URBAN": "0",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-99",
+      "DEF_SNOW": "-50",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "-20",
+      "DEF_STORM": "-99",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-50",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "0",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-80",
+      "MOV_SNOW": "-40",
+      "MOV_FROZEN": "-90",
+      "MOV_RAIN": "-30",
+      "MOV_STORM": "-70",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "0",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "0",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": [
+      "b_01",
+      "naval_asw",
+      "naval_anti_air_s",
+      "naval_radar_s",
+      "naval_fire_controll_s",
+      "naval_improved_hull_s"
+    ]
+  },
+  {
+    "unit": "d_19",
+    "name": "Expeditionary Assault Division",
+    "base": "infantry",
+    "attachment": false,
+    "techs": [
+      [
+        1100,
+        0
+      ],
+      [
+        1110,
+        1
+      ],
+      [
+        1120,
+        2
+      ],
+      [
+        1130,
+        3
+      ],
+      [
+        1140,
+        4
+      ]
+    ],
+    "models": [
+      {
+        "year": 1937,
+        "model": 0,
+        "fields": {
+          "manpower": "13",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "100",
+          "suppression": "4",
+          "airdefence": "14",
+          "hardattack": "2",
+          "airattack": "1",
+          "transportweight": "10",
+          "upgrade_time_factor": "0.28",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "200"
+            ],
+            [
+              "horses",
+              "5000"
+            ],
+            [
+              "artillery",
+              "165"
+            ],
+            [
+              "heavy_artillery",
+              "12"
+            ],
+            [
+              "anti_tank",
+              "40"
+            ],
+            [
+              "anti_air",
+              "10"
+            ]
+          ],
+          "cost": "6.0",
+          "buildtime": "304",
+          "softattack": "12.5",
+          "toughness": "32.0",
+          "maxspeed": "7.0",
+          "supplyconsumption": "0.8",
+          "fuelconsumption": "0.225",
+          "defensiveness": "36.75"
+        },
+        "ordinary_fields": {
+          "cost": "5",
+          "buildtime": "290",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "4",
+          "airdefence": "14",
+          "softattack": "10",
+          "hardattack": "2",
+          "airattack": "1",
+          "transportweight": "10",
+          "supplyconsumption": "1",
+          "fuelconsumption": "0.3",
+          "upgrade_time_factor": "0.28",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "200"
+            ],
+            [
+              "horses",
+              "5000"
+            ],
+            [
+              "artillery",
+              "165"
+            ],
+            [
+              "heavy_artillery",
+              "12"
+            ],
+            [
+              "anti_tank",
+              "40"
+            ],
+            [
+              "anti_air",
+              "10"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1939,
+        "model": 1,
+        "fields": {
+          "manpower": "13",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "95",
+          "suppression": "4",
+          "airdefence": "14",
+          "hardattack": "2",
+          "airattack": "1",
+          "transportweight": "10",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "1137"
+            ],
+            [
+              "horses",
+              "4842"
+            ],
+            [
+              "artillery",
+              "194"
+            ],
+            [
+              "heavy_artillery",
+              "18"
+            ],
+            [
+              "anti_tank",
+              "75"
+            ],
+            [
+              "anti_air",
+              "12"
+            ]
+          ],
+          "cost": "6.0",
+          "buildtime": "304",
+          "softattack": "13.75",
+          "toughness": "32.0",
+          "maxspeed": "7.0",
+          "supplyconsumption": "0.88",
+          "fuelconsumption": "0.375",
+          "defensiveness": "36.75"
+        },
+        "ordinary_fields": {
+          "cost": "5",
+          "buildtime": "290",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "4",
+          "airdefence": "14",
+          "softattack": "11",
+          "hardattack": "2",
+          "airattack": "1",
+          "transportweight": "10",
+          "supplyconsumption": "1.1",
+          "fuelconsumption": "0.5",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "1137"
+            ],
+            [
+              "horses",
+              "4842"
+            ],
+            [
+              "artillery",
+              "194"
+            ],
+            [
+              "heavy_artillery",
+              "18"
+            ],
+            [
+              "anti_tank",
+              "75"
+            ],
+            [
+              "anti_air",
+              "12"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1942,
+        "model": 2,
+        "fields": {
+          "manpower": "13",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "95",
+          "suppression": "4",
+          "airdefence": "14",
+          "hardattack": "4",
+          "airattack": "2",
+          "transportweight": "10",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "1053"
+            ],
+            [
+              "horses",
+              "4640"
+            ],
+            [
+              "artillery",
+              "204"
+            ],
+            [
+              "heavy_artillery",
+              "24"
+            ],
+            [
+              "anti_tank",
+              "45"
+            ],
+            [
+              "anti_air",
+              "13"
+            ]
+          ],
+          "cost": "6.0",
+          "buildtime": "304",
+          "softattack": "16.25",
+          "toughness": "32.0",
+          "maxspeed": "7.0",
+          "supplyconsumption": "0.88",
+          "fuelconsumption": "0.375",
+          "defensiveness": "36.75"
+        },
+        "ordinary_fields": {
+          "cost": "5",
+          "buildtime": "290",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "4",
+          "airdefence": "14",
+          "softattack": "13",
+          "hardattack": "4",
+          "airattack": "2",
+          "transportweight": "10",
+          "supplyconsumption": "1.1",
+          "fuelconsumption": "0.5",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "1053"
+            ],
+            [
+              "horses",
+              "4640"
+            ],
+            [
+              "artillery",
+              "204"
+            ],
+            [
+              "heavy_artillery",
+              "24"
+            ],
+            [
+              "anti_tank",
+              "45"
+            ],
+            [
+              "anti_air",
+              "13"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 3,
+        "fields": {
+          "manpower": "13",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "95",
+          "suppression": "5",
+          "airdefence": "14",
+          "hardattack": "5",
+          "airattack": "3",
+          "transportweight": "10",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "736"
+            ],
+            [
+              "horses",
+              "4032"
+            ],
+            [
+              "artillery",
+              "82"
+            ],
+            [
+              "heavy_artillery",
+              "60"
+            ],
+            [
+              "anti_tank",
+              "45"
+            ],
+            [
+              "anti_air",
+              "15"
+            ]
+          ],
+          "cost": "6.0",
+          "buildtime": "304",
+          "softattack": "16.25",
+          "toughness": "32.0",
+          "maxspeed": "7.0",
+          "supplyconsumption": "0.88",
+          "fuelconsumption": "0.375",
+          "defensiveness": "36.75"
+        },
+        "ordinary_fields": {
+          "cost": "5",
+          "buildtime": "290",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "5",
+          "airdefence": "14",
+          "softattack": "13",
+          "hardattack": "5",
+          "airattack": "3",
+          "transportweight": "10",
+          "supplyconsumption": "1.1",
+          "fuelconsumption": "0.5",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "736"
+            ],
+            [
+              "horses",
+              "4032"
+            ],
+            [
+              "artillery",
+              "82"
+            ],
+            [
+              "heavy_artillery",
+              "60"
+            ],
+            [
+              "anti_tank",
+              "45"
+            ],
+            [
+              "anti_air",
+              "15"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1948,
+        "model": 4,
+        "fields": {
+          "manpower": "13",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "95",
+          "suppression": "5",
+          "airdefence": "14",
+          "hardattack": "5",
+          "airattack": "3",
+          "transportweight": "10",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "2000"
+            ],
+            [
+              "horses",
+              "2500"
+            ],
+            [
+              "artillery",
+              "210"
+            ],
+            [
+              "heavy_artillery",
+              "60"
+            ],
+            [
+              "anti_tank",
+              "50"
+            ],
+            [
+              "anti_air",
+              "25"
+            ]
+          ],
+          "cost": "6.0",
+          "buildtime": "304",
+          "softattack": "17.5",
+          "toughness": "32.0",
+          "maxspeed": "7.0",
+          "supplyconsumption": "0.88",
+          "fuelconsumption": "0.375",
+          "defensiveness": "36.75"
+        },
+        "ordinary_fields": {
+          "cost": "5",
+          "buildtime": "290",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "5",
+          "airdefence": "14",
+          "softattack": "14",
+          "hardattack": "5",
+          "airattack": "3",
+          "transportweight": "10",
+          "supplyconsumption": "1.1",
+          "fuelconsumption": "0.5",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "2000"
+            ],
+            [
+              "horses",
+              "2500"
+            ],
+            [
+              "artillery",
+              "210"
+            ],
+            [
+              "heavy_artillery",
+              "60"
+            ],
+            [
+              "anti_tank",
+              "50"
+            ],
+            [
+              "anti_air",
+              "25"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-85",
+      "ATT_SNOW": "-40",
+      "ATT_FROZEN": "-25",
+      "ATT_RAIN": "-20",
+      "ATT_STORM": "-65",
+      "ATT_MUDDY": "-20",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "-70",
+      "ATT_MOUNTAIN": "-40",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-15.0",
+      "ATT_JUNGLE": "-50.0",
+      "ATT_SWAMP": "-60",
+      "ATT_URBAN": "-15.0",
+      "ATT_RIVER": "-10.0",
+      "ATT_SHORE": "-60",
+      "ATT_FORT": "-30",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-85",
+      "DEF_SNOW": "-40",
+      "DEF_FROZEN": "-25",
+      "DEF_RAIN": "-20",
+      "DEF_STORM": "-65",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "5",
+      "DEF_DESERT": "-65",
+      "DEF_MOUNTAIN": "-20",
+      "DEF_HILL": "4",
+      "DEF_FOREST": "-7",
+      "DEF_JUNGLE": "-58",
+      "DEF_SWAMP": "-48",
+      "DEF_URBAN": "-2",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-90",
+      "MOV_SNOW": "-20",
+      "MOV_FROZEN": "-15",
+      "MOV_RAIN": "-20",
+      "MOV_STORM": "-40",
+      "MOV_MUDDY": "-70",
+      "MOV_NIGHT": "-70",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "-25",
+      "MOV_MOUNTAIN": "-20",
+      "MOV_HILL": "-10",
+      "MOV_FOREST": "-5.0",
+      "MOV_JUNGLE": "-20.0",
+      "MOV_SWAMP": "-25",
+      "MOV_URBAN": "-5"
+    },
+    "attachments": [
+      "b_02",
+      "b_03",
+      "artillery",
+      "super_heavy_artillery",
+      "medium_armor",
+      "anti_air",
+      "cavalry_brigade",
+      "tank_destroyer",
+      "light_armor_brigade",
+      "amph_armor",
+      "heavy_armor",
+      "super_heavy_armor",
+      "armored_car",
+      "engineer",
+      "police"
+    ]
+  },
+  {
+    "unit": "d_20",
+    "name": "Light Mountain Division",
+    "base": "bergsjaeger",
+    "attachment": false,
+    "techs": [
+      [
+        1250,
+        0
+      ],
+      [
+        1260,
+        1
+      ],
+      [
+        1270,
+        2
+      ],
+      [
+        1280,
+        3
+      ],
+      [
+        1290,
+        4
+      ]
+    ],
+    "models": [
+      {
+        "year": 1935,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "35",
+          "morale": "40",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "airattack": "2",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "cost": "5.1",
+          "buildtime": "357",
+          "manpower": "9",
+          "maxspeed": "7.0",
+          "softattack": "9.35",
+          "hardattack": "1.3",
+          "defensiveness": "40.25",
+          "supplyconsumption": "0.585",
+          "transportweight": "5.6"
+        },
+        "ordinary_fields": {
+          "cost": "6",
+          "buildtime": "420",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "100",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "11",
+          "hardattack": "2",
+          "airattack": "2",
+          "transportweight": "8",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "680"
+            ],
+            [
+              "horses",
+              "5230"
+            ],
+            [
+              "artillery",
+              "48"
+            ],
+            [
+              "heavy_artillery",
+              "12"
+            ],
+            [
+              "anti_tank",
+              "12"
+            ],
+            [
+              "anti_air",
+              "8"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1939,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "35",
+          "morale": "40",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "airattack": "2",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "cost": "5.1",
+          "buildtime": "357",
+          "manpower": "9",
+          "maxspeed": "7.0",
+          "softattack": "10.2",
+          "hardattack": "1.3",
+          "defensiveness": "40.25",
+          "supplyconsumption": "0.585",
+          "transportweight": "5.6"
+        },
+        "ordinary_fields": {
+          "cost": "6",
+          "buildtime": "420",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "12",
+          "hardattack": "2",
+          "airattack": "2",
+          "transportweight": "8",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "700"
+            ],
+            [
+              "horses",
+              "4687"
+            ],
+            [
+              "artillery",
+              "54"
+            ],
+            [
+              "heavy_artillery",
+              "12"
+            ],
+            [
+              "anti_tank",
+              "27"
+            ],
+            [
+              "anti_air",
+              "12"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1942,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "35",
+          "morale": "40",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "airattack": "2",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "cost": "5.1",
+          "buildtime": "357",
+          "manpower": "9",
+          "maxspeed": "7.0",
+          "softattack": "11.05",
+          "hardattack": "1.95",
+          "defensiveness": "40.25",
+          "supplyconsumption": "0.585",
+          "transportweight": "5.6"
+        },
+        "ordinary_fields": {
+          "cost": "6",
+          "buildtime": "420",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "13",
+          "hardattack": "3",
+          "airattack": "2",
+          "transportweight": "8",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "726"
+            ],
+            [
+              "horses",
+              "4678"
+            ],
+            [
+              "artillery",
+              "62"
+            ],
+            [
+              "heavy_artillery",
+              "18"
+            ],
+            [
+              "anti_tank",
+              "32"
+            ],
+            [
+              "anti_air",
+              "18"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 3,
+        "fields": {
+          "defaultorganisation": "35",
+          "morale": "40",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "airattack": "3",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "cost": "5.1",
+          "buildtime": "357",
+          "manpower": "9",
+          "maxspeed": "7.0",
+          "softattack": "11.05",
+          "hardattack": "1.95",
+          "defensiveness": "40.25",
+          "supplyconsumption": "0.585",
+          "transportweight": "5.6"
+        },
+        "ordinary_fields": {
+          "cost": "6",
+          "buildtime": "420",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "13",
+          "hardattack": "3",
+          "airattack": "3",
+          "transportweight": "8",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "746"
+            ],
+            [
+              "horses",
+              "4860"
+            ],
+            [
+              "artillery",
+              "72"
+            ],
+            [
+              "heavy_artillery",
+              "34"
+            ],
+            [
+              "anti_tank",
+              "36"
+            ],
+            [
+              "anti_air",
+              "18"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1948,
+        "model": 4,
+        "fields": {
+          "defaultorganisation": "35",
+          "morale": "40",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "airattack": "3",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "cost": "5.1",
+          "buildtime": "357",
+          "manpower": "9",
+          "maxspeed": "7.0",
+          "softattack": "11.9",
+          "hardattack": "1.95",
+          "defensiveness": "40.25",
+          "supplyconsumption": "0.585",
+          "transportweight": "5.6"
+        },
+        "ordinary_fields": {
+          "cost": "6",
+          "buildtime": "420",
+          "manpower": "13",
+          "maxspeed": "6",
+          "defaultorganisation": "35",
+          "morale": "40",
+          "defensiveness": "35",
+          "toughness": "40",
+          "softness": "95",
+          "suppression": "3",
+          "airdefence": "14",
+          "softattack": "14",
+          "hardattack": "3",
+          "airattack": "3",
+          "transportweight": "8",
+          "supplyconsumption": "0.9",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.75",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.33",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "1860"
+            ],
+            [
+              "horses",
+              "2684"
+            ],
+            [
+              "artillery",
+              "78"
+            ],
+            [
+              "heavy_artillery",
+              "42"
+            ],
+            [
+              "anti_tank",
+              "38"
+            ],
+            [
+              "anti_air",
+              "22"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-85",
+      "ATT_SNOW": "-30",
+      "ATT_FROZEN": "-15",
+      "ATT_RAIN": "-20",
+      "ATT_STORM": "-65",
+      "ATT_MUDDY": "-15",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "-70",
+      "ATT_MOUNTAIN": "-25.0",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-25",
+      "ATT_JUNGLE": "-70",
+      "ATT_SWAMP": "-60",
+      "ATT_URBAN": "-30",
+      "ATT_RIVER": "-30",
+      "ATT_SHORE": "-40",
+      "ATT_FORT": "-20",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-85",
+      "DEF_SNOW": "-30",
+      "DEF_FROZEN": "-15",
+      "DEF_RAIN": "-20",
+      "DEF_STORM": "-65",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "5",
+      "DEF_DESERT": "-65",
+      "DEF_MOUNTAIN": "-15",
+      "DEF_HILL": "4",
+      "DEF_FOREST": "-7",
+      "DEF_JUNGLE": "-58",
+      "DEF_SWAMP": "-48",
+      "DEF_URBAN": "-2",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-85",
+      "MOV_SNOW": "-10",
+      "MOV_FROZEN": "-8",
+      "MOV_RAIN": "-18",
+      "MOV_STORM": "-35",
+      "MOV_MUDDY": "-65",
+      "MOV_NIGHT": "-70",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "-20",
+      "MOV_MOUNTAIN": "-2.0",
+      "MOV_HILL": "-2.0",
+      "MOV_FOREST": "-5.0",
+      "MOV_JUNGLE": "-30",
+      "MOV_SWAMP": "-20",
+      "MOV_URBAN": "-5"
+    },
+    "attachments": [
+      "artillery",
+      "anti_air",
+      "cavalry_brigade",
+      "engineer",
+      "police"
+    ]
+  },
+  {
+    "unit": "d_21",
+    "name": "Motorised Advance Division",
+    "base": "motorized",
+    "attachment": false,
+    "techs": [
+      [
+        1396,
+        0
+      ],
+      [
+        1400,
+        1
+      ],
+      [
+        1410,
+        2
+      ],
+      [
+        1420,
+        3
+      ],
+      [
+        1430,
+        4
+      ]
+    ],
+    "models": [
+      {
+        "year": 1937,
+        "model": 0,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "85",
+          "suppression": "4",
+          "airdefence": "7",
+          "airattack": "3",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.66",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.66",
+          "cost": "10.5",
+          "buildtime": "252",
+          "manpower": "10",
+          "maxspeed": "22.1",
+          "softattack": "10.2",
+          "hardattack": "2.1",
+          "toughness": "32.2",
+          "defensiveness": "25.3",
+          "fuelconsumption": "3.575",
+          "supplyconsumption": "1.28",
+          "transportweight": "18.0"
+        },
+        "ordinary_fields": {
+          "cost": "15",
+          "buildtime": "315",
+          "manpower": "13",
+          "maxspeed": "26",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "22",
+          "toughness": "28",
+          "softness": "85",
+          "suppression": "4",
+          "airdefence": "7",
+          "softattack": "12",
+          "hardattack": "3",
+          "airattack": "3",
+          "transportweight": "30",
+          "supplyconsumption": "1.6",
+          "fuelconsumption": "6.5",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.66",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.66",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "2860"
+            ],
+            [
+              "horses",
+              "1860"
+            ],
+            [
+              "artillery",
+              "66"
+            ],
+            [
+              "heavy_artillery",
+              "8"
+            ],
+            [
+              "anti_tank",
+              "32"
+            ],
+            [
+              "anti_air",
+              "54"
+            ],
+            [
+              "armored_car",
+              "32"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1939,
+        "model": 1,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "82",
+          "suppression": "4",
+          "airdefence": "7",
+          "airattack": "3",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.72",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.45",
+          "cost": "9.8",
+          "buildtime": "252",
+          "manpower": "10",
+          "maxspeed": "22.95",
+          "softattack": "10.2",
+          "hardattack": "2.1",
+          "toughness": "32.2",
+          "defensiveness": "25.3",
+          "fuelconsumption": "3.575",
+          "supplyconsumption": "0.96",
+          "transportweight": "18.0"
+        },
+        "ordinary_fields": {
+          "cost": "14",
+          "buildtime": "315",
+          "manpower": "13",
+          "maxspeed": "27",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "22",
+          "toughness": "28",
+          "softness": "82",
+          "suppression": "4",
+          "airdefence": "7",
+          "softattack": "12",
+          "hardattack": "3",
+          "airattack": "3",
+          "transportweight": "30",
+          "supplyconsumption": "1.2",
+          "fuelconsumption": "6.5",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.72",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.45",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "3000"
+            ],
+            [
+              "horses",
+              "486"
+            ],
+            [
+              "artillery",
+              "73"
+            ],
+            [
+              "heavy_artillery",
+              "24"
+            ],
+            [
+              "anti_tank",
+              "41"
+            ],
+            [
+              "anti_air",
+              "75"
+            ],
+            [
+              "armored_car",
+              "48"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1942,
+        "model": 2,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "78",
+          "suppression": "4",
+          "airdefence": "7",
+          "airattack": "3",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.66",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.66",
+          "cost": "8.4",
+          "buildtime": "252",
+          "manpower": "10",
+          "maxspeed": "22.95",
+          "softattack": "12.75",
+          "hardattack": "2.1",
+          "toughness": "32.2",
+          "defensiveness": "25.3",
+          "fuelconsumption": "3.575",
+          "supplyconsumption": "1.04",
+          "transportweight": "18.0"
+        },
+        "ordinary_fields": {
+          "cost": "12",
+          "buildtime": "315",
+          "manpower": "13",
+          "maxspeed": "27",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "22",
+          "toughness": "28",
+          "softness": "78",
+          "suppression": "4",
+          "airdefence": "7",
+          "softattack": "15",
+          "hardattack": "3",
+          "airattack": "3",
+          "transportweight": "30",
+          "supplyconsumption": "1.3",
+          "fuelconsumption": "6.5",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.66",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.66",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "2986"
+            ],
+            [
+              "artillery",
+              "96"
+            ],
+            [
+              "heavy_artillery",
+              "12"
+            ],
+            [
+              "anti_tank",
+              "42"
+            ],
+            [
+              "anti_air",
+              "78"
+            ],
+            [
+              "armored_car",
+              "48"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 3,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "75",
+          "suppression": "5",
+          "airdefence": "7",
+          "airattack": "3",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.72",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.45",
+          "cost": "8.4",
+          "buildtime": "252",
+          "manpower": "10",
+          "maxspeed": "22.95",
+          "softattack": "12.75",
+          "hardattack": "2.8",
+          "toughness": "32.2",
+          "defensiveness": "25.3",
+          "fuelconsumption": "3.575",
+          "supplyconsumption": "1.12",
+          "transportweight": "18.0"
+        },
+        "ordinary_fields": {
+          "cost": "12",
+          "buildtime": "315",
+          "manpower": "13",
+          "maxspeed": "27",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "22",
+          "toughness": "28",
+          "softness": "75",
+          "suppression": "5",
+          "airdefence": "7",
+          "softattack": "15",
+          "hardattack": "4",
+          "airattack": "3",
+          "transportweight": "30",
+          "supplyconsumption": "1.4",
+          "fuelconsumption": "6.5",
+          "upgrade_time_factor": "0.20",
+          "upgrade_cost_factor": "0.72",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.45",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "2860"
+            ],
+            [
+              "artillery",
+              "106"
+            ],
+            [
+              "heavy_artillery",
+              "16"
+            ],
+            [
+              "anti_tank",
+              "38"
+            ],
+            [
+              "anti_air",
+              "64"
+            ],
+            [
+              "armored_car",
+              "32"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1948,
+        "model": 4,
+        "fields": {
+          "defaultorganisation": "30",
+          "morale": "30",
+          "softness": "75",
+          "suppression": "5",
+          "airdefence": "7",
+          "airattack": "3",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.66",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.66",
+          "cost": "8.4",
+          "buildtime": "252",
+          "manpower": "10",
+          "maxspeed": "22.95",
+          "softattack": "14.45",
+          "hardattack": "2.8",
+          "toughness": "32.2",
+          "defensiveness": "25.3",
+          "fuelconsumption": "3.575",
+          "supplyconsumption": "1.12",
+          "transportweight": "18.0"
+        },
+        "ordinary_fields": {
+          "cost": "12",
+          "buildtime": "315",
+          "manpower": "13",
+          "maxspeed": "27",
+          "defaultorganisation": "30",
+          "morale": "30",
+          "defensiveness": "22",
+          "toughness": "28",
+          "softness": "75",
+          "suppression": "5",
+          "airdefence": "7",
+          "softattack": "17",
+          "hardattack": "4",
+          "airattack": "3",
+          "transportweight": "30",
+          "supplyconsumption": "1.4",
+          "fuelconsumption": "6.5",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.66",
+          "reinforce_time": "0.45",
+          "reinforce_cost": "0.66",
+          "equipment": [
+            [
+              "manpower",
+              "13000"
+            ],
+            [
+              "trucks",
+              "3245"
+            ],
+            [
+              "artillery",
+              "80"
+            ],
+            [
+              "heavy_artillery",
+              "24"
+            ],
+            [
+              "anti_tank",
+              "36"
+            ],
+            [
+              "anti_air",
+              "58"
+            ],
+            [
+              "armored_car",
+              "42"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "-85",
+      "ATT_SNOW": "-40",
+      "ATT_FROZEN": "-25",
+      "ATT_RAIN": "-20",
+      "ATT_STORM": "-65",
+      "ATT_MUDDY": "-65",
+      "ATT_NIGHT": "-90",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "-35",
+      "ATT_MOUNTAIN": "-60",
+      "ATT_HILL": "-20",
+      "ATT_FOREST": "-30",
+      "ATT_JUNGLE": "-75",
+      "ATT_SWAMP": "-65",
+      "ATT_URBAN": "-35.0",
+      "ATT_RIVER": "-30",
+      "ATT_SHORE": "-80",
+      "ATT_FORT": "-40",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "-85",
+      "DEF_SNOW": "-40",
+      "DEF_FROZEN": "-25",
+      "DEF_RAIN": "-20",
+      "DEF_STORM": "-65",
+      "DEF_MUDDY": "-56",
+      "DEF_NIGHT": "-90",
+      "DEF_PLAIN": "5",
+      "DEF_DESERT": "-30",
+      "DEF_MOUNTAIN": "-30",
+      "DEF_HILL": "4",
+      "DEF_FOREST": "-9",
+      "DEF_JUNGLE": "-65",
+      "DEF_SWAMP": "-55",
+      "DEF_URBAN": "-2",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "-85",
+      "MOV_SNOW": "-50",
+      "MOV_FROZEN": "-30",
+      "MOV_RAIN": "-40",
+      "MOV_STORM": "-60",
+      "MOV_MUDDY": "-90.0",
+      "MOV_NIGHT": "-80",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0.0",
+      "MOV_MOUNTAIN": "-30",
+      "MOV_HILL": "-15",
+      "MOV_FOREST": "-30",
+      "MOV_JUNGLE": "-70",
+      "MOV_SWAMP": "-40",
+      "MOV_URBAN": "-10"
+    },
+    "attachments": [
+      "medium_armor",
+      "sp_artillery",
+      "sp_anti_air",
+      "tank_destroyer",
+      "light_armor_brigade",
+      "heavy_armor",
+      "super_heavy_armor",
+      "armored_car",
+      "engineer"
+    ]
+  },
+  {
+    "unit": "b_01",
+    "name": "Type 93 Oxygen Torpedoes",
+    "base": "naval_torpedoes_s",
+    "attachment": true,
+    "techs": [
+      [
+        3060,
+        0
+      ],
+      [
+        12000,
+        1
+      ],
+      [
+        3080,
+        2
+      ],
+      [
+        3780,
+        3
+      ]
+    ],
+    "models": [
+      {
+        "year": 1935,
+        "model": 0,
+        "fields": {
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "cost": "0.65",
+          "buildtime": "100",
+          "manpower": "0",
+          "seaattack": "3",
+          "convoyattack": "2",
+          "subattack": "0",
+          "supplyconsumption": "0.55",
+          "fuelconsumption": "0",
+          "distance": "0",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "0.3",
+          "buildtime": "140",
+          "manpower": "0.0",
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "seaattack": "1",
+          "convoyattack": "1",
+          "subattack": "0",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "distance": "-0.05",
+          "supplyconsumption": "0.2",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "1.0",
+          "upgrade_cost_factor": "0.6"
+        }
+      },
+      {
+        "year": 1942,
+        "model": 1,
+        "fields": {
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "cost": "0.8",
+          "buildtime": "100",
+          "manpower": "0",
+          "seaattack": "4",
+          "convoyattack": "3",
+          "subattack": "0",
+          "supplyconsumption": "0.65",
+          "fuelconsumption": "0",
+          "distance": "0",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.2",
+          "buildtime": "140",
+          "manpower": "0.0",
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "seaattack": "1",
+          "convoyattack": "2",
+          "subattack": "2",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "distance": "0",
+          "supplyconsumption": "0.5",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "1.0",
+          "upgrade_cost_factor": "1.0"
+        }
+      },
+      {
+        "year": 1945,
+        "model": 2,
+        "fields": {
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "cost": "0.95",
+          "buildtime": "100",
+          "manpower": "0",
+          "seaattack": "5",
+          "convoyattack": "4",
+          "subattack": "0",
+          "supplyconsumption": "0.75",
+          "fuelconsumption": "0",
+          "distance": "0",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.2",
+          "buildtime": "140",
+          "manpower": "0.0",
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "seaattack": "1",
+          "convoyattack": "2",
+          "subattack": "2",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "distance": "0",
+          "supplyconsumption": "0.5",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "1.0",
+          "upgrade_cost_factor": "1.0"
+        }
+      },
+      {
+        "year": 1948,
+        "model": 3,
+        "fields": {
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "cost": "1.1",
+          "buildtime": "100",
+          "manpower": "0",
+          "seaattack": "5",
+          "convoyattack": "5",
+          "subattack": "0",
+          "supplyconsumption": "0.85",
+          "fuelconsumption": "0",
+          "distance": "0",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.2",
+          "buildtime": "140",
+          "manpower": "0.0",
+          "surfacedetectioncapability": "0",
+          "airdetectioncapability": "0",
+          "subdetectioncapability": "0",
+          "airdefence": "0",
+          "seaattack": "1",
+          "convoyattack": "2",
+          "subattack": "2",
+          "airattack": "0",
+          "shorebombardment": "0",
+          "distance": "0",
+          "supplyconsumption": "0.5",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "1.0",
+          "upgrade_cost_factor": "1.0"
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "0",
+      "ATT_SNOW": "0",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "0",
+      "ATT_STORM": "0",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "0",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "0",
+      "ATT_HILL": "0",
+      "ATT_FOREST": "0",
+      "ATT_JUNGLE": "0",
+      "ATT_SWAMP": "0",
+      "ATT_URBAN": "0",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "0",
+      "DEF_SNOW": "0",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "0",
+      "DEF_STORM": "0",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "0",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "0",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "0",
+      "MOV_SNOW": "0",
+      "MOV_FROZEN": "0",
+      "MOV_RAIN": "0",
+      "MOV_STORM": "0",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "0",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "0",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": [
+      "destroyer",
+      "light_cruiser",
+      "heavy_cruiser",
+      "d_13",
+      "d_18"
+    ]
+  },
+  {
+    "unit": "b_02",
+    "name": "Dokuritsu Konsei Mixed Brigade",
+    "base": "police",
+    "attachment": true,
+    "techs": [
+      [
+        1100,
+        0
+      ],
+      [
+        1110,
+        1
+      ],
+      [
+        1120,
+        2
+      ],
+      [
+        1130,
+        3
+      ],
+      [
+        1140,
+        4
+      ]
+    ],
+    "models": [
+      {
+        "year": 1937,
+        "model": 0,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "4000"
+            ],
+            [
+              "horses",
+              "100"
+            ],
+            [
+              "trucks",
+              "40"
+            ]
+          ],
+          "cost": "3.0",
+          "buildtime": "120",
+          "manpower": "4",
+          "maxspeed": "0",
+          "speed_cap": "4",
+          "defaultorganisation": "2",
+          "suppression": "8",
+          "defensiveness": "-8",
+          "toughness": "-2",
+          "softattack": "3",
+          "hardattack": "0",
+          "supplyconsumption": "0.45",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1",
+          "buildtime": "70",
+          "manpower": "2",
+          "defaultorganisation": "0",
+          "suppression": "3",
+          "supplyconsumption": "0.1",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.8",
+          "upgrade_cost_factor": "0.6",
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "horses",
+              "300"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1939,
+        "model": 1,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "4000"
+            ],
+            [
+              "horses",
+              "100"
+            ],
+            [
+              "trucks",
+              "40"
+            ]
+          ],
+          "cost": "3.25",
+          "buildtime": "125",
+          "manpower": "4",
+          "maxspeed": "0",
+          "speed_cap": "4",
+          "defaultorganisation": "2",
+          "suppression": "9",
+          "defensiveness": "-9",
+          "toughness": "-3",
+          "softattack": "4",
+          "hardattack": "0",
+          "supplyconsumption": "0.5",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.5",
+          "buildtime": "90",
+          "manpower": "2",
+          "defaultorganisation": "0",
+          "suppression": "5",
+          "supplyconsumption": "0.2",
+          "fuelconsumption": "0.1",
+          "upgrade_time_factor": "0.4",
+          "upgrade_cost_factor": "0.6",
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "horses",
+              "300"
+            ],
+            [
+              "trucks",
+              "66"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1942,
+        "model": 2,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "4000"
+            ],
+            [
+              "horses",
+              "100"
+            ],
+            [
+              "trucks",
+              "40"
+            ]
+          ],
+          "cost": "3.5",
+          "buildtime": "130",
+          "manpower": "4",
+          "maxspeed": "0",
+          "speed_cap": "4",
+          "defaultorganisation": "2",
+          "suppression": "10",
+          "defensiveness": "-10",
+          "toughness": "-4",
+          "softattack": "4",
+          "hardattack": "1",
+          "supplyconsumption": "0.55",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.5",
+          "buildtime": "110",
+          "manpower": "2",
+          "defaultorganisation": "0",
+          "suppression": "7",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.2",
+          "upgrade_time_factor": "0.4",
+          "upgrade_cost_factor": "0.6",
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "horses",
+              "300"
+            ],
+            [
+              "trucks",
+              "66"
+            ],
+            [
+              "armored_car",
+              "20"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1945,
+        "model": 3,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "4000"
+            ],
+            [
+              "horses",
+              "100"
+            ],
+            [
+              "trucks",
+              "40"
+            ]
+          ],
+          "cost": "3.75",
+          "buildtime": "135",
+          "manpower": "4",
+          "maxspeed": "0",
+          "speed_cap": "4",
+          "defaultorganisation": "2",
+          "suppression": "11",
+          "defensiveness": "-11",
+          "toughness": "-5",
+          "softattack": "5",
+          "hardattack": "1",
+          "supplyconsumption": "0.6",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.5",
+          "buildtime": "110",
+          "manpower": "2",
+          "defaultorganisation": "0",
+          "suppression": "7",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.2",
+          "upgrade_time_factor": "0.4",
+          "upgrade_cost_factor": "0.6",
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "horses",
+              "300"
+            ],
+            [
+              "trucks",
+              "66"
+            ],
+            [
+              "armored_car",
+              "20"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1948,
+        "model": 4,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "4000"
+            ],
+            [
+              "horses",
+              "100"
+            ],
+            [
+              "trucks",
+              "40"
+            ]
+          ],
+          "cost": "4.0",
+          "buildtime": "140",
+          "manpower": "4",
+          "maxspeed": "0",
+          "speed_cap": "4",
+          "defaultorganisation": "2",
+          "suppression": "12",
+          "defensiveness": "-12",
+          "toughness": "-6",
+          "softattack": "5",
+          "hardattack": "1",
+          "supplyconsumption": "0.65",
+          "fuelconsumption": "0",
+          "upgrade_time_factor": "0.45",
+          "upgrade_cost_factor": "0.6"
+        },
+        "ordinary_fields": {
+          "cost": "1.5",
+          "buildtime": "110",
+          "manpower": "2",
+          "defaultorganisation": "0",
+          "suppression": "7",
+          "supplyconsumption": "0.3",
+          "fuelconsumption": "0.2",
+          "upgrade_time_factor": "0.4",
+          "upgrade_cost_factor": "0.6",
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "horses",
+              "300"
+            ],
+            [
+              "trucks",
+              "66"
+            ],
+            [
+              "armored_car",
+              "20"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "0",
+      "ATT_SNOW": "0",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "0",
+      "ATT_STORM": "0",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "0",
+      "ATT_PLAIN": "0",
+      "ATT_DESERT": "0",
+      "ATT_MOUNTAIN": "0",
+      "ATT_HILL": "0",
+      "ATT_FOREST": "0",
+      "ATT_JUNGLE": "-3",
+      "ATT_SWAMP": "0",
+      "ATT_URBAN": "0",
+      "ATT_RIVER": "0",
+      "ATT_SHORE": "0",
+      "ATT_FORT": "0",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "0",
+      "DEF_SNOW": "0",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "0",
+      "DEF_STORM": "0",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "0",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "0",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "0",
+      "DEF_JUNGLE": "-5",
+      "DEF_SWAMP": "0",
+      "DEF_URBAN": "-5",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "0",
+      "MOV_SNOW": "0",
+      "MOV_FROZEN": "0",
+      "MOV_RAIN": "0",
+      "MOV_STORM": "0",
+      "MOV_MUDDY": "0",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "-3",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "0",
+      "MOV_JUNGLE": "-3",
+      "MOV_SWAMP": "0",
+      "MOV_URBAN": "0"
+    },
+    "attachments": [
+      "infantry",
+      "garrison",
+      "militia",
+      "d_19"
+    ]
+  },
+  {
+    "unit": "b_03",
+    "name": "Ka-Mi Naval Tank Detachment",
+    "base": "amph_armor",
+    "attachment": true,
+    "techs": [
+      [
+        2050,
+        0
+      ],
+      [
+        2060,
+        1
+      ],
+      [
+        1630,
+        2
+      ]
+    ],
+    "models": [
+      {
+        "year": 1942,
+        "model": 0,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "medium_armor",
+              "40"
+            ]
+          ],
+          "cost": "4.5",
+          "buildtime": "140",
+          "manpower": "2",
+          "maxspeed": "0",
+          "speed_cap": "10",
+          "defaultorganisation": "3",
+          "softness": "-2",
+          "defensiveness": "-2",
+          "toughness": "-2",
+          "softattack": "4",
+          "hardattack": "0",
+          "supplyconsumption": "0.6",
+          "fuelconsumption": "1",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.65"
+        },
+        "ordinary_fields": {
+          "cost": "7",
+          "buildtime": "170",
+          "manpower": "2.5",
+          "maxspeed": "0",
+          "defensiveness": "-2",
+          "toughness": "-2",
+          "defaultorganisation": "2",
+          "softness": "-3",
+          "hardattack": "1",
+          "softattack": "3",
+          "supplyconsumption": "0.7",
+          "fuelconsumption": "3.0",
+          "upgrade_time_factor": "0.95",
+          "upgrade_cost_factor": "0.95",
+          "speed_cap": "20",
+          "equipment": [
+            [
+              "manpower",
+              "2500"
+            ],
+            [
+              "medium_armor",
+              "86"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1944,
+        "model": 1,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "medium_armor",
+              "48"
+            ]
+          ],
+          "cost": "5",
+          "buildtime": "140",
+          "manpower": "2",
+          "maxspeed": "0",
+          "speed_cap": "10",
+          "defaultorganisation": "3",
+          "softness": "-2",
+          "defensiveness": "-3",
+          "toughness": "-3",
+          "softattack": "5",
+          "hardattack": "1",
+          "supplyconsumption": "0.65",
+          "fuelconsumption": "0.95",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.65"
+        },
+        "ordinary_fields": {
+          "cost": "8",
+          "buildtime": "170",
+          "manpower": "2.5",
+          "maxspeed": "0",
+          "defensiveness": "-2",
+          "toughness": "-2",
+          "defaultorganisation": "2",
+          "softness": "-3",
+          "hardattack": "2",
+          "softattack": "4",
+          "supplyconsumption": "0.8",
+          "fuelconsumption": "2.0",
+          "upgrade_time_factor": "0.95",
+          "upgrade_cost_factor": "0.95",
+          "speed_cap": "20",
+          "equipment": [
+            [
+              "manpower",
+              "2500"
+            ],
+            [
+              "medium_armor",
+              "94"
+            ]
+          ]
+        }
+      },
+      {
+        "year": 1949,
+        "model": 2,
+        "fields": {
+          "equipment": [
+            [
+              "manpower",
+              "2000"
+            ],
+            [
+              "medium_armor",
+              "56"
+            ]
+          ],
+          "cost": "5.5",
+          "buildtime": "140",
+          "manpower": "2",
+          "maxspeed": "0",
+          "speed_cap": "10",
+          "defaultorganisation": "3",
+          "softness": "-2",
+          "defensiveness": "-4",
+          "toughness": "-4",
+          "softattack": "6",
+          "hardattack": "2",
+          "supplyconsumption": "0.7",
+          "fuelconsumption": "0.9",
+          "upgrade_time_factor": "0.5",
+          "upgrade_cost_factor": "0.65"
+        },
+        "ordinary_fields": {
+          "cost": "8",
+          "buildtime": "170",
+          "manpower": "2.5",
+          "maxspeed": "0",
+          "defensiveness": "-2",
+          "toughness": "-2",
+          "defaultorganisation": "2",
+          "softness": "-3",
+          "hardattack": "2",
+          "softattack": "4",
+          "supplyconsumption": "0.8",
+          "fuelconsumption": "2.0",
+          "upgrade_time_factor": "0.95",
+          "upgrade_cost_factor": "0.95",
+          "speed_cap": "20",
+          "equipment": [
+            [
+              "manpower",
+              "2500"
+            ],
+            [
+              "medium_armor",
+              "94"
+            ]
+          ]
+        }
+      }
+    ],
+    "terrain_modifiers": {
+      "ATT_CLEAR": "0",
+      "ATT_BLIZZARD": "0",
+      "ATT_SNOW": "0",
+      "ATT_FROZEN": "0",
+      "ATT_RAIN": "0",
+      "ATT_STORM": "0",
+      "ATT_MUDDY": "0",
+      "ATT_NIGHT": "0",
+      "ATT_PLAIN": "3",
+      "ATT_DESERT": "-3",
+      "ATT_MOUNTAIN": "0",
+      "ATT_HILL": "2",
+      "ATT_FOREST": "1",
+      "ATT_JUNGLE": "-3",
+      "ATT_SWAMP": "0",
+      "ATT_URBAN": "0",
+      "ATT_RIVER": "12",
+      "ATT_SHORE": "15",
+      "ATT_FORT": "6",
+      "DEF_CLEAR": "0",
+      "DEF_BLIZZARD": "0",
+      "DEF_SNOW": "0",
+      "DEF_FROZEN": "0",
+      "DEF_RAIN": "0",
+      "DEF_STORM": "0",
+      "DEF_MUDDY": "0",
+      "DEF_NIGHT": "0",
+      "DEF_PLAIN": "0",
+      "DEF_DESERT": "0",
+      "DEF_MOUNTAIN": "1",
+      "DEF_HILL": "0",
+      "DEF_FOREST": "2",
+      "DEF_JUNGLE": "-5",
+      "DEF_SWAMP": "-5",
+      "DEF_URBAN": "0",
+      "MOV_CLEAR": "0",
+      "MOV_BLIZZARD": "0",
+      "MOV_SNOW": "0",
+      "MOV_FROZEN": "0",
+      "MOV_RAIN": "0",
+      "MOV_STORM": "0",
+      "MOV_MUDDY": "6",
+      "MOV_NIGHT": "0",
+      "MOV_PLAIN": "0",
+      "MOV_DESERT": "0",
+      "MOV_MOUNTAIN": "-5",
+      "MOV_HILL": "0",
+      "MOV_FOREST": "-4",
+      "MOV_JUNGLE": "-3",
+      "MOV_SWAMP": "6",
+      "MOV_URBAN": "-5"
+    },
+    "attachments": [
+      "marine",
+      "infantry",
+      "d_19"
+    ]
+  }
+]

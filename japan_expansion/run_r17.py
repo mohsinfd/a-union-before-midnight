@@ -5,7 +5,8 @@ import build as b
 b.prepare_catalog();b.documentation()
 import r16_review as tests
 import r17_review
-suite=unittest.TestSuite([unittest.defaultTestLoader.loadTestsFromModule(tests),unittest.defaultTestLoader.loadTestsFromModule(r17_review)])
+import vulnerability_review
+suite=unittest.TestSuite([unittest.defaultTestLoader.loadTestsFromModule(vulnerability_review),unittest.defaultTestLoader.loadTestsFromModule(tests),unittest.defaultTestLoader.loadTestsFromModule(r17_review)])
 r=unittest.TextTestRunner(verbosity=2).run(suite);assert r.wasSuccessful()
 old=json.loads((b.HERE/'R16_1_BASELINE_IDS.json').read_text());now={e.key:e for e in b.EVENTS};assert all(now[k].id==v for k,v in old.items())
 stage=b.HERE/'staged_r17';stage.mkdir(exist_ok=True)
@@ -50,7 +51,7 @@ if '--install' in sys.argv or '--verify-installed' in sys.argv:
  baseline=json.loads((b.HERE/'R15_4_BASELINE.json').read_text())
  unchanged=0
  for rel,h in baseline['units'].items():
-  if rel.replace('\\','/').split('/')[-1] in {'division_types.txt','destroyer.txt','bergsjaeger.txt','motorized.txt','d_14.txt','d_17.txt','d_19.txt'}:continue
+  if rel.replace('\\','/').split('/')[-1] in {'division_types.txt','destroyer.txt','bergsjaeger.txt','motorized.txt','d_14.txt','d_17.txt','d_19.txt','b_02.txt','b_03.txt'}:continue
   assert hashlib.sha256((b.TARGET/rel).read_bytes()).hexdigest()==h,rel
   unchanged+=1
  dd=b.getall(b.parse(b.read(b.TARGET/'db/units/divisions/destroyer.txt')),'model')
@@ -97,9 +98,11 @@ if '--install' in sys.argv or '--verify-installed' in sys.argv:
    assert any(b.get(c,'type')=='new_model' and b.get(c,'which')==unit and b.get(c,'value')==str(index) for c in b.getall(b.get(techapps[tech],'effects',[]),'command'))
  report['team_portraits_checked']=len(teams);report['minister_traits_checked']=mr['traits']
  report['new_class_conversions_and_research_hooks']='PASS'
+ report['vulnerability_audit']=vulnerability_review.write_report(b.TARGET)
  report['installed']=True;report['qualification']='Offline source, rendered and installed checks; no engine execution.'
  (b.HERE/'R17_COLD_AUDIT.json').write_text(json.dumps(report,indent=2))
- import portable_verify,FINAL_INSTALL_review
+ import portable_verify,FINAL_INSTALL_review,export_unit_stats
+ export_unit_stats.export()
  portable_verify.verify()
  if '--portable' not in sys.argv:FINAL_INSTALL_review.audit(allow_other_mod=True)
  docs=b.TARGET/'Japan Rising Documentation'

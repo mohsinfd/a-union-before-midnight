@@ -15,7 +15,7 @@ DESCRIPTIONS={
  'd_16':'Shore-based naval fighters with long range. Greater fuel use and vulnerability than ordinary fighters. Cannot serve on carriers.',
  'd_17':'Fleet-strike bombers with heavy naval attack. Shorter reach and less detection than flying boats; high fuel use and vulnerability.',
  'd_18':'Cheap Matsu escorts for convoy and anti-submarine work. Weaker surface firepower, speed and range than fleet destroyers.',
- 'd_19':'Assault infantry with strong firepower and toughness. Fast and easy to supply; costs more and defends less well than ordinary infantry.',
+ 'd_19':'Assault infantry with strong firepower and lower attacking vulnerability. Costs more and is more vulnerable while defending.',
  'd_20':'Light mountain infantry. Fast in mountains and hills, cheap to supply and transport. Less firepower and defence than mountain divisions.',
  'd_21':'Motorised advance troops. Much cheaper and less thirsty than full motorised divisions, but with weaker firepower and defence.',
  'b_01':'Oxygen torpedoes for destroyers and cruisers. Strong surface and convoy attack, with greater ammunition and supply demand.',

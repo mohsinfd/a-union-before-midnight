@@ -1,8 +1,10 @@
-# Japan Rising R17 / R17.1 campaign guide
+# Japan Rising R17.2 campaign guide
+
+R17.2 corrects specialist vulnerability directions across all upgrades and prevents late maritime aircraft from losing naval attack. Lower vulnerability is better. See R17_2_CHANGES.md and R17_2_UNIT_STATS.md.
 
 R17.1 removes added dark artwork padding. Existing campaigns can continue; no new game is needed for the graphics fix.
 
-For the R17 gameplay improvements below, use the Japan Rising JX1 Alpha2 desktop shortcut, select the 1933 campaign and confirm R17 in the scenario title and welcome. Start a new campaign: old saves embed older teams and ministers. They have not been modified.
+For the R17 gameplay improvements below, use the Japan Rising JX1 Alpha2 desktop shortcut, select the 1933 campaign and confirm R17.2 in the scenario title and welcome. Start a new campaign: old saves embed older teams and ministers. They have not been modified.
 
 ## Preparation and industry
 
@@ -34,7 +36,7 @@ Army and naval air research teams are stronger, Hata covers the missing general-
 
 ## Yamato and Musashi
 
-Research the 1937 super-heavy battleship technology (3490), then select Fund Yamato and Musashi before researching the 1944 heavy-hull technology (12050). You need Tokyo, 200 money, 1,500 supplies and at least twenty manpower available. Ordering spends the money and supplies; the production lines draw their normal crews, not the full twenty-point reserve.
+Research the 1937 super-heavy battleship technology (3490), then select Fund Yamato and Musashi before researching the )1944 heavy-hull technology (12050. You need Tokyo, 200 money, 1,500 supplies and at least twenty manpower available. Ordering spends the money and supplies; the production lines draw their normal crews, not the full twenty-point reserve.
 
 The offer places one named hull on each of two production lines, at a fixed two IC per line. Allocate four IC and wait through normal construction. They are not instant or free ships. Minister/time modifiers and the current hull selection still follow normal production rules; the qualifying 1937 technology opens the super-heavy hull. The subsidy is finite and does not make later battleships cheap. Screens, fleet air cover, fuel and repair facilities remain necessary.
 

@@ -1,3 +1,7 @@
+# R17.2 - Vulnerability direction corrected
+
+All 51 active specialist model entries reviewed. See R17_2_CHANGES.md and R17_2_VULNERABILITY_AUDIT.json. Prices, unlocks and first issues are preserved.
+
 # R17.1 - Artwork framing repaired
 
 Unit cards/icons and research portraits have no added dark padding. Existing campaigns remain compatible. See R17_1_CHANGES.md and R17_1_ASSET_AUDIT.json.

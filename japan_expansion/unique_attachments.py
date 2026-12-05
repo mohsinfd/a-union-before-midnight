@@ -67,14 +67,14 @@ def models(unit):
                          distance=0,upgrade_time_factor=.5,upgrade_cost_factor=.6)
         elif unit=='b_02':
             changes=dict(cost=3+i*.25,buildtime=120+i*5,manpower=4,maxspeed=0,speed_cap=4,
-                         defaultorganisation=2,suppression=8+i,defensiveness=8+i,toughness=2+i,
+                         defaultorganisation=2,suppression=8+i,defensiveness=-(8+i),toughness=-(2+i),
                          softattack=(3,4,4,5,5)[i],hardattack=(0,0,1,1,1)[i],
                          supplyconsumption=round(.45+i*.05,2),fuelconsumption=0,
                          upgrade_time_factor=.45,upgrade_cost_factor=.6)
             node.append(('equipment', [('manpower','4000'),('horses','100'),('trucks','40')]))
         else:
             changes=dict(cost=(4.5,5,5.5)[i],buildtime=140,manpower=2,maxspeed=0,speed_cap=10,
-                         defaultorganisation=3,softness=-2,defensiveness=2+i,toughness=2+i,
+                         defaultorganisation=3,softness=-2,defensiveness=-(2+i),toughness=-(2+i),
                          softattack=4+i,hardattack=i,supplyconsumption=(.6,.65,.7)[i],
                          fuelconsumption=(1,.95,.9)[i],upgrade_time_factor=.5,upgrade_cost_factor=.65)
             node.append(('equipment',[('manpower','2000'),('medium_armor',str(40+i*8))]))
@@ -249,7 +249,7 @@ def _modifiers(target,read_fn,write):
         rows=[[v for i,v in enumerate(row) if i not in remove] for row in rows];header=list(rows[0])
     end=header.index('X');result=[]
     special={
-        'b_02':{'DEF_URBAN':5,'DEF_JUNGLE':5,'ATT_JUNGLE':-3,'MOV_JUNGLE':-3,'MOV_MOUNTAIN':-3},
+        'b_02':{'DEF_URBAN':-5,'DEF_JUNGLE':-5,'ATT_JUNGLE':-3,'MOV_JUNGLE':-3,'MOV_MOUNTAIN':-3},
         'b_03':{'ATT_SHORE':15,'ATT_RIVER':12,'ATT_JUNGLE':-3,'ATT_SWAMP':0},
     }
     for row in rows:
