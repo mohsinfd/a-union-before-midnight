@@ -1,8 +1,8 @@
-# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R16
+# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R16.1
 
 This catalogue is compiled into the installed event files. It lists every event, including technical receivers, cooldowns and verification. IDs and conditions below are generated from the same objects used by the build.
 
-Total: 3183 events; 130 actionable decision entries. Counts include alternative paths and technical follow-ups; a campaign does not display them all.
+Total: 3184 events; 130 actionable decision entries. Counts include alternative paths and technical follow-ups; a campaign does not display them all.
 
 ## Cascade rules
 
@@ -129,9 +129,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600112 | china_withdraw | CHI | settlements | receiver | china_merge (28600580) |
 | 28600113 | china_commit | JAP | settlements | receiver | china_local (28600114), china_merge (28600580), china_verify (28600115) |
 | 28600114 | china_local | U87 | settlements | receiver | relief_U87 (28600807) |
-| 28600115 | china_verify | JAP | settlements | receiver |  |
-| 28600116 | china_confirmed | JAP | settlements | receiver |  |
-| 28600117 | china_failed | JAP | settlements | receiver |  |
+| 28600115 | china_verify |  | settlements | receiver |  |
+| 28600116 | china_confirmed |  | settlements | receiver |  |
+| 28600117 | china_failed |  | settlements | receiver |  |
 | 28600118 | china_return |  | settlements | receiver |  |
 | 28600119 | china_army | U87 | settlements | receiver | relief_U87_army (28600808) |
 | 28600120 | india | JAP | settlements | decision | r14_commit_india_3 (28601916), r14_commit_india_4 (28601917), r16_india_clock (28603152) |
@@ -142,13 +142,13 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600125 | india_land_HOL | HOL | settlements | receiver | r14_authorise_1278 (28602375), r14_authorise_1421 (28602499), r14_authorise_1439 (28602517), r14_authorise_1440 (28602518), r14_authorise_1441 (28602519), r14_authorise_1442 (28602520), r14_authorise_1443 (28602521), r14_authorise_1444 (28602522), r14_authorise_1445 (28602523), r14_authorise_1446 (28602524), r14_authorise_1447 (28602525), r14_authorise_1448 (28602526), r14_authorise_1449 (28602527), r14_authorise_1450 (28602528), r14_authorise_1451 (28602529), r14_authorise_1452 (28602530), r14_authorise_1453 (28602531), r14_authorise_1454 (28602532), r14_authorise_1455 (28602533), r14_authorise_1458 (28602534), r14_authorise_1459 (28602535), r14_authorise_1460 (28602536), r14_authorise_1461 (28602537), r14_authorise_1462 (28602538), r14_authorise_1463 (28602539), r14_authorise_1464 (28602540), r14_authorise_1465 (28602541), r14_authorise_1466 (28602542), r14_authorise_1467 (28602543), r14_authorise_1468 (28602544), r14_authorise_1469 (28602545), r14_authorise_1470 (28602546), r14_authorise_1471 (28602547), r14_authorise_1472 (28602548), r14_authorise_1473 (28602549), r14_authorise_1474 (28602550), r14_authorise_1475 (28602551), r14_authorise_1476 (28602552), r14_authorise_1477 (28602553), r14_authorise_1478 (28602554), r14_authorise_1479 (28602555), r14_authorise_1480 (28602556), r14_authorise_1481 (28602557), r14_authorise_1482 (28602558), r14_authorise_1483 (28602559), r14_authorise_1484 (28602560), r14_authorise_1485 (28602561), r14_authorise_1486 (28602562), r14_authorise_1487 (28602563), r14_authorise_1488 (28602564), r14_authorise_1489 (28602565), r14_authorise_1490 (28602566), r14_authorise_1491 (28602567), r14_authorise_1492 (28602568), r14_authorise_1493 (28602569), r14_authorise_1494 (28602570), r14_authorise_1495 (28602571), r14_authorise_1496 (28602572), r14_authorise_1497 (28602573), r14_authorise_1498 (28602574), r14_authorise_1499 (28602575), r14_authorise_1500 (28602576), r14_authorise_1501 (28602577), r14_authorise_1502 (28602578), r14_authorise_1503 (28602579), r14_authorise_1504 (28602580), r14_authorise_1505 (28602581), r14_authorise_1506 (28602582), r14_authorise_1507 (28602583), r14_authorise_1508 (28602584), r14_authorise_1509 (28602585), r14_authorise_1510 (28602586), r14_authorise_1511 (28602587), r14_authorise_1512 (28602588), r14_authorise_1513 (28602589), r14_authorise_1514 (28602590), r14_authorise_1515 (28602591), r14_authorise_1516 (28602592), r14_authorise_1517 (28602593), r14_authorise_1518 (28602594), r14_authorise_1519 (28602595), r14_authorise_1520 (28602596), r14_authorise_1521 (28602597), r14_authorise_1522 (28602598), r14_authorise_1523 (28602599), r14_authorise_1524 (28602600), r14_authorise_1525 (28602601), r14_authorise_1526 (28602602), r14_authorise_1527 (28602603), r14_authorise_1528 (28602604), r14_authorise_1531 (28602605), r14_authorise_1535 (28602606), r14_authorise_1540 (28602607), r14_authorise_1612 (28602649) |
 | 28600126 | india_land_U02 | U02 | settlements | receiver | r14_authorise_1278 (28602375), r14_authorise_1421 (28602499), r14_authorise_1439 (28602517), r14_authorise_1440 (28602518), r14_authorise_1441 (28602519), r14_authorise_1442 (28602520), r14_authorise_1443 (28602521), r14_authorise_1444 (28602522), r14_authorise_1445 (28602523), r14_authorise_1446 (28602524), r14_authorise_1447 (28602525), r14_authorise_1448 (28602526), r14_authorise_1449 (28602527), r14_authorise_1450 (28602528), r14_authorise_1451 (28602529), r14_authorise_1452 (28602530), r14_authorise_1453 (28602531), r14_authorise_1454 (28602532), r14_authorise_1455 (28602533), r14_authorise_1458 (28602534), r14_authorise_1459 (28602535), r14_authorise_1460 (28602536), r14_authorise_1461 (28602537), r14_authorise_1462 (28602538), r14_authorise_1463 (28602539), r14_authorise_1464 (28602540), r14_authorise_1465 (28602541), r14_authorise_1466 (28602542), r14_authorise_1467 (28602543), r14_authorise_1468 (28602544), r14_authorise_1469 (28602545), r14_authorise_1470 (28602546), r14_authorise_1471 (28602547), r14_authorise_1472 (28602548), r14_authorise_1473 (28602549), r14_authorise_1474 (28602550), r14_authorise_1475 (28602551), r14_authorise_1476 (28602552), r14_authorise_1477 (28602553), r14_authorise_1478 (28602554), r14_authorise_1479 (28602555), r14_authorise_1480 (28602556), r14_authorise_1481 (28602557), r14_authorise_1482 (28602558), r14_authorise_1483 (28602559), r14_authorise_1484 (28602560), r14_authorise_1485 (28602561), r14_authorise_1486 (28602562), r14_authorise_1487 (28602563), r14_authorise_1488 (28602564), r14_authorise_1489 (28602565), r14_authorise_1490 (28602566), r14_authorise_1491 (28602567), r14_authorise_1492 (28602568), r14_authorise_1493 (28602569), r14_authorise_1494 (28602570), r14_authorise_1495 (28602571), r14_authorise_1496 (28602572), r14_authorise_1497 (28602573), r14_authorise_1498 (28602574), r14_authorise_1499 (28602575), r14_authorise_1500 (28602576), r14_authorise_1501 (28602577), r14_authorise_1502 (28602578), r14_authorise_1503 (28602579), r14_authorise_1504 (28602580), r14_authorise_1505 (28602581), r14_authorise_1506 (28602582), r14_authorise_1507 (28602583), r14_authorise_1508 (28602584), r14_authorise_1509 (28602585), r14_authorise_1510 (28602586), r14_authorise_1511 (28602587), r14_authorise_1512 (28602588), r14_authorise_1513 (28602589), r14_authorise_1514 (28602590), r14_authorise_1515 (28602591), r14_authorise_1516 (28602592), r14_authorise_1517 (28602593), r14_authorise_1518 (28602594), r14_authorise_1519 (28602595), r14_authorise_1520 (28602596), r14_authorise_1521 (28602597), r14_authorise_1522 (28602598), r14_authorise_1523 (28602599), r14_authorise_1524 (28602600), r14_authorise_1525 (28602601), r14_authorise_1526 (28602602), r14_authorise_1527 (28602603), r14_authorise_1528 (28602604), r14_authorise_1531 (28602605), r14_authorise_1535 (28602606), r14_authorise_1540 (28602607), r14_authorise_1612 (28602649) |
 | 28600127 | india_prepare |  | settlements | receiver |  |
-| 28600128 | india_create | JAP | settlements | receiver |  |
+| 28600128 | india_create |  | settlements | receiver |  |
 | 28600129 | india_withdraw | U02 | settlements | receiver |  |
 | 28600130 | india_commit | JAP | settlements | receiver |  |
 | 28600131 | india_local | IND | settlements | receiver |  |
-| 28600132 | india_verify | JAP | settlements | receiver |  |
-| 28600133 | india_confirmed | JAP | settlements | receiver |  |
-| 28600134 | india_failed | JAP | settlements | receiver |  |
+| 28600132 | india_verify |  | settlements | receiver |  |
+| 28600133 | india_confirmed |  | settlements | receiver |  |
+| 28600134 | india_failed |  | settlements | receiver |  |
 | 28600135 | india_return |  | settlements | receiver |  |
 | 28600136 | india_army | IND | settlements | receiver | relief_IND_army (28600980) |
 | 28600137 | philippines | JAP | settlements | decision | philippines_land_ENG (28600138), philippines_land_FRA (28600139), philippines_land_HOL (28600141), philippines_land_U02 (28600142), philippines_land_U05 (28600140), philippines_land_USA (28601738), philippines_local (28600147), philippines_verify (28600148), philippines_withdraw (28600145), r14_commit_philippines_3 (28601921), r14_commit_philippines_4 (28601922), r16_philippines_clock (28603154) |
@@ -162,9 +162,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600145 | philippines_withdraw | PHI | settlements | receiver |  |
 | 28600146 | philippines_commit | JAP | settlements | receiver | philippines_local (28600147), philippines_verify (28600148) |
 | 28600147 | philippines_local | PHI | settlements | receiver | relief_PHI (28601171) |
-| 28600148 | philippines_verify | JAP | settlements | receiver |  |
-| 28600149 | philippines_confirmed | JAP | settlements | receiver |  |
-| 28600150 | philippines_failed | JAP | settlements | receiver |  |
+| 28600148 | philippines_verify |  | settlements | receiver |  |
+| 28600149 | philippines_confirmed |  | settlements | receiver |  |
+| 28600150 | philippines_failed |  | settlements | receiver |  |
 | 28600151 | philippines_return |  | settlements | receiver |  |
 | 28600152 | philippines_army | PHI | settlements | receiver | relief_PHI_army (28601172) |
 | 28600153 | malaya | JAP | settlements | decision | malaya_land_ENG (28600154), malaya_land_FRA (28600155), malaya_land_HOL (28600157), malaya_land_U02 (28600158), malaya_land_U05 (28600156), malaya_local (28600163), malaya_verify (28600164), malaya_withdraw (28600161), r14_commit_malaya_3 (28601926), r14_commit_malaya_4 (28601927), r16_malaya_clock (28603156) |
@@ -178,9 +178,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600161 | malaya_withdraw | MLY | settlements | receiver |  |
 | 28600162 | malaya_commit | JAP | settlements | receiver | malaya_local (28600163), malaya_verify (28600164) |
 | 28600163 | malaya_local | MLY | settlements | receiver | relief_MLY (28601081) |
-| 28600164 | malaya_verify | JAP | settlements | receiver |  |
-| 28600165 | malaya_confirmed | JAP | settlements | receiver |  |
-| 28600166 | malaya_failed | JAP | settlements | receiver |  |
+| 28600164 | malaya_verify |  | settlements | receiver |  |
+| 28600165 | malaya_confirmed |  | settlements | receiver |  |
+| 28600166 | malaya_failed |  | settlements | receiver |  |
 | 28600167 | malaya_return |  | settlements | receiver |  |
 | 28600168 | malaya_army | MLY | settlements | receiver | relief_MLY_army (28601082) |
 | 28600169 | brunei | JAP | settlements | decision | brunei_land_ENG (28600170), brunei_land_FRA (28600171), brunei_land_HOL (28600173), brunei_land_U02 (28600174), brunei_land_U05 (28600172), brunei_local (28600179), brunei_verify (28600180), brunei_withdraw (28600177), r14_commit_brunei_3 (28601931), r14_commit_brunei_4 (28601932), r16_brunei_clock (28603158) |
@@ -194,9 +194,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600177 | brunei_withdraw | BRU | settlements | receiver |  |
 | 28600178 | brunei_commit | JAP | settlements | receiver | brunei_local (28600179), brunei_verify (28600180) |
 | 28600179 | brunei_local | BRU | settlements | receiver | relief_BRU (28600755) |
-| 28600180 | brunei_verify | JAP | settlements | receiver |  |
-| 28600181 | brunei_confirmed | JAP | settlements | receiver |  |
-| 28600182 | brunei_failed | JAP | settlements | receiver |  |
+| 28600180 | brunei_verify |  | settlements | receiver |  |
+| 28600181 | brunei_confirmed |  | settlements | receiver |  |
+| 28600182 | brunei_failed |  | settlements | receiver |  |
 | 28600183 | brunei_return |  | settlements | receiver |  |
 | 28600184 | brunei_army | BRU | settlements | receiver | relief_BRU_army (28600756) |
 | 28600185 | sarawak | JAP | settlements | decision | r14_commit_sarawak_3 (28601936), r14_commit_sarawak_4 (28601937), r16_sarawak_clock (28603160), sarawak_land_ENG (28600186), sarawak_land_FRA (28600187), sarawak_land_HOL (28600189), sarawak_land_U02 (28600190), sarawak_land_U05 (28600188), sarawak_local (28600195), sarawak_verify (28600196), sarawak_withdraw (28600193) |
@@ -210,9 +210,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600193 | sarawak_withdraw | SAR | settlements | receiver |  |
 | 28600194 | sarawak_commit | JAP | settlements | receiver | sarawak_local (28600195), sarawak_verify (28600196) |
 | 28600195 | sarawak_local | SAR | settlements | receiver | relief_SAR (28601203) |
-| 28600196 | sarawak_verify | JAP | settlements | receiver |  |
-| 28600197 | sarawak_confirmed | JAP | settlements | receiver |  |
-| 28600198 | sarawak_failed | JAP | settlements | receiver |  |
+| 28600196 | sarawak_verify |  | settlements | receiver |  |
+| 28600197 | sarawak_confirmed |  | settlements | receiver |  |
+| 28600198 | sarawak_failed |  | settlements | receiver |  |
 | 28600199 | sarawak_return |  | settlements | receiver |  |
 | 28600200 | sarawak_army | SAR | settlements | receiver | relief_SAR_army (28601204) |
 | 28600201 | thailand | JAP | settlements | decision | r14_commit_thailand_3 (28601941), r14_commit_thailand_4 (28601942), r16_thailand_clock (28603162), thailand_land_ENG (28600202), thailand_land_FRA (28600203), thailand_land_HOL (28600205), thailand_land_U02 (28600206), thailand_land_U05 (28600204), thailand_local (28600211), thailand_verify (28600212), thailand_withdraw (28600209) |
@@ -226,9 +226,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600209 | thailand_withdraw | SIA | settlements | receiver |  |
 | 28600210 | thailand_commit | JAP | settlements | receiver | thailand_local (28600211), thailand_verify (28600212) |
 | 28600211 | thailand_local | SIA | settlements | receiver | relief_SIA (28601295) |
-| 28600212 | thailand_verify | JAP | settlements | receiver |  |
-| 28600213 | thailand_confirmed | JAP | settlements | receiver |  |
-| 28600214 | thailand_failed | JAP | settlements | receiver |  |
+| 28600212 | thailand_verify |  | settlements | receiver |  |
+| 28600213 | thailand_confirmed |  | settlements | receiver |  |
+| 28600214 | thailand_failed |  | settlements | receiver |  |
 | 28600215 | thailand_return |  | settlements | receiver |  |
 | 28600216 | thailand_army | SIA | settlements | receiver | relief_SIA_army (28601296) |
 | 28600217 | burma | JAP | settlements | decision | burma_land_ENG (28600218), burma_land_FRA (28600219), burma_land_HOL (28600221), burma_land_U02 (28600222), burma_land_U05 (28600220), burma_local (28600227), burma_verify (28600228), burma_withdraw (28600225), r14_commit_burma_3 (28601946), r14_commit_burma_4 (28601947), r16_burma_clock (28603164) |
@@ -242,9 +242,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600225 | burma_withdraw | BUR | settlements | receiver |  |
 | 28600226 | burma_commit | JAP | settlements | receiver | burma_local (28600227), burma_verify (28600228) |
 | 28600227 | burma_local | BUR | settlements | receiver | relief_BUR (28600763) |
-| 28600228 | burma_verify | JAP | settlements | receiver |  |
-| 28600229 | burma_confirmed | JAP | settlements | receiver |  |
-| 28600230 | burma_failed | JAP | settlements | receiver |  |
+| 28600228 | burma_verify |  | settlements | receiver |  |
+| 28600229 | burma_confirmed |  | settlements | receiver |  |
+| 28600230 | burma_failed |  | settlements | receiver |  |
 | 28600231 | burma_return |  | settlements | receiver |  |
 | 28600232 | burma_army | BUR | settlements | receiver | relief_BUR_army (28600764) |
 | 28600233 | australia | JAP | settlements | decision | australia_land_ENG (28600234), australia_land_FRA (28600235), australia_land_HOL (28600237), australia_land_U02 (28600238), australia_land_U05 (28600236), australia_local (28600243), australia_verify (28600244), australia_withdraw (28600241), r14_commit_australia_3 (28601951), r14_commit_australia_4 (28601952), r16_australia_clock (28603166) |
@@ -258,9 +258,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600241 | australia_withdraw | AST | settlements | receiver |  |
 | 28600242 | australia_commit | JAP | settlements | receiver | australia_local (28600243), australia_verify (28600244) |
 | 28600243 | australia_local | AST | settlements | receiver | relief_AST (28600723) |
-| 28600244 | australia_verify | JAP | settlements | receiver |  |
-| 28600245 | australia_confirmed | JAP | settlements | receiver |  |
-| 28600246 | australia_failed | JAP | settlements | receiver |  |
+| 28600244 | australia_verify |  | settlements | receiver |  |
+| 28600245 | australia_confirmed |  | settlements | receiver |  |
+| 28600246 | australia_failed |  | settlements | receiver |  |
 | 28600247 | australia_return |  | settlements | receiver |  |
 | 28600248 | australia_army | AST | settlements | receiver | relief_AST_army (28600724) |
 | 28600249 | newzealand | JAP | settlements | decision | newzealand_land_ENG (28600250), newzealand_land_FRA (28600251), newzealand_land_HOL (28600253), newzealand_land_U02 (28600254), newzealand_land_U05 (28600252), newzealand_local (28600259), newzealand_verify (28600260), newzealand_withdraw (28600257), r14_commit_newzealand_3 (28601956), r14_commit_newzealand_4 (28601957), r16_newzealand_clock (28603168) |
@@ -274,9 +274,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600257 | newzealand_withdraw | NZL | settlements | receiver |  |
 | 28600258 | newzealand_commit | JAP | settlements | receiver | newzealand_local (28600259), newzealand_verify (28600260) |
 | 28600259 | newzealand_local | NZL | settlements | receiver | relief_NZL (28601127) |
-| 28600260 | newzealand_verify | JAP | settlements | receiver |  |
-| 28600261 | newzealand_confirmed | JAP | settlements | receiver |  |
-| 28600262 | newzealand_failed | JAP | settlements | receiver |  |
+| 28600260 | newzealand_verify |  | settlements | receiver |  |
+| 28600261 | newzealand_confirmed |  | settlements | receiver |  |
+| 28600262 | newzealand_failed |  | settlements | receiver |  |
 | 28600263 | newzealand_return |  | settlements | receiver |  |
 | 28600264 | newzealand_army | NZL | settlements | receiver | relief_NZL_army (28601128) |
 | 28600265 | persia | JAP | settlements | decision | persia_land_ENG (28600266), persia_land_FRA (28600267), persia_land_HOL (28600269), persia_land_U02 (28600270), persia_land_U05 (28600268), persia_local (28600275), persia_verify (28600276), persia_withdraw (28600273), r14_commit_persia_3 (28601961), r14_commit_persia_4 (28601962), r16_persia_clock (28603170) |
@@ -290,9 +290,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600273 | persia_withdraw | PER | settlements | receiver |  |
 | 28600274 | persia_commit | JAP | settlements | receiver | persia_local (28600275), persia_verify (28600276) |
 | 28600275 | persia_local | PER | settlements | receiver | relief_PER (28600991) |
-| 28600276 | persia_verify | JAP | settlements | receiver |  |
-| 28600277 | persia_confirmed | JAP | settlements | receiver |  |
-| 28600278 | persia_failed | JAP | settlements | receiver |  |
+| 28600276 | persia_verify |  | settlements | receiver |  |
+| 28600277 | persia_confirmed |  | settlements | receiver |  |
+| 28600278 | persia_failed |  | settlements | receiver |  |
 | 28600279 | persia_return |  | settlements | receiver |  |
 | 28600280 | persia_army | PER | settlements | receiver | relief_PER_army (28600992) |
 | 28600281 | iraq | JAP | settlements | decision | iraq_land_ENG (28600282), iraq_land_FRA (28600283), iraq_land_HOL (28600285), iraq_land_U02 (28600286), iraq_land_U05 (28600284), iraq_local (28600291), iraq_verify (28600292), iraq_withdraw (28600289), r14_commit_iraq_3 (28601966), r14_commit_iraq_4 (28601967), r16_iraq_clock (28603172) |
@@ -306,9 +306,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600289 | iraq_withdraw | IRQ | settlements | receiver |  |
 | 28600290 | iraq_commit | JAP | settlements | receiver | iraq_local (28600291), iraq_verify (28600292) |
 | 28600291 | iraq_local | IRQ | settlements | receiver | relief_IRQ (28600995) |
-| 28600292 | iraq_verify | JAP | settlements | receiver |  |
-| 28600293 | iraq_confirmed | JAP | settlements | receiver |  |
-| 28600294 | iraq_failed | JAP | settlements | receiver |  |
+| 28600292 | iraq_verify |  | settlements | receiver |  |
+| 28600293 | iraq_confirmed |  | settlements | receiver |  |
+| 28600294 | iraq_failed |  | settlements | receiver |  |
 | 28600295 | iraq_return |  | settlements | receiver |  |
 | 28600296 | iraq_army | IRQ | settlements | receiver | relief_IRQ_army (28600996) |
 | 28600297 | egypt | JAP | settlements | decision | egypt_land_ENG (28600298), egypt_land_FRA (28600299), egypt_land_HOL (28600301), egypt_land_U02 (28600302), egypt_land_U05 (28600300), egypt_local (28600307), egypt_verify (28600308), egypt_withdraw (28600305), r14_commit_egypt_3 (28601971), r14_commit_egypt_4 (28601972), r16_egypt_clock (28603174) |
@@ -322,9 +322,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600305 | egypt_withdraw | EGY | settlements | receiver |  |
 | 28600306 | egypt_commit | JAP | settlements | receiver | egypt_local (28600307), egypt_verify (28600308) |
 | 28600307 | egypt_local | EGY | settlements | receiver | relief_EGY (28600869) |
-| 28600308 | egypt_verify | JAP | settlements | receiver |  |
-| 28600309 | egypt_confirmed | JAP | settlements | receiver |  |
-| 28600310 | egypt_failed | JAP | settlements | receiver |  |
+| 28600308 | egypt_verify |  | settlements | receiver |  |
+| 28600309 | egypt_confirmed |  | settlements | receiver |  |
+| 28600310 | egypt_failed |  | settlements | receiver |  |
 | 28600311 | egypt_return |  | settlements | receiver |  |
 | 28600312 | egypt_army | EGY | settlements | receiver | relief_EGY_army (28600870) |
 | 28600313 | indonesia | JAP | settlements | decision | indonesia_land_ENG (28600315), indonesia_land_FRA (28600316), indonesia_land_HOL (28600318), indonesia_land_U02 (28600319), indonesia_land_U05 (28600317), indonesia_local (28600324), indonesia_merge (28600582), indonesia_verify (28600325), indonesia_withdraw (28600322), indonesia_withdraw_existing (28600314), r14_commit_indonesia_3 (28601976), r14_commit_indonesia_4 (28601977), r16_indonesia_clock (28603176) |
@@ -339,9 +339,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600322 | indonesia_withdraw | U05 | settlements | receiver | indonesia_merge (28600582) |
 | 28600323 | indonesia_commit | JAP | settlements | receiver | indonesia_local (28600324), indonesia_merge (28600582), indonesia_verify (28600325) |
 | 28600324 | indonesia_local | INO | settlements | receiver | relief_INO (28600987) |
-| 28600325 | indonesia_verify | JAP | settlements | receiver |  |
-| 28600326 | indonesia_confirmed | JAP | settlements | receiver |  |
-| 28600327 | indonesia_failed | JAP | settlements | receiver |  |
+| 28600325 | indonesia_verify |  | settlements | receiver |  |
+| 28600326 | indonesia_confirmed |  | settlements | receiver |  |
+| 28600327 | indonesia_failed |  | settlements | receiver |  |
 | 28600328 | indonesia_return |  | settlements | receiver |  |
 | 28600329 | indonesia_army | INO | settlements | receiver | relief_INO_army (28600988) |
 | 28600330 | vietnam | JAP | settlements | decision | r14_commit_vietnam_3 (28601981), r14_commit_vietnam_4 (28601982), r16_vietnam_clock (28603178), vietnam_land_ENG (28600331), vietnam_land_FRA (28600332), vietnam_land_HOL (28600334), vietnam_land_U02 (28600335), vietnam_land_U05 (28600333), vietnam_local (28600340), vietnam_verify (28600341), vietnam_withdraw (28600338) |
@@ -355,9 +355,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600338 | vietnam_withdraw | VIE | settlements | receiver |  |
 | 28600339 | vietnam_commit | JAP | settlements | receiver | vietnam_local (28600340), vietnam_verify (28600341) |
 | 28600340 | vietnam_local | VIE | settlements | receiver | relief_VIE (28601347) |
-| 28600341 | vietnam_verify | JAP | settlements | receiver |  |
-| 28600342 | vietnam_confirmed | JAP | settlements | receiver |  |
-| 28600343 | vietnam_failed | JAP | settlements | receiver |  |
+| 28600341 | vietnam_verify |  | settlements | receiver |  |
+| 28600342 | vietnam_confirmed |  | settlements | receiver |  |
+| 28600343 | vietnam_failed |  | settlements | receiver |  |
 | 28600344 | vietnam_return |  | settlements | receiver |  |
 | 28600345 | vietnam_army | VIE | settlements | receiver | relief_VIE_army (28601348) |
 | 28600346 | laos | JAP | settlements | decision | laos_land_ENG (28600347), laos_land_FRA (28600348), laos_land_HOL (28600350), laos_land_U02 (28600351), laos_land_U05 (28600349), laos_local (28600356), laos_verify (28600357), laos_withdraw (28600354), r14_commit_laos_3 (28601986), r14_commit_laos_4 (28601987), r16_laos_clock (28603180) |
@@ -371,9 +371,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600354 | laos_withdraw | LAO | settlements | receiver |  |
 | 28600355 | laos_commit | JAP | settlements | receiver | laos_local (28600356), laos_verify (28600357) |
 | 28600356 | laos_local | LAO | settlements | receiver | relief_LAO (28601053) |
-| 28600357 | laos_verify | JAP | settlements | receiver |  |
-| 28600358 | laos_confirmed | JAP | settlements | receiver |  |
-| 28600359 | laos_failed | JAP | settlements | receiver |  |
+| 28600357 | laos_verify |  | settlements | receiver |  |
+| 28600358 | laos_confirmed |  | settlements | receiver |  |
+| 28600359 | laos_failed |  | settlements | receiver |  |
 | 28600360 | laos_return |  | settlements | receiver |  |
 | 28600361 | laos_army | LAO | settlements | receiver | relief_LAO_army (28601054) |
 | 28600362 | cambodia | JAP | settlements | decision | cambodia_land_ENG (28600363), cambodia_land_FRA (28600364), cambodia_land_HOL (28600366), cambodia_land_U02 (28600367), cambodia_land_U05 (28600365), cambodia_local (28600372), cambodia_verify (28600373), cambodia_withdraw (28600370), r14_commit_cambodia_3 (28601991), r14_commit_cambodia_4 (28601992), r16_cambodia_clock (28603182) |
@@ -387,9 +387,9 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28600370 | cambodia_withdraw | CMB | settlements | receiver |  |
 | 28600371 | cambodia_commit | JAP | settlements | receiver | cambodia_local (28600372), cambodia_verify (28600373) |
 | 28600372 | cambodia_local | CMB | settlements | receiver | relief_CMB (28600777) |
-| 28600373 | cambodia_verify | JAP | settlements | receiver |  |
-| 28600374 | cambodia_confirmed | JAP | settlements | receiver |  |
-| 28600375 | cambodia_failed | JAP | settlements | receiver |  |
+| 28600373 | cambodia_verify |  | settlements | receiver |  |
+| 28600374 | cambodia_confirmed |  | settlements | receiver |  |
+| 28600375 | cambodia_failed |  | settlements | receiver |  |
 | 28600376 | cambodia_return |  | settlements | receiver |  |
 | 28600377 | cambodia_army | CMB | settlements | receiver | relief_CMB_army (28600778) |
 | 28600378 | china_cores | U87 | china | automatic | china_recovery (28600379) |
@@ -1669,7 +1669,7 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28601652 | us_inv_result |  | usa_invasion | receiver | us_inv_failed (28601655), us_inv_land (28601650), us_inv_peace (28601653), us_inv_signed (28601654) |
 | 28601653 | us_inv_peace | USA | usa_invasion | receiver | us_inv_check (28601651), us_inv_failed (28601655) |
 | 28601654 | us_inv_signed | JAP | usa_invasion | receiver | us_inv_return (28601646) |
-| 28601655 | us_inv_failed | JAP | usa_invasion | receiver | us_inv_return (28601646) |
+| 28601655 | us_inv_failed |  | usa_invasion | receiver | us_inv_return (28601646) |
 | 28601656 | activate_d_12 | JAP | snlf_cabinet | receiver |  |
 | 28601657 | cn_reorganise | U87 | campaign_balance | automatic |  |
 | 28601658 | cn_release_1 | U87 | campaign_balance | receiver | cn_notice_1 (28601661) |
@@ -2960,28 +2960,28 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28602943 | r15_enemy_hawaii_assess | USA | r15_enemy | receiver |  |
 | 28602944 | r15_enemy_hawaii_pay | USA | r15_enemy | automatic | r15_enemy_hawaii_ordered (28602946), time_delivery_28602944_0_10 (28603084), time_delivery_28602944_0_8 (28603083) |
 | 28602945 | r15_enemy_hawaii_abandoned |  | r15_enemy | automatic | r15_enemy_hawaii_cancelled (28602949) |
-| 28602946 | r15_enemy_hawaii_ordered | JAP | r15_enemy | receiver |  |
+| 28602946 | r15_enemy_hawaii_ordered |  | r15_enemy | receiver |  |
 | 28602947 | r15_enemy_hawaii_finish | USA | r15_enemy | receiver | r15_enemy_hawaii_arrived (28602948), r15_enemy_hawaii_cancelled (28602949) |
-| 28602948 | r15_enemy_hawaii_arrived | JAP | r15_enemy | receiver | r155_ready_hawaii (28603132) |
-| 28602949 | r15_enemy_hawaii_cancelled | JAP | r15_enemy | receiver |  |
+| 28602948 | r15_enemy_hawaii_arrived |  | r15_enemy | receiver | r155_ready_hawaii (28603132) |
+| 28602949 | r15_enemy_hawaii_cancelled |  | r15_enemy | receiver |  |
 | 28602950 | r15_enemy_hawaii_missing |  | r15_enemy | receiver | r15_enemy_hawaii_cancelled (28602949) |
 | 28602951 | r15_enemy_australia_threat | JAP | r15_enemy | automatic | time_28602951_30 (28603017), time_delivery_28602951_0_4 (28603085) |
 | 28602952 | r15_enemy_australia_assess | AST | r15_enemy | receiver |  |
 | 28602953 | r15_enemy_australia_pay | AST | r15_enemy | automatic | r15_enemy_australia_ordered (28602955), time_delivery_28602953_0_10 (28603087), time_delivery_28602953_0_8 (28603086) |
 | 28602954 | r15_enemy_australia_abandoned |  | r15_enemy | automatic | r15_enemy_australia_cancelled (28602958) |
-| 28602955 | r15_enemy_australia_ordered | JAP | r15_enemy | receiver |  |
+| 28602955 | r15_enemy_australia_ordered |  | r15_enemy | receiver |  |
 | 28602956 | r15_enemy_australia_finish | AST | r15_enemy | receiver | r15_enemy_australia_arrived (28602957), r15_enemy_australia_cancelled (28602958) |
-| 28602957 | r15_enemy_australia_arrived | JAP | r15_enemy | receiver | r155_ready_australia (28603134) |
-| 28602958 | r15_enemy_australia_cancelled | JAP | r15_enemy | receiver |  |
+| 28602957 | r15_enemy_australia_arrived |  | r15_enemy | receiver | r155_ready_australia (28603134) |
+| 28602958 | r15_enemy_australia_cancelled |  | r15_enemy | receiver |  |
 | 28602959 | r15_enemy_australia_missing |  | r15_enemy | receiver | r15_enemy_australia_cancelled (28602958) |
 | 28602960 | r15_enemy_ocean_threat | JAP | r15_enemy | automatic | time_28602960_30 (28603019), time_delivery_28602960_0_4 (28603088) |
 | 28602961 | r15_enemy_ocean_assess | ENG | r15_enemy | receiver |  |
 | 28602962 | r15_enemy_ocean_pay | ENG | r15_enemy | automatic | r15_enemy_ocean_ordered (28602964), time_delivery_28602962_0_10 (28603090), time_delivery_28602962_0_8 (28603089) |
 | 28602963 | r15_enemy_ocean_abandoned |  | r15_enemy | automatic | r15_enemy_ocean_cancelled (28602967) |
-| 28602964 | r15_enemy_ocean_ordered | JAP | r15_enemy | receiver |  |
+| 28602964 | r15_enemy_ocean_ordered |  | r15_enemy | receiver |  |
 | 28602965 | r15_enemy_ocean_finish | ENG | r15_enemy | receiver | r15_enemy_ocean_arrived (28602966), r15_enemy_ocean_cancelled (28602967) |
-| 28602966 | r15_enemy_ocean_arrived | JAP | r15_enemy | receiver | r155_ready_ocean (28603136) |
-| 28602967 | r15_enemy_ocean_cancelled | JAP | r15_enemy | receiver |  |
+| 28602966 | r15_enemy_ocean_arrived |  | r15_enemy | receiver | r155_ready_ocean (28603136) |
+| 28602967 | r15_enemy_ocean_cancelled |  | r15_enemy | receiver |  |
 | 28602968 | r15_enemy_ocean_missing |  | r15_enemy | receiver | r15_enemy_ocean_cancelled (28602967) |
 | 28602969 | r15_remember_base_1667 |  | r15_recovery | automatic |  |
 | 28602970 | r15_remember_base_1726 |  | r15_recovery | automatic |  |
@@ -3165,43 +3165,44 @@ Total: 3183 events; 130 actionable decision entries. Counts include alternative 
 | 28603148 | r16_ind_local | IND | settlements | automatic |  |
 | 28603149 | r16_ind_done |  | settlements | automatic |  |
 | 28603150 | r16_china_clock |  | settlements | receiver |  |
-| 28603151 | r16_china_late | JAP | settlements | automatic |  |
+| 28603151 | r16_china_late |  | settlements | automatic |  |
 | 28603152 | r16_india_clock |  | settlements | receiver |  |
-| 28603153 | r16_india_late | JAP | settlements | automatic |  |
+| 28603153 | r16_india_late |  | settlements | automatic |  |
 | 28603154 | r16_philippines_clock |  | settlements | receiver |  |
-| 28603155 | r16_philippines_late | JAP | settlements | automatic |  |
+| 28603155 | r16_philippines_late |  | settlements | automatic |  |
 | 28603156 | r16_malaya_clock |  | settlements | receiver |  |
-| 28603157 | r16_malaya_late | JAP | settlements | automatic |  |
+| 28603157 | r16_malaya_late |  | settlements | automatic |  |
 | 28603158 | r16_brunei_clock |  | settlements | receiver |  |
-| 28603159 | r16_brunei_late | JAP | settlements | automatic |  |
+| 28603159 | r16_brunei_late |  | settlements | automatic |  |
 | 28603160 | r16_sarawak_clock |  | settlements | receiver |  |
-| 28603161 | r16_sarawak_late | JAP | settlements | automatic |  |
+| 28603161 | r16_sarawak_late |  | settlements | automatic |  |
 | 28603162 | r16_thailand_clock |  | settlements | receiver |  |
-| 28603163 | r16_thailand_late | JAP | settlements | automatic |  |
+| 28603163 | r16_thailand_late |  | settlements | automatic |  |
 | 28603164 | r16_burma_clock |  | settlements | receiver |  |
-| 28603165 | r16_burma_late | JAP | settlements | automatic |  |
+| 28603165 | r16_burma_late |  | settlements | automatic |  |
 | 28603166 | r16_australia_clock |  | settlements | receiver |  |
-| 28603167 | r16_australia_late | JAP | settlements | automatic |  |
+| 28603167 | r16_australia_late |  | settlements | automatic |  |
 | 28603168 | r16_newzealand_clock |  | settlements | receiver |  |
-| 28603169 | r16_newzealand_late | JAP | settlements | automatic |  |
+| 28603169 | r16_newzealand_late |  | settlements | automatic |  |
 | 28603170 | r16_persia_clock |  | settlements | receiver |  |
-| 28603171 | r16_persia_late | JAP | settlements | automatic |  |
+| 28603171 | r16_persia_late |  | settlements | automatic |  |
 | 28603172 | r16_iraq_clock |  | settlements | receiver |  |
-| 28603173 | r16_iraq_late | JAP | settlements | automatic |  |
+| 28603173 | r16_iraq_late |  | settlements | automatic |  |
 | 28603174 | r16_egypt_clock |  | settlements | receiver |  |
-| 28603175 | r16_egypt_late | JAP | settlements | automatic |  |
+| 28603175 | r16_egypt_late |  | settlements | automatic |  |
 | 28603176 | r16_indonesia_clock |  | settlements | receiver |  |
-| 28603177 | r16_indonesia_late | JAP | settlements | automatic |  |
+| 28603177 | r16_indonesia_late |  | settlements | automatic |  |
 | 28603178 | r16_vietnam_clock |  | settlements | receiver |  |
-| 28603179 | r16_vietnam_late | JAP | settlements | automatic |  |
+| 28603179 | r16_vietnam_late |  | settlements | automatic |  |
 | 28603180 | r16_laos_clock |  | settlements | receiver |  |
-| 28603181 | r16_laos_late | JAP | settlements | automatic |  |
+| 28603181 | r16_laos_late |  | settlements | automatic |  |
 | 28603182 | r16_cambodia_clock |  | settlements | receiver |  |
-| 28603183 | r16_cambodia_late | JAP | settlements | automatic |  |
+| 28603183 | r16_cambodia_late |  | settlements | automatic |  |
+| 28603184 | r161_country_checks |  | settlements | automatic |  |
 
 ## Exact events, gates and actions
 
-### 28600001: Japan Rising - JX 1.1 ALPHA 2 R16
+### 28600001: Japan Rising - JX 1.1 ALPHA 2 R16.1
 
 Country: JAP. Module: opening. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
@@ -7642,7 +7643,7 @@ A decisive Chinese defeat requires Nanjing, Shanghai and Chongqing under Japanes
 
 Choose a Chinese puppet or an independent settlement, with the stated Shanghai base terms. Surviving Chinese troops remain with their government. No replacement army is created. A separate limited peace can end the war earlier without making China a puppet.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # china:
@@ -7713,7 +7714,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_801 } AND = {  AND = { flag = JX_R14_EXEC_799 } AND = {  exists = U87  }  } } type = access which = U87 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_801 } AND = {  AND = { flag = JX_R14_EXEC_799 } AND = {  exists = U87  }  } } type = event which = 28600114 where = U87 when = 1 }
   command = { trigger = { flag = JX_R14_EXEC_801 } type = clrflag which = JX_R14_EXEC_799 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_801 } AND = {  flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED }  } } type = event which = 28600115 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600115 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600115 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600115 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600115 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600115 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600115 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600115 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_801
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600115 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_801 }
   command = { trigger = { flag = JX_R14_EXEC_795 } type = clrflag which = JX_R14_EXEC_1 }
   command = { type = clrflag which = JX_R14_EXEC_795 }
@@ -7777,7 +7857,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_803 } AND = {  AND = { flag = JX_R14_EXEC_799 } AND = {  exists = U87  }  } } type = access which = U87 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_803 } AND = {  AND = { flag = JX_R14_EXEC_799 } AND = {  exists = U87  }  } } type = event which = 28600114 where = U87 when = 1 }
   command = { trigger = { flag = JX_R14_EXEC_803 } type = clrflag which = JX_R14_EXEC_799 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_803 } AND = {  flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED }  } } type = event which = 28600115 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600115 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600115 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600115 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600115 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600115 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600115 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600115 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_803
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600115 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_803 }
   command = { trigger = { flag = JX_R14_EXEC_796 } type = clrflag which = JX_R14_EXEC_2 }
   command = { type = clrflag which = JX_R14_EXEC_796 }
@@ -7841,7 +8000,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_805 } AND = {  AND = { flag = JX_R14_EXEC_799 } AND = {  exists = U87  }  } } type = access which = U87 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_805 } AND = {  AND = { flag = JX_R14_EXEC_799 } AND = {  exists = U87  }  } } type = event which = 28600114 where = U87 when = 1 }
   command = { trigger = { flag = JX_R14_EXEC_805 } type = clrflag which = JX_R14_EXEC_799 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_805 } AND = {  flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED }  } } type = event which = 28600115 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600115 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600115 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600115 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600115 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600115 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600115 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600115 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_805
+}
+AND = {
+	flag = JX_china_PENDING
+	NOT = {
+		flag = JX_china_SETTLED
+		flag = JX_china_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600115 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_805 }
   command = { trigger = { flag = JX_R14_EXEC_797 } type = clrflag which = JX_R14_EXEC_3 }
   command = { type = clrflag which = JX_R14_EXEC_797 }
@@ -9435,7 +9673,14 @@ event = {
   command = { trigger = { flag = JX_china_PUPPET exists = U87 } type = make_puppet which = U87 }
   command = { trigger = { exists = U87 } type = access which = U87 }
   command = { trigger = { exists = U87 } type = event which = 28600114 where = U87 when = 1 }
-  command = { type = event which = 28600115 where = JAP when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   exists = MAN  } } type = event which = 28600115 where = MAN when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600115 where = USA when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600115 where = ENG when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600115 where = GER when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600115 where = ITA when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600115 where = SOV when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600115 where = PHI when = 3 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600115 where = INO when = 3 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -9608,55 +9853,35 @@ event = {
 
 ### 28600115: China: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # china_verify:
 event = {
  id = 28600115
  random = no
- country = JAP
  save_date = yes
- name = JX_china_verify_NAME
+ name = "AI_EVENT"
  desc = JX_china_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_china_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } }
-  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } type = setflag which = JX_R14_EXEC_790 }
-  command = { trigger = { flag = JX_R14_EXEC_790 } type = setflag which = JX_china_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_790 } type = clrflag which = JX_china_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_790 } type = setflag which = JX_china_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_790 }
- }
- action = {
-  name = JX_china_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } } }
-  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } } } type = setflag which = JX_R14_EXEC_791 }
-  command = { trigger = { flag = JX_R14_EXEC_791 } type = clrflag which = JX_china_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_791 }
- }
- action = {
-  name = JX_china_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } } }
-  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } } } type = setflag which = JX_R14_EXEC_792 }
-  command = { trigger = { flag = JX_R14_EXEC_792 } type = clrflag which = JX_china_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_792 } type = setflag which = JX_china_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_792 }
+  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } type = setflag which = JX_R14_EXEC_1347 }
+  command = { trigger = { flag = JX_R14_EXEC_1347 } type = setflag which = JX_china_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1347 } type = clrflag which = JX_china_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1347 } type = setflag which = JX_china_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1347 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } } }
   command = { }
  }
 }
@@ -9664,32 +9889,24 @@ event = {
 
 ### 28600116: China: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # china_confirmed:
 event = {
  id = 28600116
  random = no
- country = JAP
  save_date = yes
- name = JX_china_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_china_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_china_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_china_SETTLED NOT = { flag = JX_china_ANNOUNCED } }
-  command = { type = setflag which = JX_china_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_china_SETTLED NOT = { flag = JX_china_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -9697,43 +9914,24 @@ event = {
 
 ### 28600117: China: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # china_failed:
 event = {
  id = 28600117
  random = no
- country = JAP
  save_date = yes
- name = JX_china_failed_NAME
+ name = "AI_EVENT"
  desc = JX_china_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_china_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } }
-  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } } type = setflag which = JX_R14_EXEC_793 }
-  command = { trigger = { flag = JX_R14_EXEC_793 } type = clrflag which = JX_china_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_793 }
- }
- action = {
-  name = JX_china_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } }
-  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } } type = setflag which = JX_R14_EXEC_794 }
-  command = { trigger = { flag = JX_R14_EXEC_794 } type = clrflag which = JX_china_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_794 } type = setflag which = JX_china_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_794 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } } } }
   command = { }
  }
 }
@@ -9794,7 +9992,7 @@ event = {
 
 Country: JAP. Module: settlements. Earliest year: 1941. Triggered receiver: False. Persistent: True.
 
-Choose a Japanese puppet or a neutral treaty state. A puppet joins Japan's wars; a neutral state grants access. Bombay remains Japanese only if selected and held before the agreement. Entry rights are ordered before the Raj withdraws. The new government is established first, then Japan confirms the relationship. If it stalls, reopen this offer to stop the attempt. Japan's other wars continue.
+Choose a Japanese puppet or a neutral treaty state. A puppet joins Japan's wars; a neutral state grants access. Bombay remains Japanese only if selected and held before the agreement. Entry rights are ordered before the Raj withdraws. The new government is established first, then the selected relationship takes effect. If it stalls, reopen this offer to stop the attempt. Japan's other wars continue. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # india:
@@ -11107,7 +11305,7 @@ event = {
 
 ### 28600128: India: establish the local government
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
 Technical follow-up; it can appear in a human campaign and has localised text.
 
@@ -11116,7 +11314,6 @@ Technical follow-up; it can appear in a human campaign and has localised text.
 event = {
  id = 28600128
  random = no
- country = JAP
  save_date = yes
  name = "AI_EVENT"
  desc = JX_india_create_DESC
@@ -11126,7 +11323,7 @@ event = {
  action = {
   name = ACTION_NAME_OK
   ai_chance = 0
-  trigger = { ai = yes ai = no }
+  trigger = { ai = yes NOT = { ai = JAP } }
   command = { }
  }
 }
@@ -11215,18 +11412,15 @@ event = {
 
 ### 28600132: India: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # india_verify:
 event = {
  id = 28600132
  random = no
- country = JAP
  save_date = yes
  name = "AI_EVENT"
  desc = JX_india_verify_DESC
@@ -11236,7 +11430,7 @@ event = {
  action = {
   name = ACTION_NAME_OK
   ai_chance = 0
-  trigger = { ai = yes ai = no }
+  trigger = { ai = yes NOT = { ai = JAP } }
   command = { }
  }
 }
@@ -11244,16 +11438,15 @@ event = {
 
 ### 28600133: India: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # india_confirmed:
 event = {
  id = 28600133
  random = no
- country = JAP
  save_date = yes
  name = "AI_EVENT"
  desc = JX_india_confirmed_DESC
@@ -11263,7 +11456,7 @@ event = {
  action = {
   name = ACTION_NAME_OK
   ai_chance = 0
-  trigger = { ai = yes ai = no }
+  trigger = { ai = yes NOT = { ai = JAP } }
   command = { }
  }
 }
@@ -11271,16 +11464,15 @@ event = {
 
 ### 28600134: India: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # india_failed:
 event = {
  id = 28600134
  random = no
- country = JAP
  save_date = yes
  name = "AI_EVENT"
  desc = JX_india_failed_DESC
@@ -11290,7 +11482,7 @@ event = {
  action = {
   name = ACTION_NAME_OK
   ai_chance = 0
-  trigger = { ai = yes ai = no }
+  trigger = { ai = yes NOT = { ai = JAP } }
   command = { }
  }
 }
@@ -11355,7 +11547,7 @@ the Philippines can no longer hold its main centres. A puppet joins Japan's wars
 
 A base treaty reserves only listed ports already held by Japan: Manila (1565). Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # philippines:
@@ -11608,7 +11800,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_834 } AND = {  AND = { flag = JX_R14_EXEC_832 } AND = {  AND = { flag = JX_R14_EXEC_130 } AND = {  exists = PHI  }  }  } } type = event which = 28600147 where = PHI when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_834 } AND = {  flag = JX_R14_EXEC_832  } } type = clrflag which = JX_R14_EXEC_130 }
   command = { trigger = { flag = JX_R14_EXEC_834 } type = clrflag which = JX_R14_EXEC_832 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_834 } AND = {  flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED }  } } type = event which = 28600148 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600148 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600148 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600148 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600148 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600148 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600148 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600148 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_834
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600148 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_834 }
   command = { type = clrflag
 which = JX_R14_EXEC_121 }
@@ -11853,7 +12124,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_836 } AND = {  AND = { flag = JX_R14_EXEC_832 } AND = {  AND = { flag = JX_R14_EXEC_130 } AND = {  exists = PHI  }  }  } } type = event which = 28600147 where = PHI when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_836 } AND = {  flag = JX_R14_EXEC_832  } } type = clrflag which = JX_R14_EXEC_130 }
   command = { trigger = { flag = JX_R14_EXEC_836 } type = clrflag which = JX_R14_EXEC_832 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_836 } AND = {  flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED }  } } type = event which = 28600148 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600148 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600148 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600148 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600148 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600148 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600148 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600148 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_836
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600148 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_836 }
   command = { type = clrflag
 which = JX_R14_EXEC_122 }
@@ -12098,7 +12448,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_838 } AND = {  AND = { flag = JX_R14_EXEC_832 } AND = {  AND = { flag = JX_R14_EXEC_130 } AND = {  exists = PHI  }  }  } } type = event which = 28600147 where = PHI when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_838 } AND = {  flag = JX_R14_EXEC_832  } } type = clrflag which = JX_R14_EXEC_130 }
   command = { trigger = { flag = JX_R14_EXEC_838 } type = clrflag which = JX_R14_EXEC_832 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_838 } AND = {  flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED }  } } type = event which = 28600148 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600148 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600148 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600148 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600148 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600148 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600148 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600148 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_838
+}
+AND = {
+	flag = JX_philippines_PENDING
+	NOT = {
+		flag = JX_philippines_SETTLED
+		flag = JX_philippines_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600148 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_838 }
   command = { type = clrflag
 which = JX_R14_EXEC_123 }
@@ -12771,7 +13200,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {  flag = JX_philippines_PUPPET exists = PHI  } } type = make_puppet which = PHI }
   command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {  exists = PHI  } } type = access which = PHI }
   command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {  exists = PHI  } } type = event which = 28600147 where = PHI when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_130 } type = event which = 28600148 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   exists = MAN  } } type = event which = 28600148 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600148 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600148 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600148 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600148 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600148 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600148 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_130 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600148 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_130 }
  }
  action = {
@@ -12837,55 +13273,35 @@ event = {
 
 ### 28600148: the Philippines: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # philippines_verify:
 event = {
  id = 28600148
  random = no
- country = JAP
  save_date = yes
- name = JX_philippines_verify_NAME
+ name = "AI_EVENT"
  desc = JX_philippines_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_philippines_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } }
-  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } type = setflag which = JX_R14_EXEC_826 }
-  command = { trigger = { flag = JX_R14_EXEC_826 } type = setflag which = JX_philippines_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_826 } type = clrflag which = JX_philippines_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_826 } type = setflag which = JX_philippines_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_826 }
- }
- action = {
-  name = JX_philippines_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } } }
-  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } } } type = setflag which = JX_R14_EXEC_827 }
-  command = { trigger = { flag = JX_R14_EXEC_827 } type = clrflag which = JX_philippines_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_827 }
- }
- action = {
-  name = JX_philippines_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } } }
-  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } } } type = setflag which = JX_R14_EXEC_828 }
-  command = { trigger = { flag = JX_R14_EXEC_828 } type = clrflag which = JX_philippines_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_828 } type = setflag which = JX_philippines_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_828 }
+  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } type = setflag which = JX_R14_EXEC_1349 }
+  command = { trigger = { flag = JX_R14_EXEC_1349 } type = setflag which = JX_philippines_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1349 } type = clrflag which = JX_philippines_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1349 } type = setflag which = JX_philippines_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1349 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } } }
   command = { }
  }
 }
@@ -12893,32 +13309,24 @@ event = {
 
 ### 28600149: the Philippines: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # philippines_confirmed:
 event = {
  id = 28600149
  random = no
- country = JAP
  save_date = yes
- name = JX_philippines_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_philippines_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_philippines_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_philippines_SETTLED NOT = { flag = JX_philippines_ANNOUNCED } }
-  command = { type = setflag which = JX_philippines_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_philippines_SETTLED NOT = { flag = JX_philippines_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -12926,43 +13334,24 @@ event = {
 
 ### 28600150: the Philippines: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # philippines_failed:
 event = {
  id = 28600150
  random = no
- country = JAP
  save_date = yes
- name = JX_philippines_failed_NAME
+ name = "AI_EVENT"
  desc = JX_philippines_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_philippines_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } }
-  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } } type = setflag which = JX_R14_EXEC_829 }
-  command = { trigger = { flag = JX_R14_EXEC_829 } type = clrflag which = JX_philippines_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_829 }
- }
- action = {
-  name = JX_philippines_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } }
-  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } } type = setflag which = JX_R14_EXEC_830 }
-  command = { trigger = { flag = JX_R14_EXEC_830 } type = clrflag which = JX_philippines_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_830 } type = setflag which = JX_philippines_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_830 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } } } }
   command = { }
  }
 }
@@ -13027,7 +13416,7 @@ Malaya can no longer hold its main centres. A puppet joins Japan's wars and rebu
 
 A base treaty reserves only listed ports already held by Japan: Singapore (1432). Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # malaya:
@@ -13266,7 +13655,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_849 } AND = {  AND = { flag = JX_R14_EXEC_847 } AND = {  AND = { flag = JX_R14_EXEC_143 } AND = {  exists = MLY  }  }  } } type = event which = 28600163 where = MLY when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_849 } AND = {  flag = JX_R14_EXEC_847  } } type = clrflag which = JX_R14_EXEC_143 }
   command = { trigger = { flag = JX_R14_EXEC_849 } type = clrflag which = JX_R14_EXEC_847 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_849 } AND = {  flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED }  } } type = event which = 28600164 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600164 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600164 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600164 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600164 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600164 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600164 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600164 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_849
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600164 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_849 }
   command = { type = clrflag
 which = JX_R14_EXEC_134 }
@@ -13497,7 +13965,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_851 } AND = {  AND = { flag = JX_R14_EXEC_847 } AND = {  AND = { flag = JX_R14_EXEC_143 } AND = {  exists = MLY  }  }  } } type = event which = 28600163 where = MLY when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_851 } AND = {  flag = JX_R14_EXEC_847  } } type = clrflag which = JX_R14_EXEC_143 }
   command = { trigger = { flag = JX_R14_EXEC_851 } type = clrflag which = JX_R14_EXEC_847 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_851 } AND = {  flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED }  } } type = event which = 28600164 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600164 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600164 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600164 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600164 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600164 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600164 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600164 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_851
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600164 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_851 }
   command = { type = clrflag
 which = JX_R14_EXEC_135 }
@@ -13728,7 +14275,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_853 } AND = {  AND = { flag = JX_R14_EXEC_847 } AND = {  AND = { flag = JX_R14_EXEC_143 } AND = {  exists = MLY  }  }  } } type = event which = 28600163 where = MLY when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_853 } AND = {  flag = JX_R14_EXEC_847  } } type = clrflag which = JX_R14_EXEC_143 }
   command = { trigger = { flag = JX_R14_EXEC_853 } type = clrflag which = JX_R14_EXEC_847 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_853 } AND = {  flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED }  } } type = event which = 28600164 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600164 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600164 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600164 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600164 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600164 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600164 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600164 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_853
+}
+AND = {
+	flag = JX_malaya_PENDING
+	NOT = {
+		flag = JX_malaya_SETTLED
+		flag = JX_malaya_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600164 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_853 }
   command = { type = clrflag
 which = JX_R14_EXEC_136 }
@@ -14362,7 +14988,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {  flag = JX_malaya_PUPPET exists = MLY  } } type = make_puppet which = MLY }
   command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {  exists = MLY  } } type = access which = MLY }
   command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {  exists = MLY  } } type = event which = 28600163 where = MLY when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_143 } type = event which = 28600164 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   exists = MAN  } } type = event which = 28600164 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600164 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600164 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600164 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600164 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600164 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600164 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_143 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600164 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_143 }
  }
  action = {
@@ -14428,55 +15061,35 @@ event = {
 
 ### 28600164: Malaya: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # malaya_verify:
 event = {
  id = 28600164
  random = no
- country = JAP
  save_date = yes
- name = JX_malaya_verify_NAME
+ name = "AI_EVENT"
  desc = JX_malaya_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_malaya_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } }
-  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } type = setflag which = JX_R14_EXEC_841 }
-  command = { trigger = { flag = JX_R14_EXEC_841 } type = setflag which = JX_malaya_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_841 } type = clrflag which = JX_malaya_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_841 } type = setflag which = JX_malaya_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_841 }
- }
- action = {
-  name = JX_malaya_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } } }
-  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } } } type = setflag which = JX_R14_EXEC_842 }
-  command = { trigger = { flag = JX_R14_EXEC_842 } type = clrflag which = JX_malaya_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_842 }
- }
- action = {
-  name = JX_malaya_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } } }
-  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } } } type = setflag which = JX_R14_EXEC_843 }
-  command = { trigger = { flag = JX_R14_EXEC_843 } type = clrflag which = JX_malaya_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_843 } type = setflag which = JX_malaya_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_843 }
+  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } type = setflag which = JX_R14_EXEC_1351 }
+  command = { trigger = { flag = JX_R14_EXEC_1351 } type = setflag which = JX_malaya_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1351 } type = clrflag which = JX_malaya_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1351 } type = setflag which = JX_malaya_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1351 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } } }
   command = { }
  }
 }
@@ -14484,32 +15097,24 @@ event = {
 
 ### 28600165: Malaya: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # malaya_confirmed:
 event = {
  id = 28600165
  random = no
- country = JAP
  save_date = yes
- name = JX_malaya_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_malaya_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_malaya_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_malaya_SETTLED NOT = { flag = JX_malaya_ANNOUNCED } }
-  command = { type = setflag which = JX_malaya_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_malaya_SETTLED NOT = { flag = JX_malaya_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -14517,43 +15122,24 @@ event = {
 
 ### 28600166: Malaya: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # malaya_failed:
 event = {
  id = 28600166
  random = no
- country = JAP
  save_date = yes
- name = JX_malaya_failed_NAME
+ name = "AI_EVENT"
  desc = JX_malaya_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_malaya_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } }
-  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } } type = setflag which = JX_R14_EXEC_844 }
-  command = { trigger = { flag = JX_R14_EXEC_844 } type = clrflag which = JX_malaya_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_844 }
- }
- action = {
-  name = JX_malaya_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } }
-  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } } type = setflag which = JX_R14_EXEC_845 }
-  command = { trigger = { flag = JX_R14_EXEC_845 } type = clrflag which = JX_malaya_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_845 } type = setflag which = JX_malaya_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_845 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } } } }
   command = { }
  }
 }
@@ -14618,7 +15204,7 @@ Brunei can no longer hold its main centres. A puppet joins Japan's wars and rebu
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # brunei:
@@ -14833,7 +15419,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_864 } AND = {  AND = { flag = JX_R14_EXEC_862 } AND = {  AND = { flag = JX_R14_EXEC_156 } AND = {  exists = BRU  }  }  } } type = event which = 28600179 where = BRU when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_864 } AND = {  flag = JX_R14_EXEC_862  } } type = clrflag which = JX_R14_EXEC_156 }
   command = { trigger = { flag = JX_R14_EXEC_864 } type = clrflag which = JX_R14_EXEC_862 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_864 } AND = {  flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED }  } } type = event which = 28600180 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600180 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600180 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600180 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600180 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600180 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600180 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600180 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_864
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600180 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_864 }
   command = { type = clrflag
 which = JX_R14_EXEC_147 }
@@ -15040,7 +15705,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_866 } AND = {  AND = { flag = JX_R14_EXEC_862 } AND = {  AND = { flag = JX_R14_EXEC_156 } AND = {  exists = BRU  }  }  } } type = event which = 28600179 where = BRU when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_866 } AND = {  flag = JX_R14_EXEC_862  } } type = clrflag which = JX_R14_EXEC_156 }
   command = { trigger = { flag = JX_R14_EXEC_866 } type = clrflag which = JX_R14_EXEC_862 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_866 } AND = {  flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED }  } } type = event which = 28600180 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600180 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600180 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600180 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600180 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600180 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600180 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600180 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_866
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600180 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_866 }
   command = { type = clrflag
 which = JX_R14_EXEC_148 }
@@ -15247,7 +15991,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_868 } AND = {  AND = { flag = JX_R14_EXEC_862 } AND = {  AND = { flag = JX_R14_EXEC_156 } AND = {  exists = BRU  }  }  } } type = event which = 28600179 where = BRU when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_868 } AND = {  flag = JX_R14_EXEC_862  } } type = clrflag which = JX_R14_EXEC_156 }
   command = { trigger = { flag = JX_R14_EXEC_868 } type = clrflag which = JX_R14_EXEC_862 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_868 } AND = {  flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED }  } } type = event which = 28600180 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600180 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600180 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600180 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600180 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600180 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600180 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600180 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_868
+}
+AND = {
+	flag = JX_brunei_PENDING
+	NOT = {
+		flag = JX_brunei_SETTLED
+		flag = JX_brunei_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600180 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_868 }
   command = { type = clrflag
 which = JX_R14_EXEC_149 }
@@ -15752,7 +16575,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {  flag = JX_brunei_PUPPET exists = BRU  } } type = make_puppet which = BRU }
   command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {  exists = BRU  } } type = access which = BRU }
   command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {  exists = BRU  } } type = event which = 28600179 where = BRU when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_156 } type = event which = 28600180 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   exists = MAN  } } type = event which = 28600180 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600180 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600180 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600180 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600180 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600180 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600180 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_156 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600180 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_156 }
  }
  action = {
@@ -15817,55 +16647,35 @@ event = {
 
 ### 28600180: Brunei: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # brunei_verify:
 event = {
  id = 28600180
  random = no
- country = JAP
  save_date = yes
- name = JX_brunei_verify_NAME
+ name = "AI_EVENT"
  desc = JX_brunei_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_brunei_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } }
-  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } type = setflag which = JX_R14_EXEC_856 }
-  command = { trigger = { flag = JX_R14_EXEC_856 } type = setflag which = JX_brunei_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_856 } type = clrflag which = JX_brunei_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_856 } type = setflag which = JX_brunei_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_856 }
- }
- action = {
-  name = JX_brunei_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } } }
-  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } } } type = setflag which = JX_R14_EXEC_857 }
-  command = { trigger = { flag = JX_R14_EXEC_857 } type = clrflag which = JX_brunei_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_857 }
- }
- action = {
-  name = JX_brunei_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } } }
-  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } } } type = setflag which = JX_R14_EXEC_858 }
-  command = { trigger = { flag = JX_R14_EXEC_858 } type = clrflag which = JX_brunei_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_858 } type = setflag which = JX_brunei_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_858 }
+  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } type = setflag which = JX_R14_EXEC_1353 }
+  command = { trigger = { flag = JX_R14_EXEC_1353 } type = setflag which = JX_brunei_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1353 } type = clrflag which = JX_brunei_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1353 } type = setflag which = JX_brunei_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1353 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } } }
   command = { }
  }
 }
@@ -15873,32 +16683,24 @@ event = {
 
 ### 28600181: Brunei: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # brunei_confirmed:
 event = {
  id = 28600181
  random = no
- country = JAP
  save_date = yes
- name = JX_brunei_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_brunei_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_brunei_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_brunei_SETTLED NOT = { flag = JX_brunei_ANNOUNCED } }
-  command = { type = setflag which = JX_brunei_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_brunei_SETTLED NOT = { flag = JX_brunei_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -15906,43 +16708,24 @@ event = {
 
 ### 28600182: Brunei: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # brunei_failed:
 event = {
  id = 28600182
  random = no
- country = JAP
  save_date = yes
- name = JX_brunei_failed_NAME
+ name = "AI_EVENT"
  desc = JX_brunei_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_brunei_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } }
-  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } } type = setflag which = JX_R14_EXEC_859 }
-  command = { trigger = { flag = JX_R14_EXEC_859 } type = clrflag which = JX_brunei_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_859 }
- }
- action = {
-  name = JX_brunei_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } }
-  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } } type = setflag which = JX_R14_EXEC_860 }
-  command = { trigger = { flag = JX_R14_EXEC_860 } type = clrflag which = JX_brunei_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_860 } type = setflag which = JX_brunei_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_860 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } } } }
   command = { }
  }
 }
@@ -16007,7 +16790,7 @@ Sarawak can no longer hold its main centres. A puppet joins Japan's wars and reb
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # sarawak:
@@ -16222,7 +17005,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_879 } AND = {  AND = { flag = JX_R14_EXEC_877 } AND = {  AND = { flag = JX_R14_EXEC_169 } AND = {  exists = SAR  }  }  } } type = event which = 28600195 where = SAR when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_879 } AND = {  flag = JX_R14_EXEC_877  } } type = clrflag which = JX_R14_EXEC_169 }
   command = { trigger = { flag = JX_R14_EXEC_879 } type = clrflag which = JX_R14_EXEC_877 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_879 } AND = {  flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED }  } } type = event which = 28600196 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600196 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600196 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600196 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600196 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600196 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600196 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600196 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_879
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600196 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_879 }
   command = { type = clrflag
 which = JX_R14_EXEC_160 }
@@ -16429,7 +17291,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_881 } AND = {  AND = { flag = JX_R14_EXEC_877 } AND = {  AND = { flag = JX_R14_EXEC_169 } AND = {  exists = SAR  }  }  } } type = event which = 28600195 where = SAR when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_881 } AND = {  flag = JX_R14_EXEC_877  } } type = clrflag which = JX_R14_EXEC_169 }
   command = { trigger = { flag = JX_R14_EXEC_881 } type = clrflag which = JX_R14_EXEC_877 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_881 } AND = {  flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED }  } } type = event which = 28600196 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600196 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600196 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600196 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600196 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600196 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600196 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600196 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_881
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600196 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_881 }
   command = { type = clrflag
 which = JX_R14_EXEC_161 }
@@ -16636,7 +17577,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_883 } AND = {  AND = { flag = JX_R14_EXEC_877 } AND = {  AND = { flag = JX_R14_EXEC_169 } AND = {  exists = SAR  }  }  } } type = event which = 28600195 where = SAR when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_883 } AND = {  flag = JX_R14_EXEC_877  } } type = clrflag which = JX_R14_EXEC_169 }
   command = { trigger = { flag = JX_R14_EXEC_883 } type = clrflag which = JX_R14_EXEC_877 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_883 } AND = {  flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED }  } } type = event which = 28600196 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600196 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600196 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600196 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600196 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600196 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600196 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600196 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_883
+}
+AND = {
+	flag = JX_sarawak_PENDING
+	NOT = {
+		flag = JX_sarawak_SETTLED
+		flag = JX_sarawak_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600196 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_883 }
   command = { type = clrflag
 which = JX_R14_EXEC_162 }
@@ -17241,7 +18261,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {  flag = JX_sarawak_PUPPET exists = SAR  } } type = make_puppet which = SAR }
   command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {  exists = SAR  } } type = access which = SAR }
   command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {  exists = SAR  } } type = event which = 28600195 where = SAR when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_169 } type = event which = 28600196 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   exists = MAN  } } type = event which = 28600196 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600196 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600196 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600196 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600196 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600196 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600196 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_169 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600196 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_169 }
  }
  action = {
@@ -17306,55 +18333,35 @@ event = {
 
 ### 28600196: Sarawak: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # sarawak_verify:
 event = {
  id = 28600196
  random = no
- country = JAP
  save_date = yes
- name = JX_sarawak_verify_NAME
+ name = "AI_EVENT"
  desc = JX_sarawak_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_sarawak_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } }
-  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } type = setflag which = JX_R14_EXEC_871 }
-  command = { trigger = { flag = JX_R14_EXEC_871 } type = setflag which = JX_sarawak_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_871 } type = clrflag which = JX_sarawak_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_871 } type = setflag which = JX_sarawak_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_871 }
- }
- action = {
-  name = JX_sarawak_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } } }
-  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } } } type = setflag which = JX_R14_EXEC_872 }
-  command = { trigger = { flag = JX_R14_EXEC_872 } type = clrflag which = JX_sarawak_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_872 }
- }
- action = {
-  name = JX_sarawak_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } } }
-  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } } } type = setflag which = JX_R14_EXEC_873 }
-  command = { trigger = { flag = JX_R14_EXEC_873 } type = clrflag which = JX_sarawak_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_873 } type = setflag which = JX_sarawak_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_873 }
+  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } type = setflag which = JX_R14_EXEC_1355 }
+  command = { trigger = { flag = JX_R14_EXEC_1355 } type = setflag which = JX_sarawak_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1355 } type = clrflag which = JX_sarawak_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1355 } type = setflag which = JX_sarawak_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1355 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } } }
   command = { }
  }
 }
@@ -17362,32 +18369,24 @@ event = {
 
 ### 28600197: Sarawak: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # sarawak_confirmed:
 event = {
  id = 28600197
  random = no
- country = JAP
  save_date = yes
- name = JX_sarawak_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_sarawak_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_sarawak_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_sarawak_SETTLED NOT = { flag = JX_sarawak_ANNOUNCED } }
-  command = { type = setflag which = JX_sarawak_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_sarawak_SETTLED NOT = { flag = JX_sarawak_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -17395,43 +18394,24 @@ event = {
 
 ### 28600198: Sarawak: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # sarawak_failed:
 event = {
  id = 28600198
  random = no
- country = JAP
  save_date = yes
- name = JX_sarawak_failed_NAME
+ name = "AI_EVENT"
  desc = JX_sarawak_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_sarawak_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } }
-  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } } type = setflag which = JX_R14_EXEC_874 }
-  command = { trigger = { flag = JX_R14_EXEC_874 } type = clrflag which = JX_sarawak_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_874 }
- }
- action = {
-  name = JX_sarawak_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } }
-  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } } type = setflag which = JX_R14_EXEC_875 }
-  command = { trigger = { flag = JX_R14_EXEC_875 } type = clrflag which = JX_sarawak_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_875 } type = setflag which = JX_sarawak_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_875 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } } } }
   command = { }
  }
 }
@@ -17496,7 +18476,7 @@ Thailand can no longer hold its main centres. A puppet joins Japan's wars and re
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # thailand:
@@ -17715,7 +18695,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_894 } AND = {  AND = { flag = JX_R14_EXEC_892 } AND = {  AND = { flag = JX_R14_EXEC_182 } AND = {  exists = SIA  }  }  } } type = event which = 28600211 where = SIA when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_894 } AND = {  flag = JX_R14_EXEC_892  } } type = clrflag which = JX_R14_EXEC_182 }
   command = { trigger = { flag = JX_R14_EXEC_894 } type = clrflag which = JX_R14_EXEC_892 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_894 } AND = {  flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED }  } } type = event which = 28600212 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600212 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600212 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600212 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600212 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600212 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600212 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600212 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_894
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600212 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_894 }
   command = { type = clrflag
 which = JX_R14_EXEC_173 }
@@ -17926,7 +18985,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_896 } AND = {  AND = { flag = JX_R14_EXEC_892 } AND = {  AND = { flag = JX_R14_EXEC_182 } AND = {  exists = SIA  }  }  } } type = event which = 28600211 where = SIA when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_896 } AND = {  flag = JX_R14_EXEC_892  } } type = clrflag which = JX_R14_EXEC_182 }
   command = { trigger = { flag = JX_R14_EXEC_896 } type = clrflag which = JX_R14_EXEC_892 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_896 } AND = {  flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED }  } } type = event which = 28600212 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600212 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600212 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600212 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600212 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600212 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600212 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600212 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_896
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600212 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_896 }
   command = { type = clrflag
 which = JX_R14_EXEC_174 }
@@ -18137,7 +19275,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_898 } AND = {  AND = { flag = JX_R14_EXEC_892 } AND = {  AND = { flag = JX_R14_EXEC_182 } AND = {  exists = SIA  }  }  } } type = event which = 28600211 where = SIA when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_898 } AND = {  flag = JX_R14_EXEC_892  } } type = clrflag which = JX_R14_EXEC_182 }
   command = { trigger = { flag = JX_R14_EXEC_898 } type = clrflag which = JX_R14_EXEC_892 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_898 } AND = {  flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED }  } } type = event which = 28600212 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600212 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600212 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600212 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600212 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600212 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600212 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600212 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_898
+}
+AND = {
+	flag = JX_thailand_PENDING
+	NOT = {
+		flag = JX_thailand_SETTLED
+		flag = JX_thailand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600212 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_898 }
   command = { type = clrflag
 which = JX_R14_EXEC_175 }
@@ -18860,7 +20077,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {  flag = JX_thailand_PUPPET exists = SIA  } } type = make_puppet which = SIA }
   command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {  exists = SIA  } } type = access which = SIA }
   command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {  exists = SIA  } } type = event which = 28600211 where = SIA when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_182 } type = event which = 28600212 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   exists = MAN  } } type = event which = 28600212 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600212 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600212 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600212 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600212 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600212 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600212 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_182 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600212 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_182 }
  }
  action = {
@@ -18925,55 +20149,35 @@ event = {
 
 ### 28600212: Thailand: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # thailand_verify:
 event = {
  id = 28600212
  random = no
- country = JAP
  save_date = yes
- name = JX_thailand_verify_NAME
+ name = "AI_EVENT"
  desc = JX_thailand_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_thailand_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } }
-  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } type = setflag which = JX_R14_EXEC_886 }
-  command = { trigger = { flag = JX_R14_EXEC_886 } type = setflag which = JX_thailand_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_886 } type = clrflag which = JX_thailand_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_886 } type = setflag which = JX_thailand_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_886 }
- }
- action = {
-  name = JX_thailand_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } } }
-  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } } } type = setflag which = JX_R14_EXEC_887 }
-  command = { trigger = { flag = JX_R14_EXEC_887 } type = clrflag which = JX_thailand_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_887 }
- }
- action = {
-  name = JX_thailand_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } } }
-  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } } } type = setflag which = JX_R14_EXEC_888 }
-  command = { trigger = { flag = JX_R14_EXEC_888 } type = clrflag which = JX_thailand_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_888 } type = setflag which = JX_thailand_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_888 }
+  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } type = setflag which = JX_R14_EXEC_1357 }
+  command = { trigger = { flag = JX_R14_EXEC_1357 } type = setflag which = JX_thailand_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1357 } type = clrflag which = JX_thailand_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1357 } type = setflag which = JX_thailand_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1357 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } } }
   command = { }
  }
 }
@@ -18981,32 +20185,24 @@ event = {
 
 ### 28600213: Thailand: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # thailand_confirmed:
 event = {
  id = 28600213
  random = no
- country = JAP
  save_date = yes
- name = JX_thailand_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_thailand_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_thailand_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_thailand_SETTLED NOT = { flag = JX_thailand_ANNOUNCED } }
-  command = { type = setflag which = JX_thailand_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_thailand_SETTLED NOT = { flag = JX_thailand_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -19014,43 +20210,24 @@ event = {
 
 ### 28600214: Thailand: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # thailand_failed:
 event = {
  id = 28600214
  random = no
- country = JAP
  save_date = yes
- name = JX_thailand_failed_NAME
+ name = "AI_EVENT"
  desc = JX_thailand_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_thailand_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } }
-  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } } type = setflag which = JX_R14_EXEC_889 }
-  command = { trigger = { flag = JX_R14_EXEC_889 } type = clrflag which = JX_thailand_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_889 }
- }
- action = {
-  name = JX_thailand_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } }
-  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } } type = setflag which = JX_R14_EXEC_890 }
-  command = { trigger = { flag = JX_R14_EXEC_890 } type = clrflag which = JX_thailand_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_890 } type = setflag which = JX_thailand_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_890 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } } } }
   command = { }
  }
 }
@@ -19115,7 +20292,7 @@ Burma can no longer hold its main centres. A puppet joins Japan's wars and rebui
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # burma:
@@ -19334,7 +20511,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_909 } AND = {  AND = { flag = JX_R14_EXEC_907 } AND = {  AND = { flag = JX_R14_EXEC_195 } AND = {  exists = BUR  }  }  } } type = event which = 28600227 where = BUR when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_909 } AND = {  flag = JX_R14_EXEC_907  } } type = clrflag which = JX_R14_EXEC_195 }
   command = { trigger = { flag = JX_R14_EXEC_909 } type = clrflag which = JX_R14_EXEC_907 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_909 } AND = {  flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED }  } } type = event which = 28600228 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600228 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600228 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600228 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600228 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600228 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600228 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600228 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_909
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600228 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_909 }
   command = { type = clrflag
 which = JX_R14_EXEC_186 }
@@ -19545,7 +20801,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_911 } AND = {  AND = { flag = JX_R14_EXEC_907 } AND = {  AND = { flag = JX_R14_EXEC_195 } AND = {  exists = BUR  }  }  } } type = event which = 28600227 where = BUR when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_911 } AND = {  flag = JX_R14_EXEC_907  } } type = clrflag which = JX_R14_EXEC_195 }
   command = { trigger = { flag = JX_R14_EXEC_911 } type = clrflag which = JX_R14_EXEC_907 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_911 } AND = {  flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED }  } } type = event which = 28600228 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600228 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600228 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600228 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600228 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600228 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600228 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600228 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_911
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600228 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_911 }
   command = { type = clrflag
 which = JX_R14_EXEC_187 }
@@ -19756,7 +21091,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_913 } AND = {  AND = { flag = JX_R14_EXEC_907 } AND = {  AND = { flag = JX_R14_EXEC_195 } AND = {  exists = BUR  }  }  } } type = event which = 28600227 where = BUR when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_913 } AND = {  flag = JX_R14_EXEC_907  } } type = clrflag which = JX_R14_EXEC_195 }
   command = { trigger = { flag = JX_R14_EXEC_913 } type = clrflag which = JX_R14_EXEC_907 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_913 } AND = {  flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED }  } } type = event which = 28600228 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600228 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600228 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600228 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600228 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600228 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600228 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600228 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_913
+}
+AND = {
+	flag = JX_burma_PENDING
+	NOT = {
+		flag = JX_burma_SETTLED
+		flag = JX_burma_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600228 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_913 }
   command = { type = clrflag
 which = JX_R14_EXEC_188 }
@@ -20409,7 +21823,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {  flag = JX_burma_PUPPET exists = BUR  } } type = make_puppet which = BUR }
   command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {  exists = BUR  } } type = access which = BUR }
   command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {  exists = BUR  } } type = event which = 28600227 where = BUR when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_195 } type = event which = 28600228 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   exists = MAN  } } type = event which = 28600228 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600228 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600228 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600228 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600228 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600228 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600228 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_195 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600228 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_195 }
  }
  action = {
@@ -20474,55 +21895,35 @@ event = {
 
 ### 28600228: Burma: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # burma_verify:
 event = {
  id = 28600228
  random = no
- country = JAP
  save_date = yes
- name = JX_burma_verify_NAME
+ name = "AI_EVENT"
  desc = JX_burma_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_burma_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } }
-  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } type = setflag which = JX_R14_EXEC_901 }
-  command = { trigger = { flag = JX_R14_EXEC_901 } type = setflag which = JX_burma_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_901 } type = clrflag which = JX_burma_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_901 } type = setflag which = JX_burma_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_901 }
- }
- action = {
-  name = JX_burma_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } } }
-  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } } } type = setflag which = JX_R14_EXEC_902 }
-  command = { trigger = { flag = JX_R14_EXEC_902 } type = clrflag which = JX_burma_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_902 }
- }
- action = {
-  name = JX_burma_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } } }
-  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } } } type = setflag which = JX_R14_EXEC_903 }
-  command = { trigger = { flag = JX_R14_EXEC_903 } type = clrflag which = JX_burma_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_903 } type = setflag which = JX_burma_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_903 }
+  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } type = setflag which = JX_R14_EXEC_1359 }
+  command = { trigger = { flag = JX_R14_EXEC_1359 } type = setflag which = JX_burma_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1359 } type = clrflag which = JX_burma_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1359 } type = setflag which = JX_burma_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1359 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } } }
   command = { }
  }
 }
@@ -20530,32 +21931,24 @@ event = {
 
 ### 28600229: Burma: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # burma_confirmed:
 event = {
  id = 28600229
  random = no
- country = JAP
  save_date = yes
- name = JX_burma_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_burma_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_burma_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_burma_SETTLED NOT = { flag = JX_burma_ANNOUNCED } }
-  command = { type = setflag which = JX_burma_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_burma_SETTLED NOT = { flag = JX_burma_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -20563,43 +21956,24 @@ event = {
 
 ### 28600230: Burma: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # burma_failed:
 event = {
  id = 28600230
  random = no
- country = JAP
  save_date = yes
- name = JX_burma_failed_NAME
+ name = "AI_EVENT"
  desc = JX_burma_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_burma_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } }
-  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } } type = setflag which = JX_R14_EXEC_904 }
-  command = { trigger = { flag = JX_R14_EXEC_904 } type = clrflag which = JX_burma_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_904 }
- }
- action = {
-  name = JX_burma_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } }
-  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } } type = setflag which = JX_R14_EXEC_905 }
-  command = { trigger = { flag = JX_R14_EXEC_905 } type = clrflag which = JX_burma_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_905 } type = setflag which = JX_burma_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_905 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } } } }
   command = { }
  }
 }
@@ -20664,7 +22038,7 @@ Australia can no longer hold its main centres. A puppet joins Japan's wars and r
 
 A base treaty reserves only listed ports already held by Japan: Sydney (1705). Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # australia:
@@ -20907,7 +22281,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_924 } AND = {  AND = { flag = JX_R14_EXEC_922 } AND = {  AND = { flag = JX_R14_EXEC_208 } AND = {  exists = AST  }  }  } } type = event which = 28600243 where = AST when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_924 } AND = {  flag = JX_R14_EXEC_922  } } type = clrflag which = JX_R14_EXEC_208 }
   command = { trigger = { flag = JX_R14_EXEC_924 } type = clrflag which = JX_R14_EXEC_922 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_924 } AND = {  flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED }  } } type = event which = 28600244 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600244 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600244 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600244 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600244 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600244 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600244 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600244 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_924
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600244 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_924 }
   command = { type = clrflag
 which = JX_R14_EXEC_199 }
@@ -21142,7 +22595,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_926 } AND = {  AND = { flag = JX_R14_EXEC_922 } AND = {  AND = { flag = JX_R14_EXEC_208 } AND = {  exists = AST  }  }  } } type = event which = 28600243 where = AST when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_926 } AND = {  flag = JX_R14_EXEC_922  } } type = clrflag which = JX_R14_EXEC_208 }
   command = { trigger = { flag = JX_R14_EXEC_926 } type = clrflag which = JX_R14_EXEC_922 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_926 } AND = {  flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED }  } } type = event which = 28600244 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600244 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600244 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600244 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600244 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600244 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600244 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600244 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_926
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600244 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_926 }
   command = { type = clrflag
 which = JX_R14_EXEC_200 }
@@ -21377,7 +22909,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_928 } AND = {  AND = { flag = JX_R14_EXEC_922 } AND = {  AND = { flag = JX_R14_EXEC_208 } AND = {  exists = AST  }  }  } } type = event which = 28600243 where = AST when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_928 } AND = {  flag = JX_R14_EXEC_922  } } type = clrflag which = JX_R14_EXEC_208 }
   command = { trigger = { flag = JX_R14_EXEC_928 } type = clrflag which = JX_R14_EXEC_922 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_928 } AND = {  flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED }  } } type = event which = 28600244 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600244 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600244 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600244 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600244 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600244 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600244 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600244 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_928
+}
+AND = {
+	flag = JX_australia_PENDING
+	NOT = {
+		flag = JX_australia_SETTLED
+		flag = JX_australia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600244 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_928 }
   command = { type = clrflag
 which = JX_R14_EXEC_201 }
@@ -22209,7 +23820,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {  flag = JX_australia_PUPPET exists = AST  } } type = make_puppet which = AST }
   command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {  exists = AST  } } type = access which = AST }
   command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {  exists = AST  } } type = event which = 28600243 where = AST when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_208 } type = event which = 28600244 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   exists = MAN  } } type = event which = 28600244 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600244 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600244 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600244 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600244 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600244 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600244 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_208 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600244 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_208 }
  }
  action = {
@@ -22275,55 +23893,35 @@ event = {
 
 ### 28600244: Australia: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # australia_verify:
 event = {
  id = 28600244
  random = no
- country = JAP
  save_date = yes
- name = JX_australia_verify_NAME
+ name = "AI_EVENT"
  desc = JX_australia_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_australia_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } }
-  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } type = setflag which = JX_R14_EXEC_916 }
-  command = { trigger = { flag = JX_R14_EXEC_916 } type = setflag which = JX_australia_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_916 } type = clrflag which = JX_australia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_916 } type = setflag which = JX_australia_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_916 }
- }
- action = {
-  name = JX_australia_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } } }
-  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } } } type = setflag which = JX_R14_EXEC_917 }
-  command = { trigger = { flag = JX_R14_EXEC_917 } type = clrflag which = JX_australia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_917 }
- }
- action = {
-  name = JX_australia_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } } }
-  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } } } type = setflag which = JX_R14_EXEC_918 }
-  command = { trigger = { flag = JX_R14_EXEC_918 } type = clrflag which = JX_australia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_918 } type = setflag which = JX_australia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_918 }
+  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } type = setflag which = JX_R14_EXEC_1361 }
+  command = { trigger = { flag = JX_R14_EXEC_1361 } type = setflag which = JX_australia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1361 } type = clrflag which = JX_australia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1361 } type = setflag which = JX_australia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1361 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } } }
   command = { }
  }
 }
@@ -22331,32 +23929,24 @@ event = {
 
 ### 28600245: Australia: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # australia_confirmed:
 event = {
  id = 28600245
  random = no
- country = JAP
  save_date = yes
- name = JX_australia_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_australia_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_australia_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_australia_SETTLED NOT = { flag = JX_australia_ANNOUNCED } }
-  command = { type = setflag which = JX_australia_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_australia_SETTLED NOT = { flag = JX_australia_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -22364,43 +23954,24 @@ event = {
 
 ### 28600246: Australia: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # australia_failed:
 event = {
  id = 28600246
  random = no
- country = JAP
  save_date = yes
- name = JX_australia_failed_NAME
+ name = "AI_EVENT"
  desc = JX_australia_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_australia_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } }
-  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } } type = setflag which = JX_R14_EXEC_919 }
-  command = { trigger = { flag = JX_R14_EXEC_919 } type = clrflag which = JX_australia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_919 }
- }
- action = {
-  name = JX_australia_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } }
-  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } } type = setflag which = JX_R14_EXEC_920 }
-  command = { trigger = { flag = JX_R14_EXEC_920 } type = clrflag which = JX_australia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_920 } type = setflag which = JX_australia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_920 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } } } }
   command = { }
  }
 }
@@ -22465,7 +24036,7 @@ New Zealand can no longer hold its main centres. A puppet joins Japan's wars and
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # newzealand:
@@ -22698,7 +24269,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_939 } AND = {  AND = { flag = JX_R14_EXEC_937 } AND = {  AND = { flag = JX_R14_EXEC_221 } AND = {  exists = NZL  }  }  } } type = event which = 28600259 where = NZL when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_939 } AND = {  flag = JX_R14_EXEC_937  } } type = clrflag which = JX_R14_EXEC_221 }
   command = { trigger = { flag = JX_R14_EXEC_939 } type = clrflag which = JX_R14_EXEC_937 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_939 } AND = {  flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED }  } } type = event which = 28600260 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600260 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600260 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600260 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600260 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600260 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600260 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600260 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_939
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600260 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_939 }
   command = { type = clrflag
 which = JX_R14_EXEC_212 }
@@ -22923,7 +24573,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_941 } AND = {  AND = { flag = JX_R14_EXEC_937 } AND = {  AND = { flag = JX_R14_EXEC_221 } AND = {  exists = NZL  }  }  } } type = event which = 28600259 where = NZL when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_941 } AND = {  flag = JX_R14_EXEC_937  } } type = clrflag which = JX_R14_EXEC_221 }
   command = { trigger = { flag = JX_R14_EXEC_941 } type = clrflag which = JX_R14_EXEC_937 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_941 } AND = {  flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED }  } } type = event which = 28600260 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600260 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600260 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600260 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600260 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600260 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600260 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600260 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_941
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600260 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_941 }
   command = { type = clrflag
 which = JX_R14_EXEC_213 }
@@ -23148,7 +24877,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_943 } AND = {  AND = { flag = JX_R14_EXEC_937 } AND = {  AND = { flag = JX_R14_EXEC_221 } AND = {  exists = NZL  }  }  } } type = event which = 28600259 where = NZL when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_943 } AND = {  flag = JX_R14_EXEC_937  } } type = clrflag which = JX_R14_EXEC_221 }
   command = { trigger = { flag = JX_R14_EXEC_943 } type = clrflag which = JX_R14_EXEC_937 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_943 } AND = {  flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED }  } } type = event which = 28600260 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600260 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600260 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600260 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600260 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600260 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600260 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600260 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_943
+}
+AND = {
+	flag = JX_newzealand_PENDING
+	NOT = {
+		flag = JX_newzealand_SETTLED
+		flag = JX_newzealand_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600260 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_943 }
   command = { type = clrflag
 which = JX_R14_EXEC_214 }
@@ -23739,7 +25547,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {  flag = JX_newzealand_PUPPET exists = NZL  } } type = make_puppet which = NZL }
   command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {  exists = NZL  } } type = access which = NZL }
   command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {  exists = NZL  } } type = event which = 28600259 where = NZL when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_221 } type = event which = 28600260 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   exists = MAN  } } type = event which = 28600260 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600260 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600260 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600260 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600260 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600260 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600260 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_221 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600260 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_221 }
  }
  action = {
@@ -23804,55 +25619,35 @@ event = {
 
 ### 28600260: New Zealand: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # newzealand_verify:
 event = {
  id = 28600260
  random = no
- country = JAP
  save_date = yes
- name = JX_newzealand_verify_NAME
+ name = "AI_EVENT"
  desc = JX_newzealand_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_newzealand_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } }
-  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } type = setflag which = JX_R14_EXEC_931 }
-  command = { trigger = { flag = JX_R14_EXEC_931 } type = setflag which = JX_newzealand_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_931 } type = clrflag which = JX_newzealand_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_931 } type = setflag which = JX_newzealand_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_931 }
- }
- action = {
-  name = JX_newzealand_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } } }
-  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } } } type = setflag which = JX_R14_EXEC_932 }
-  command = { trigger = { flag = JX_R14_EXEC_932 } type = clrflag which = JX_newzealand_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_932 }
- }
- action = {
-  name = JX_newzealand_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } } }
-  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } } } type = setflag which = JX_R14_EXEC_933 }
-  command = { trigger = { flag = JX_R14_EXEC_933 } type = clrflag which = JX_newzealand_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_933 } type = setflag which = JX_newzealand_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_933 }
+  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } type = setflag which = JX_R14_EXEC_1363 }
+  command = { trigger = { flag = JX_R14_EXEC_1363 } type = setflag which = JX_newzealand_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1363 } type = clrflag which = JX_newzealand_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1363 } type = setflag which = JX_newzealand_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1363 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } } }
   command = { }
  }
 }
@@ -23860,32 +25655,24 @@ event = {
 
 ### 28600261: New Zealand: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # newzealand_confirmed:
 event = {
  id = 28600261
  random = no
- country = JAP
  save_date = yes
- name = JX_newzealand_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_newzealand_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_newzealand_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_newzealand_SETTLED NOT = { flag = JX_newzealand_ANNOUNCED } }
-  command = { type = setflag which = JX_newzealand_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_newzealand_SETTLED NOT = { flag = JX_newzealand_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -23893,43 +25680,24 @@ event = {
 
 ### 28600262: New Zealand: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # newzealand_failed:
 event = {
  id = 28600262
  random = no
- country = JAP
  save_date = yes
- name = JX_newzealand_failed_NAME
+ name = "AI_EVENT"
  desc = JX_newzealand_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_newzealand_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } }
-  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } } type = setflag which = JX_R14_EXEC_934 }
-  command = { trigger = { flag = JX_R14_EXEC_934 } type = clrflag which = JX_newzealand_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_934 }
- }
- action = {
-  name = JX_newzealand_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } }
-  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } } type = setflag which = JX_R14_EXEC_935 }
-  command = { trigger = { flag = JX_R14_EXEC_935 } type = clrflag which = JX_newzealand_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_935 } type = setflag which = JX_newzealand_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_935 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } } } }
   command = { }
  }
 }
@@ -23994,7 +25762,7 @@ Persia can no longer hold its main centres. A puppet joins Japan's wars and rebu
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # persia:
@@ -24213,7 +25981,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_954 } AND = {  AND = { flag = JX_R14_EXEC_952 } AND = {  AND = { flag = JX_R14_EXEC_234 } AND = {  exists = PER  }  }  } } type = event which = 28600275 where = PER when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_954 } AND = {  flag = JX_R14_EXEC_952  } } type = clrflag which = JX_R14_EXEC_234 }
   command = { trigger = { flag = JX_R14_EXEC_954 } type = clrflag which = JX_R14_EXEC_952 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_954 } AND = {  flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED }  } } type = event which = 28600276 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600276 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600276 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600276 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600276 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600276 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600276 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600276 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_954
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600276 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_954 }
   command = { type = clrflag
 which = JX_R14_EXEC_225 }
@@ -24424,7 +26271,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_956 } AND = {  AND = { flag = JX_R14_EXEC_952 } AND = {  AND = { flag = JX_R14_EXEC_234 } AND = {  exists = PER  }  }  } } type = event which = 28600275 where = PER when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_956 } AND = {  flag = JX_R14_EXEC_952  } } type = clrflag which = JX_R14_EXEC_234 }
   command = { trigger = { flag = JX_R14_EXEC_956 } type = clrflag which = JX_R14_EXEC_952 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_956 } AND = {  flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED }  } } type = event which = 28600276 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600276 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600276 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600276 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600276 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600276 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600276 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600276 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_956
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600276 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_956 }
   command = { type = clrflag
 which = JX_R14_EXEC_226 }
@@ -24635,7 +26561,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_958 } AND = {  AND = { flag = JX_R14_EXEC_952 } AND = {  AND = { flag = JX_R14_EXEC_234 } AND = {  exists = PER  }  }  } } type = event which = 28600275 where = PER when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_958 } AND = {  flag = JX_R14_EXEC_952  } } type = clrflag which = JX_R14_EXEC_234 }
   command = { trigger = { flag = JX_R14_EXEC_958 } type = clrflag which = JX_R14_EXEC_952 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_958 } AND = {  flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED }  } } type = event which = 28600276 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600276 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600276 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600276 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600276 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600276 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600276 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600276 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_958
+}
+AND = {
+	flag = JX_persia_PENDING
+	NOT = {
+		flag = JX_persia_SETTLED
+		flag = JX_persia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600276 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_958 }
   command = { type = clrflag
 which = JX_R14_EXEC_227 }
@@ -25298,7 +27303,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {  flag = JX_persia_PUPPET exists = PER  } } type = make_puppet which = PER }
   command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {  exists = PER  } } type = access which = PER }
   command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {  exists = PER  } } type = event which = 28600275 where = PER when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_234 } type = event which = 28600276 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   exists = MAN  } } type = event which = 28600276 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600276 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600276 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600276 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600276 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600276 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600276 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_234 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600276 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_234 }
  }
  action = {
@@ -25363,55 +27375,35 @@ event = {
 
 ### 28600276: Persia: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # persia_verify:
 event = {
  id = 28600276
  random = no
- country = JAP
  save_date = yes
- name = JX_persia_verify_NAME
+ name = "AI_EVENT"
  desc = JX_persia_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_persia_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } }
-  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } type = setflag which = JX_R14_EXEC_946 }
-  command = { trigger = { flag = JX_R14_EXEC_946 } type = setflag which = JX_persia_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_946 } type = clrflag which = JX_persia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_946 } type = setflag which = JX_persia_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_946 }
- }
- action = {
-  name = JX_persia_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } } }
-  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } } } type = setflag which = JX_R14_EXEC_947 }
-  command = { trigger = { flag = JX_R14_EXEC_947 } type = clrflag which = JX_persia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_947 }
- }
- action = {
-  name = JX_persia_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } } }
-  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } } } type = setflag which = JX_R14_EXEC_948 }
-  command = { trigger = { flag = JX_R14_EXEC_948 } type = clrflag which = JX_persia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_948 } type = setflag which = JX_persia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_948 }
+  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } type = setflag which = JX_R14_EXEC_1365 }
+  command = { trigger = { flag = JX_R14_EXEC_1365 } type = setflag which = JX_persia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1365 } type = clrflag which = JX_persia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1365 } type = setflag which = JX_persia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1365 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } } }
   command = { }
  }
 }
@@ -25419,32 +27411,24 @@ event = {
 
 ### 28600277: Persia: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # persia_confirmed:
 event = {
  id = 28600277
  random = no
- country = JAP
  save_date = yes
- name = JX_persia_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_persia_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_persia_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_persia_SETTLED NOT = { flag = JX_persia_ANNOUNCED } }
-  command = { type = setflag which = JX_persia_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_persia_SETTLED NOT = { flag = JX_persia_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -25452,43 +27436,24 @@ event = {
 
 ### 28600278: Persia: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # persia_failed:
 event = {
  id = 28600278
  random = no
- country = JAP
  save_date = yes
- name = JX_persia_failed_NAME
+ name = "AI_EVENT"
  desc = JX_persia_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_persia_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } }
-  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } } type = setflag which = JX_R14_EXEC_949 }
-  command = { trigger = { flag = JX_R14_EXEC_949 } type = clrflag which = JX_persia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_949 }
- }
- action = {
-  name = JX_persia_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } }
-  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } } type = setflag which = JX_R14_EXEC_950 }
-  command = { trigger = { flag = JX_R14_EXEC_950 } type = clrflag which = JX_persia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_950 } type = setflag which = JX_persia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_950 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } } } }
   command = { }
  }
 }
@@ -25553,7 +27518,7 @@ Iraq can no longer hold its main centres. A puppet joins Japan's wars and rebuil
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # iraq:
@@ -25772,7 +27737,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_969 } AND = {  AND = { flag = JX_R14_EXEC_967 } AND = {  AND = { flag = JX_R14_EXEC_247 } AND = {  exists = IRQ  }  }  } } type = event which = 28600291 where = IRQ when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_969 } AND = {  flag = JX_R14_EXEC_967  } } type = clrflag which = JX_R14_EXEC_247 }
   command = { trigger = { flag = JX_R14_EXEC_969 } type = clrflag which = JX_R14_EXEC_967 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_969 } AND = {  flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED }  } } type = event which = 28600292 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600292 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600292 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600292 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600292 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600292 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600292 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600292 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_969
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600292 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_969 }
   command = { type = clrflag
 which = JX_R14_EXEC_238 }
@@ -25983,7 +28027,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_971 } AND = {  AND = { flag = JX_R14_EXEC_967 } AND = {  AND = { flag = JX_R14_EXEC_247 } AND = {  exists = IRQ  }  }  } } type = event which = 28600291 where = IRQ when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_971 } AND = {  flag = JX_R14_EXEC_967  } } type = clrflag which = JX_R14_EXEC_247 }
   command = { trigger = { flag = JX_R14_EXEC_971 } type = clrflag which = JX_R14_EXEC_967 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_971 } AND = {  flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED }  } } type = event which = 28600292 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600292 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600292 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600292 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600292 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600292 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600292 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600292 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_971
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600292 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_971 }
   command = { type = clrflag
 which = JX_R14_EXEC_239 }
@@ -26194,7 +28317,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_973 } AND = {  AND = { flag = JX_R14_EXEC_967 } AND = {  AND = { flag = JX_R14_EXEC_247 } AND = {  exists = IRQ  }  }  } } type = event which = 28600291 where = IRQ when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_973 } AND = {  flag = JX_R14_EXEC_967  } } type = clrflag which = JX_R14_EXEC_247 }
   command = { trigger = { flag = JX_R14_EXEC_973 } type = clrflag which = JX_R14_EXEC_967 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_973 } AND = {  flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED }  } } type = event which = 28600292 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600292 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600292 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600292 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600292 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600292 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600292 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600292 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_973
+}
+AND = {
+	flag = JX_iraq_PENDING
+	NOT = {
+		flag = JX_iraq_SETTLED
+		flag = JX_iraq_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600292 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_973 }
   command = { type = clrflag
 which = JX_R14_EXEC_240 }
@@ -26807,7 +29009,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {  flag = JX_iraq_PUPPET exists = IRQ  } } type = make_puppet which = IRQ }
   command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {  exists = IRQ  } } type = access which = IRQ }
   command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {  exists = IRQ  } } type = event which = 28600291 where = IRQ when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_247 } type = event which = 28600292 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   exists = MAN  } } type = event which = 28600292 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600292 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600292 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600292 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600292 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600292 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600292 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_247 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600292 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_247 }
  }
  action = {
@@ -26872,55 +29081,35 @@ event = {
 
 ### 28600292: Iraq: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # iraq_verify:
 event = {
  id = 28600292
  random = no
- country = JAP
  save_date = yes
- name = JX_iraq_verify_NAME
+ name = "AI_EVENT"
  desc = JX_iraq_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_iraq_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } }
-  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } type = setflag which = JX_R14_EXEC_961 }
-  command = { trigger = { flag = JX_R14_EXEC_961 } type = setflag which = JX_iraq_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_961 } type = clrflag which = JX_iraq_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_961 } type = setflag which = JX_iraq_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_961 }
- }
- action = {
-  name = JX_iraq_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } } }
-  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } } } type = setflag which = JX_R14_EXEC_962 }
-  command = { trigger = { flag = JX_R14_EXEC_962 } type = clrflag which = JX_iraq_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_962 }
- }
- action = {
-  name = JX_iraq_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } } }
-  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } } } type = setflag which = JX_R14_EXEC_963 }
-  command = { trigger = { flag = JX_R14_EXEC_963 } type = clrflag which = JX_iraq_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_963 } type = setflag which = JX_iraq_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_963 }
+  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } type = setflag which = JX_R14_EXEC_1367 }
+  command = { trigger = { flag = JX_R14_EXEC_1367 } type = setflag which = JX_iraq_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1367 } type = clrflag which = JX_iraq_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1367 } type = setflag which = JX_iraq_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1367 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } } }
   command = { }
  }
 }
@@ -26928,32 +29117,24 @@ event = {
 
 ### 28600293: Iraq: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # iraq_confirmed:
 event = {
  id = 28600293
  random = no
- country = JAP
  save_date = yes
- name = JX_iraq_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_iraq_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_iraq_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_iraq_SETTLED NOT = { flag = JX_iraq_ANNOUNCED } }
-  command = { type = setflag which = JX_iraq_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_iraq_SETTLED NOT = { flag = JX_iraq_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -26961,43 +29142,24 @@ event = {
 
 ### 28600294: Iraq: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # iraq_failed:
 event = {
  id = 28600294
  random = no
- country = JAP
  save_date = yes
- name = JX_iraq_failed_NAME
+ name = "AI_EVENT"
  desc = JX_iraq_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_iraq_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } }
-  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } } type = setflag which = JX_R14_EXEC_964 }
-  command = { trigger = { flag = JX_R14_EXEC_964 } type = clrflag which = JX_iraq_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_964 }
- }
- action = {
-  name = JX_iraq_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } }
-  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } } type = setflag which = JX_R14_EXEC_965 }
-  command = { trigger = { flag = JX_R14_EXEC_965 } type = clrflag which = JX_iraq_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_965 } type = setflag which = JX_iraq_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_965 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } } } }
   command = { }
  }
 }
@@ -27062,7 +29224,7 @@ Egypt can no longer hold its main centres. A puppet joins Japan's wars and rebui
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # egypt:
@@ -27281,7 +29443,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_984 } AND = {  AND = { flag = JX_R14_EXEC_982 } AND = {  AND = { flag = JX_R14_EXEC_260 } AND = {  exists = EGY  }  }  } } type = event which = 28600307 where = EGY when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_984 } AND = {  flag = JX_R14_EXEC_982  } } type = clrflag which = JX_R14_EXEC_260 }
   command = { trigger = { flag = JX_R14_EXEC_984 } type = clrflag which = JX_R14_EXEC_982 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_984 } AND = {  flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED }  } } type = event which = 28600308 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600308 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600308 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600308 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600308 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600308 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600308 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600308 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_984
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600308 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_984 }
   command = { type = clrflag
 which = JX_R14_EXEC_251 }
@@ -27492,7 +29733,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_986 } AND = {  AND = { flag = JX_R14_EXEC_982 } AND = {  AND = { flag = JX_R14_EXEC_260 } AND = {  exists = EGY  }  }  } } type = event which = 28600307 where = EGY when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_986 } AND = {  flag = JX_R14_EXEC_982  } } type = clrflag which = JX_R14_EXEC_260 }
   command = { trigger = { flag = JX_R14_EXEC_986 } type = clrflag which = JX_R14_EXEC_982 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_986 } AND = {  flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED }  } } type = event which = 28600308 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600308 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600308 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600308 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600308 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600308 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600308 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600308 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_986
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600308 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_986 }
   command = { type = clrflag
 which = JX_R14_EXEC_252 }
@@ -27703,7 +30023,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_988 } AND = {  AND = { flag = JX_R14_EXEC_982 } AND = {  AND = { flag = JX_R14_EXEC_260 } AND = {  exists = EGY  }  }  } } type = event which = 28600307 where = EGY when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_988 } AND = {  flag = JX_R14_EXEC_982  } } type = clrflag which = JX_R14_EXEC_260 }
   command = { trigger = { flag = JX_R14_EXEC_988 } type = clrflag which = JX_R14_EXEC_982 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_988 } AND = {  flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED }  } } type = event which = 28600308 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600308 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600308 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600308 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600308 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600308 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600308 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600308 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_988
+}
+AND = {
+	flag = JX_egypt_PENDING
+	NOT = {
+		flag = JX_egypt_SETTLED
+		flag = JX_egypt_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600308 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_988 }
   command = { type = clrflag
 which = JX_R14_EXEC_253 }
@@ -28516,7 +30915,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {  flag = JX_egypt_PUPPET exists = EGY  } } type = make_puppet which = EGY }
   command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {  exists = EGY  } } type = access which = EGY }
   command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {  exists = EGY  } } type = event which = 28600307 where = EGY when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_260 } type = event which = 28600308 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   exists = MAN  } } type = event which = 28600308 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600308 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600308 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600308 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600308 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600308 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600308 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_260 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600308 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_260 }
  }
  action = {
@@ -28581,55 +30987,35 @@ event = {
 
 ### 28600308: Egypt: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # egypt_verify:
 event = {
  id = 28600308
  random = no
- country = JAP
  save_date = yes
- name = JX_egypt_verify_NAME
+ name = "AI_EVENT"
  desc = JX_egypt_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_egypt_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } }
-  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } type = setflag which = JX_R14_EXEC_976 }
-  command = { trigger = { flag = JX_R14_EXEC_976 } type = setflag which = JX_egypt_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_976 } type = clrflag which = JX_egypt_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_976 } type = setflag which = JX_egypt_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_976 }
- }
- action = {
-  name = JX_egypt_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } } }
-  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } } } type = setflag which = JX_R14_EXEC_977 }
-  command = { trigger = { flag = JX_R14_EXEC_977 } type = clrflag which = JX_egypt_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_977 }
- }
- action = {
-  name = JX_egypt_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } } }
-  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } } } type = setflag which = JX_R14_EXEC_978 }
-  command = { trigger = { flag = JX_R14_EXEC_978 } type = clrflag which = JX_egypt_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_978 } type = setflag which = JX_egypt_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_978 }
+  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } type = setflag which = JX_R14_EXEC_1369 }
+  command = { trigger = { flag = JX_R14_EXEC_1369 } type = setflag which = JX_egypt_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1369 } type = clrflag which = JX_egypt_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1369 } type = setflag which = JX_egypt_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1369 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } } }
   command = { }
  }
 }
@@ -28637,32 +31023,24 @@ event = {
 
 ### 28600309: Egypt: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # egypt_confirmed:
 event = {
  id = 28600309
  random = no
- country = JAP
  save_date = yes
- name = JX_egypt_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_egypt_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_egypt_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_egypt_SETTLED NOT = { flag = JX_egypt_ANNOUNCED } }
-  command = { type = setflag which = JX_egypt_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_egypt_SETTLED NOT = { flag = JX_egypt_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -28670,43 +31048,24 @@ event = {
 
 ### 28600310: Egypt: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # egypt_failed:
 event = {
  id = 28600310
  random = no
- country = JAP
  save_date = yes
- name = JX_egypt_failed_NAME
+ name = "AI_EVENT"
  desc = JX_egypt_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_egypt_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } }
-  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } } type = setflag which = JX_R14_EXEC_979 }
-  command = { trigger = { flag = JX_R14_EXEC_979 } type = clrflag which = JX_egypt_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_979 }
- }
- action = {
-  name = JX_egypt_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } }
-  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } } type = setflag which = JX_R14_EXEC_980 }
-  command = { trigger = { flag = JX_R14_EXEC_980 } type = clrflag which = JX_egypt_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_980 } type = setflag which = JX_egypt_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_980 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } } } }
   command = { }
  }
 }
@@ -28771,7 +31130,7 @@ Indonesia can no longer hold its main centres. A puppet joins Japan's wars and r
 
 A base treaty reserves only listed ports already held by Japan: Soerabaja (1653). Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # indonesia:
@@ -29057,7 +31416,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1002 } AND = {  AND = { flag = JX_R14_EXEC_1000 } AND = {  AND = { flag = JX_R14_EXEC_276 } AND = {  exists = INO  }  }  } } type = event which = 28600324 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1002 } AND = {  flag = JX_R14_EXEC_1000  } } type = clrflag which = JX_R14_EXEC_276 }
   command = { trigger = { flag = JX_R14_EXEC_1002 } type = clrflag which = JX_R14_EXEC_1000 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1002 } AND = {  flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED }  } } type = event which = 28600325 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600325 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600325 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600325 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600325 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600325 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600325 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600325 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1002
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600325 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1002 }
   command = { type = clrflag
 which = JX_R14_EXEC_264 }
@@ -29335,7 +31773,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1004 } AND = {  AND = { flag = JX_R14_EXEC_1000 } AND = {  AND = { flag = JX_R14_EXEC_276 } AND = {  exists = INO  }  }  } } type = event which = 28600324 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1004 } AND = {  flag = JX_R14_EXEC_1000  } } type = clrflag which = JX_R14_EXEC_276 }
   command = { trigger = { flag = JX_R14_EXEC_1004 } type = clrflag which = JX_R14_EXEC_1000 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1004 } AND = {  flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED }  } } type = event which = 28600325 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600325 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600325 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600325 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600325 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600325 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600325 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600325 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1004
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600325 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1004 }
   command = { type = clrflag
 which = JX_R14_EXEC_265 }
@@ -29613,7 +32130,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1006 } AND = {  AND = { flag = JX_R14_EXEC_1000 } AND = {  AND = { flag = JX_R14_EXEC_276 } AND = {  exists = INO  }  }  } } type = event which = 28600324 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1006 } AND = {  flag = JX_R14_EXEC_1000  } } type = clrflag which = JX_R14_EXEC_276 }
   command = { trigger = { flag = JX_R14_EXEC_1006 } type = clrflag which = JX_R14_EXEC_1000 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1006 } AND = {  flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED }  } } type = event which = 28600325 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600325 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600325 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600325 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600325 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600325 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600325 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600325 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1006
+}
+AND = {
+	flag = JX_indonesia_PENDING
+	NOT = {
+		flag = JX_indonesia_SETTLED
+		flag = JX_indonesia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600325 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1006 }
   command = { type = clrflag
 which = JX_R14_EXEC_266 }
@@ -31186,7 +33782,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {  flag = JX_indonesia_PUPPET exists = INO  } } type = make_puppet which = INO }
   command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {  exists = INO  } } type = access which = INO }
   command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {  exists = INO  } } type = event which = 28600324 where = INO when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_276 } type = event which = 28600325 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   exists = MAN  } } type = event which = 28600325 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600325 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600325 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600325 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600325 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600325 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600325 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_276 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600325 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_276 }
  }
  action = {
@@ -31252,55 +33855,35 @@ event = {
 
 ### 28600325: Indonesia: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # indonesia_verify:
 event = {
  id = 28600325
  random = no
- country = JAP
  save_date = yes
- name = JX_indonesia_verify_NAME
+ name = "AI_EVENT"
  desc = JX_indonesia_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_indonesia_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } }
-  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } type = setflag which = JX_R14_EXEC_994 }
-  command = { trigger = { flag = JX_R14_EXEC_994 } type = setflag which = JX_indonesia_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_994 } type = clrflag which = JX_indonesia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_994 } type = setflag which = JX_indonesia_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_994 }
- }
- action = {
-  name = JX_indonesia_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } } }
-  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } } } type = setflag which = JX_R14_EXEC_995 }
-  command = { trigger = { flag = JX_R14_EXEC_995 } type = clrflag which = JX_indonesia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_995 }
- }
- action = {
-  name = JX_indonesia_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } } }
-  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } } } type = setflag which = JX_R14_EXEC_996 }
-  command = { trigger = { flag = JX_R14_EXEC_996 } type = clrflag which = JX_indonesia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_996 } type = setflag which = JX_indonesia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_996 }
+  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } type = setflag which = JX_R14_EXEC_1371 }
+  command = { trigger = { flag = JX_R14_EXEC_1371 } type = setflag which = JX_indonesia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1371 } type = clrflag which = JX_indonesia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1371 } type = setflag which = JX_indonesia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1371 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } } }
   command = { }
  }
 }
@@ -31308,32 +33891,24 @@ event = {
 
 ### 28600326: Indonesia: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # indonesia_confirmed:
 event = {
  id = 28600326
  random = no
- country = JAP
  save_date = yes
- name = JX_indonesia_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_indonesia_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_indonesia_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_indonesia_SETTLED NOT = { flag = JX_indonesia_ANNOUNCED } }
-  command = { type = setflag which = JX_indonesia_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_indonesia_SETTLED NOT = { flag = JX_indonesia_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -31341,43 +33916,24 @@ event = {
 
 ### 28600327: Indonesia: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # indonesia_failed:
 event = {
  id = 28600327
  random = no
- country = JAP
  save_date = yes
- name = JX_indonesia_failed_NAME
+ name = "AI_EVENT"
  desc = JX_indonesia_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_indonesia_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } }
-  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } } type = setflag which = JX_R14_EXEC_997 }
-  command = { trigger = { flag = JX_R14_EXEC_997 } type = clrflag which = JX_indonesia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_997 }
- }
- action = {
-  name = JX_indonesia_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } }
-  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } } type = setflag which = JX_R14_EXEC_998 }
-  command = { trigger = { flag = JX_R14_EXEC_998 } type = clrflag which = JX_indonesia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_998 } type = setflag which = JX_indonesia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_998 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } } } }
   command = { }
  }
 }
@@ -31442,7 +33998,7 @@ Vietnam can no longer hold its main centres. A puppet joins Japan's wars and reb
 
 A base treaty reserves only listed ports already held by Japan: Saigon (1399). Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # vietnam:
@@ -31667,7 +34223,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1017 } AND = {  AND = { flag = JX_R14_EXEC_1015 } AND = {  AND = { flag = JX_R14_EXEC_291 } AND = {  exists = VIE  }  }  } } type = event which = 28600340 where = VIE when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1017 } AND = {  flag = JX_R14_EXEC_1015  } } type = clrflag which = JX_R14_EXEC_291 }
   command = { trigger = { flag = JX_R14_EXEC_1017 } type = clrflag which = JX_R14_EXEC_1015 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1017 } AND = {  flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED }  } } type = event which = 28600341 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600341 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600341 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600341 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600341 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600341 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600341 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600341 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1017
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600341 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1017 }
   command = { type = clrflag
 which = JX_R14_EXEC_282 }
@@ -31884,7 +34519,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1019 } AND = {  AND = { flag = JX_R14_EXEC_1015 } AND = {  AND = { flag = JX_R14_EXEC_291 } AND = {  exists = VIE  }  }  } } type = event which = 28600340 where = VIE when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1019 } AND = {  flag = JX_R14_EXEC_1015  } } type = clrflag which = JX_R14_EXEC_291 }
   command = { trigger = { flag = JX_R14_EXEC_1019 } type = clrflag which = JX_R14_EXEC_1015 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1019 } AND = {  flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED }  } } type = event which = 28600341 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600341 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600341 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600341 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600341 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600341 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600341 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600341 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1019
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600341 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1019 }
   command = { type = clrflag
 which = JX_R14_EXEC_283 }
@@ -32101,7 +34815,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1021 } AND = {  AND = { flag = JX_R14_EXEC_1015 } AND = {  AND = { flag = JX_R14_EXEC_291 } AND = {  exists = VIE  }  }  } } type = event which = 28600340 where = VIE when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1021 } AND = {  flag = JX_R14_EXEC_1015  } } type = clrflag which = JX_R14_EXEC_291 }
   command = { trigger = { flag = JX_R14_EXEC_1021 } type = clrflag which = JX_R14_EXEC_1015 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1021 } AND = {  flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED }  } } type = event which = 28600341 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600341 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600341 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600341 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600341 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600341 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600341 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600341 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1021
+}
+AND = {
+	flag = JX_vietnam_PENDING
+	NOT = {
+		flag = JX_vietnam_SETTLED
+		flag = JX_vietnam_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600341 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1021 }
   command = { type = clrflag
 which = JX_R14_EXEC_284 }
@@ -32667,7 +35460,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {  flag = JX_vietnam_PUPPET exists = VIE  } } type = make_puppet which = VIE }
   command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {  exists = VIE  } } type = access which = VIE }
   command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {  exists = VIE  } } type = event which = 28600340 where = VIE when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_291 } type = event which = 28600341 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   exists = MAN  } } type = event which = 28600341 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600341 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600341 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600341 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600341 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600341 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600341 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_291 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600341 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_291 }
  }
  action = {
@@ -32733,55 +35533,35 @@ event = {
 
 ### 28600341: Vietnam: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # vietnam_verify:
 event = {
  id = 28600341
  random = no
- country = JAP
  save_date = yes
- name = JX_vietnam_verify_NAME
+ name = "AI_EVENT"
  desc = JX_vietnam_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_vietnam_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } }
-  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } type = setflag which = JX_R14_EXEC_1009 }
-  command = { trigger = { flag = JX_R14_EXEC_1009 } type = setflag which = JX_vietnam_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_1009 } type = clrflag which = JX_vietnam_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1009 } type = setflag which = JX_vietnam_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_1009 }
- }
- action = {
-  name = JX_vietnam_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } } }
-  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } } } type = setflag which = JX_R14_EXEC_1010 }
-  command = { trigger = { flag = JX_R14_EXEC_1010 } type = clrflag which = JX_vietnam_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_1010 }
- }
- action = {
-  name = JX_vietnam_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } } }
-  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } } } type = setflag which = JX_R14_EXEC_1011 }
-  command = { trigger = { flag = JX_R14_EXEC_1011 } type = clrflag which = JX_vietnam_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1011 } type = setflag which = JX_vietnam_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_1011 }
+  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } type = setflag which = JX_R14_EXEC_1373 }
+  command = { trigger = { flag = JX_R14_EXEC_1373 } type = setflag which = JX_vietnam_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1373 } type = clrflag which = JX_vietnam_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1373 } type = setflag which = JX_vietnam_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1373 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } } }
   command = { }
  }
 }
@@ -32789,32 +35569,24 @@ event = {
 
 ### 28600342: Vietnam: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # vietnam_confirmed:
 event = {
  id = 28600342
  random = no
- country = JAP
  save_date = yes
- name = JX_vietnam_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_vietnam_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_vietnam_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_vietnam_SETTLED NOT = { flag = JX_vietnam_ANNOUNCED } }
-  command = { type = setflag which = JX_vietnam_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_vietnam_SETTLED NOT = { flag = JX_vietnam_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -32822,43 +35594,24 @@ event = {
 
 ### 28600343: Vietnam: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # vietnam_failed:
 event = {
  id = 28600343
  random = no
- country = JAP
  save_date = yes
- name = JX_vietnam_failed_NAME
+ name = "AI_EVENT"
  desc = JX_vietnam_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_vietnam_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } }
-  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } } type = setflag which = JX_R14_EXEC_1012 }
-  command = { trigger = { flag = JX_R14_EXEC_1012 } type = clrflag which = JX_vietnam_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_1012 }
- }
- action = {
-  name = JX_vietnam_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } }
-  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } } type = setflag which = JX_R14_EXEC_1013 }
-  command = { trigger = { flag = JX_R14_EXEC_1013 } type = clrflag which = JX_vietnam_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1013 } type = setflag which = JX_vietnam_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_1013 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } } } }
   command = { }
  }
 }
@@ -32923,7 +35676,7 @@ Laos can no longer hold its main centres. A puppet joins Japan's wars and rebuil
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # laos:
@@ -33138,7 +35891,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1032 } AND = {  AND = { flag = JX_R14_EXEC_1030 } AND = {  AND = { flag = JX_R14_EXEC_304 } AND = {  exists = LAO  }  }  } } type = event which = 28600356 where = LAO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1032 } AND = {  flag = JX_R14_EXEC_1030  } } type = clrflag which = JX_R14_EXEC_304 }
   command = { trigger = { flag = JX_R14_EXEC_1032 } type = clrflag which = JX_R14_EXEC_1030 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1032 } AND = {  flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED }  } } type = event which = 28600357 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600357 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600357 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600357 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600357 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600357 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600357 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600357 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1032
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600357 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1032 }
   command = { type = clrflag
 which = JX_R14_EXEC_295 }
@@ -33345,7 +36177,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1034 } AND = {  AND = { flag = JX_R14_EXEC_1030 } AND = {  AND = { flag = JX_R14_EXEC_304 } AND = {  exists = LAO  }  }  } } type = event which = 28600356 where = LAO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1034 } AND = {  flag = JX_R14_EXEC_1030  } } type = clrflag which = JX_R14_EXEC_304 }
   command = { trigger = { flag = JX_R14_EXEC_1034 } type = clrflag which = JX_R14_EXEC_1030 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1034 } AND = {  flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED }  } } type = event which = 28600357 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600357 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600357 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600357 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600357 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600357 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600357 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600357 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1034
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600357 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1034 }
   command = { type = clrflag
 which = JX_R14_EXEC_296 }
@@ -33552,7 +36463,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1036 } AND = {  AND = { flag = JX_R14_EXEC_1030 } AND = {  AND = { flag = JX_R14_EXEC_304 } AND = {  exists = LAO  }  }  } } type = event which = 28600356 where = LAO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1036 } AND = {  flag = JX_R14_EXEC_1030  } } type = clrflag which = JX_R14_EXEC_304 }
   command = { trigger = { flag = JX_R14_EXEC_1036 } type = clrflag which = JX_R14_EXEC_1030 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1036 } AND = {  flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED }  } } type = event which = 28600357 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600357 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600357 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600357 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600357 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600357 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600357 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600357 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1036
+}
+AND = {
+	flag = JX_laos_PENDING
+	NOT = {
+		flag = JX_laos_SETTLED
+		flag = JX_laos_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600357 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1036 }
   command = { type = clrflag
 which = JX_R14_EXEC_297 }
@@ -34087,7 +37077,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {  flag = JX_laos_PUPPET exists = LAO  } } type = make_puppet which = LAO }
   command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {  exists = LAO  } } type = access which = LAO }
   command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {  exists = LAO  } } type = event which = 28600356 where = LAO when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_304 } type = event which = 28600357 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   exists = MAN  } } type = event which = 28600357 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600357 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600357 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600357 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600357 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600357 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600357 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_304 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600357 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_304 }
  }
  action = {
@@ -34152,55 +37149,35 @@ event = {
 
 ### 28600357: Laos: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # laos_verify:
 event = {
  id = 28600357
  random = no
- country = JAP
  save_date = yes
- name = JX_laos_verify_NAME
+ name = "AI_EVENT"
  desc = JX_laos_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_laos_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } }
-  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } type = setflag which = JX_R14_EXEC_1024 }
-  command = { trigger = { flag = JX_R14_EXEC_1024 } type = setflag which = JX_laos_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_1024 } type = clrflag which = JX_laos_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1024 } type = setflag which = JX_laos_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_1024 }
- }
- action = {
-  name = JX_laos_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } } }
-  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } } } type = setflag which = JX_R14_EXEC_1025 }
-  command = { trigger = { flag = JX_R14_EXEC_1025 } type = clrflag which = JX_laos_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_1025 }
- }
- action = {
-  name = JX_laos_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } } }
-  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } } } type = setflag which = JX_R14_EXEC_1026 }
-  command = { trigger = { flag = JX_R14_EXEC_1026 } type = clrflag which = JX_laos_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1026 } type = setflag which = JX_laos_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_1026 }
+  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } type = setflag which = JX_R14_EXEC_1375 }
+  command = { trigger = { flag = JX_R14_EXEC_1375 } type = setflag which = JX_laos_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1375 } type = clrflag which = JX_laos_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1375 } type = setflag which = JX_laos_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1375 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } } }
   command = { }
  }
 }
@@ -34208,32 +37185,24 @@ event = {
 
 ### 28600358: Laos: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # laos_confirmed:
 event = {
  id = 28600358
  random = no
- country = JAP
  save_date = yes
- name = JX_laos_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_laos_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_laos_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_laos_SETTLED NOT = { flag = JX_laos_ANNOUNCED } }
-  command = { type = setflag which = JX_laos_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_laos_SETTLED NOT = { flag = JX_laos_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -34241,43 +37210,24 @@ event = {
 
 ### 28600359: Laos: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # laos_failed:
 event = {
  id = 28600359
  random = no
- country = JAP
  save_date = yes
- name = JX_laos_failed_NAME
+ name = "AI_EVENT"
  desc = JX_laos_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_laos_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } }
-  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } } type = setflag which = JX_R14_EXEC_1027 }
-  command = { trigger = { flag = JX_R14_EXEC_1027 } type = clrflag which = JX_laos_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_1027 }
- }
- action = {
-  name = JX_laos_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } }
-  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } } type = setflag which = JX_R14_EXEC_1028 }
-  command = { trigger = { flag = JX_R14_EXEC_1028 } type = clrflag which = JX_laos_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1028 } type = setflag which = JX_laos_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_1028 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } } } }
   command = { }
  }
 }
@@ -34342,7 +37292,7 @@ Cambodia can no longer hold its main centres. A puppet joins Japan's wars and re
 
 A base treaty reserves only listed ports already held by Japan: no reserved ports. Other land returns to the local government. This settlement does not end Japan's other wars.
 
-Consider these terms when ready, or retain the present occupation.
+Consider these terms when ready, or retain the present occupation. All checks run in the background. An unfinished agreement remains available here; you may end it permanently. There is no separate verification choice.
 
 ```text
 # cambodia:
@@ -34557,7 +37507,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1047 } AND = {  AND = { flag = JX_R14_EXEC_1045 } AND = {  AND = { flag = JX_R14_EXEC_317 } AND = {  exists = CMB  }  }  } } type = event which = 28600372 where = CMB when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1047 } AND = {  flag = JX_R14_EXEC_1045  } } type = clrflag which = JX_R14_EXEC_317 }
   command = { trigger = { flag = JX_R14_EXEC_1047 } type = clrflag which = JX_R14_EXEC_1045 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1047 } AND = {  flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED }  } } type = event which = 28600373 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600373 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600373 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600373 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600373 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600373 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600373 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600373 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1047
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600373 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1047 }
   command = { type = clrflag
 which = JX_R14_EXEC_308 }
@@ -34764,7 +37793,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1049 } AND = {  AND = { flag = JX_R14_EXEC_1045 } AND = {  AND = { flag = JX_R14_EXEC_317 } AND = {  exists = CMB  }  }  } } type = event which = 28600372 where = CMB when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1049 } AND = {  flag = JX_R14_EXEC_1045  } } type = clrflag which = JX_R14_EXEC_317 }
   command = { trigger = { flag = JX_R14_EXEC_1049 } type = clrflag which = JX_R14_EXEC_1045 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1049 } AND = {  flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED }  } } type = event which = 28600373 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600373 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600373 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600373 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600373 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600373 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600373 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600373 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1049
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600373 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1049 }
   command = { type = clrflag
 which = JX_R14_EXEC_309 }
@@ -34971,7 +38079,86 @@ AND = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_1051 } AND = {  AND = { flag = JX_R14_EXEC_1045 } AND = {  AND = { flag = JX_R14_EXEC_317 } AND = {  exists = CMB  }  }  } } type = event which = 28600372 where = CMB when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_1051 } AND = {  flag = JX_R14_EXEC_1045  } } type = clrflag which = JX_R14_EXEC_317 }
   command = { trigger = { flag = JX_R14_EXEC_1051 } type = clrflag which = JX_R14_EXEC_1045 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_1051 } AND = {  flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED }  } } type = event which = 28600373 where = JAP when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600373 where = MAN when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600373 where = USA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600373 where = ENG when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600373 where = GER when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600373 where = ITA when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600373 where = SOV when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600373 where = PHI when = 3 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_1051
+}
+AND = {
+	flag = JX_cambodia_PENDING
+	NOT = {
+		flag = JX_cambodia_SETTLED
+		flag = JX_cambodia_DISMISSED
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600373 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_1051 }
   command = { type = clrflag
 which = JX_R14_EXEC_310 }
@@ -35506,7 +38693,14 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {  flag = JX_cambodia_PUPPET exists = CMB  } } type = make_puppet which = CMB }
   command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {  exists = CMB  } } type = access which = CMB }
   command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {  exists = CMB  } } type = event which = 28600372 where = CMB when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_317 } type = event which = 28600373 where = JAP when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   exists = MAN  } } type = event which = 28600373 where = MAN when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600373 where = USA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600373 where = ENG when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600373 where = GER when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600373 where = ITA when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600373 where = SOV when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600373 where = PHI when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_317 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600373 where = INO when = 3 }
   command = { type = clrflag which = JX_R14_EXEC_317 }
  }
  action = {
@@ -35571,55 +38765,35 @@ event = {
 
 ### 28600373: Cambodia: the settlement
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreed government and any reserved Japanese bases are checked here. A Japanese puppet serves under Japanese protection. A neutral government must grant the agreed military access.
-
-If the terms could not be completed, keep the present position and reconsider them later, or dismiss them. No automatic retry follows. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # cambodia_verify:
 event = {
  id = 28600373
  random = no
- country = JAP
  save_date = yes
- name = JX_cambodia_verify_NAME
+ name = "AI_EVENT"
  desc = JX_cambodia_verify_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_cambodia_verify_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } }
-  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } type = setflag which = JX_R14_EXEC_1039 }
-  command = { trigger = { flag = JX_R14_EXEC_1039 } type = setflag which = JX_cambodia_SETTLED }
-  command = { trigger = { flag = JX_R14_EXEC_1039 } type = clrflag which = JX_cambodia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1039 } type = setflag which = JX_cambodia_ANNOUNCED }
-  command = { type = clrflag which = JX_R14_EXEC_1039 }
- }
- action = {
-  name = JX_cambodia_verify_A1
-  ai_chance = 100
-  trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } } }
-  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } } } type = setflag which = JX_R14_EXEC_1040 }
-  command = { trigger = { flag = JX_R14_EXEC_1040 } type = clrflag which = JX_cambodia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_1040 }
- }
- action = {
-  name = JX_cambodia_verify_A2
-  ai_chance = 0
-  trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } } }
-  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } } } type = setflag which = JX_R14_EXEC_1041 }
-  command = { trigger = { flag = JX_R14_EXEC_1041 } type = clrflag which = JX_cambodia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1041 } type = setflag which = JX_cambodia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_1041 }
+  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } type = setflag which = JX_R14_EXEC_1377 }
+  command = { trigger = { flag = JX_R14_EXEC_1377 } type = setflag which = JX_cambodia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1377 } type = clrflag which = JX_cambodia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1377 } type = setflag which = JX_cambodia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1377 }
  }
  action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } } } }
+  trigger = { NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } } }
   command = { }
  }
 }
@@ -35627,32 +38801,24 @@ event = {
 
 ### 28600374: Cambodia: agreement confirmed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement is in force. The new government accepts the agreed access and base arrangements. Japan's other wars continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # cambodia_confirmed:
 event = {
  id = 28600374
  random = no
- country = JAP
  save_date = yes
- name = JX_cambodia_confirmed_NAME
+ name = "AI_EVENT"
  desc = JX_cambodia_confirmed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_cambodia_confirmed_A0
-  ai_chance = 100
-  trigger = { flag = JX_cambodia_SETTLED NOT = { flag = JX_cambodia_ANNOUNCED } }
-  command = { type = setflag which = JX_cambodia_ANNOUNCED }
- }
- action = {
   name = ACTION_NAME_OK
-  ai_chance = 0
-  trigger = { NOT = { AND = { flag = JX_cambodia_SETTLED NOT = { flag = JX_cambodia_ANNOUNCED } } } }
+  ai_chance = 100
   command = { }
  }
 }
@@ -35660,43 +38826,24 @@ event = {
 
 ### 28600375: Cambodia: the agreement needs attention
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-The agreement could not be completed. Existing borders and relationships remain in place. Reconsider the terms when circumstances change, or dismiss them. There is no automatic retry.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # cambodia_failed:
 event = {
  id = 28600375
  random = no
- country = JAP
  save_date = yes
- name = JX_cambodia_failed_NAME
+ name = "AI_EVENT"
  desc = JX_cambodia_failed_DESC
  style = 2
  picture = "jx_asia"
  persistent = yes
  action = {
-  name = JX_cambodia_failed_A0
-  ai_chance = 100
-  trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } }
-  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } } type = setflag which = JX_R14_EXEC_1042 }
-  command = { trigger = { flag = JX_R14_EXEC_1042 } type = clrflag which = JX_cambodia_PENDING }
-  command = { type = clrflag which = JX_R14_EXEC_1042 }
- }
- action = {
-  name = JX_cambodia_failed_A1
-  ai_chance = 0
-  trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } }
-  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } } type = setflag which = JX_R14_EXEC_1043 }
-  command = { trigger = { flag = JX_R14_EXEC_1043 } type = clrflag which = JX_cambodia_PENDING }
-  command = { trigger = { flag = JX_R14_EXEC_1043 } type = setflag which = JX_cambodia_DISMISSED }
-  command = { type = clrflag which = JX_R14_EXEC_1043 }
- }
- action = {
   name = ACTION_NAME_OK
   ai_chance = 100
-  trigger = { NOT = { AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } } } }
   command = { }
  }
 }
@@ -169070,7 +172217,14 @@ event = {
   name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_US_INV_PENDING flag = JX_US_INV_ACCEPTED NOT = { war = { country = JAP country = USA } } }
-  command = { type = event which = 28601655 where = JAP when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   exists = MAN  } } type = event which = 28601655 where = MAN when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28601655 where = USA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28601655 where = ENG when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28601655 where = GER when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28601655 where = ITA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28601655 where = SOV when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28601655 where = PHI when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28601655 where = INO when = 1 }
  }
 }
 ```
@@ -170523,7 +173677,14 @@ event = {
   name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_US_INV_PENDING flag = JX_US_INV_ACCEPTED NOT = { war = { country = JAP country = USA } } }
-  command = { type = event which = 28601655 where = JAP when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   exists = MAN  } } type = event which = 28601655 where = MAN when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28601655 where = USA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28601655 where = ENG when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28601655 where = GER when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28601655 where = ITA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28601655 where = SOV when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28601655 where = PHI when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28601655 where = INO when = 1 }
  }
 }
 ```
@@ -171604,7 +174765,14 @@ event = {
   name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_US_INV_PENDING flag = JX_US_INV_ACCEPTED flag = JX_US_INV_LAND_FAILED OR = { flag = JX_US_INV_TRY_2 flag = JX_US_INV_PEACE_ISSUED } }
-  command = { type = event which = 28601655 where = JAP when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   exists = MAN  } } type = event which = 28601655 where = MAN when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28601655 where = USA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28601655 where = ENG when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28601655 where = GER when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28601655 where = ITA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28601655 where = SOV when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28601655 where = PHI when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28601655 where = INO when = 1 }
  }
 }
 ```
@@ -171733,7 +174901,14 @@ event = {
   name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_US_INV_PENDING flag = JX_US_INV_ACCEPTED NOT = { war = { country = JAP country = USA } } }
-  command = { type = event which = 28601655 where = JAP when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   exists = MAN  } } type = event which = 28601655 where = MAN when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28601655 where = USA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28601655 where = ENG when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28601655 where = GER when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28601655 where = ITA when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28601655 where = SOV when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28601655 where = PHI when = 1 }
+  command = { trigger = { AND = { year = 1933 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28601655 where = INO when = 1 }
  }
 }
 ```
@@ -171792,24 +174967,23 @@ event = {
 
 ### 28601655: The American handover could not be completed
 
-Country: JAP. Module: usa_invasion. Earliest year: 1933. Triggered receiver: True. Persistent: True.
+Country: . Module: usa_invasion. Earliest year: 1933. Triggered receiver: True. Persistent: True.
 
-America accepted the terms, but the territorial handover remains incomplete. Land already ceded stays with its present owner. If the war continues and the defeat conditions still hold, another offer is possible in 30 days.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # us_inv_failed:
 event = {
  id = 28601655
  random = no
- country = JAP
  save_date = yes
- name = JX_us_inv_failed_NAME
+ name = "AI_EVENT"
  desc = JX_us_inv_failed_DESC
  style = 2
  picture = "jx_pacific"
  persistent = yes
  action = {
-  name = JX_us_inv_failed_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_US_INV_PENDING flag = JX_US_INV_ACCEPTED }
   command = { type = clrflag which = JX_US_INV_PENDING }
@@ -582170,7 +585344,118 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_383 } AND = {  AND = { flag = JX_R14_EXEC_103 } AND = {  NOT = { exists = U02 exists = IND } exists = U05 war = { country = JAP country = U05 }  }  } } type = trigger which = 28600124 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_383 } AND = {  AND = { flag = JX_R14_EXEC_103 } AND = {  NOT = { exists = U02 exists = IND } exists = HOL war = { country = JAP country = HOL }  }  } } type = trigger which = 28600125 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_383 } AND = {  AND = { flag = JX_R14_EXEC_103 } AND = {  NOT = { exists = U02 exists = IND } exists = U02 war = { country = JAP country = U02 }  }  } } type = trigger which = 28600126 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_383 } AND = {  AND = { flag = JX_R14_EXEC_103 } AND = {  NOT = { exists = U02 exists = IND }  }  } } type = event which = 28600128 where = JAP when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600128 where = MAN when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600128 where = USA when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600128 where = ENG when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600128 where = GER when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600128 where = ITA when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600128 where = SOV when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600128 where = PHI when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_383
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_103
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600128 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_383 } AND = {  flag = JX_R14_EXEC_103  } } type = event which = 28600130 where = JAP when = 3 }
   command = { trigger = { flag = JX_R14_EXEC_383 } type = clrflag which = JX_R14_EXEC_103 }
   command = { type = clrflag which = JX_R14_EXEC_383 }
@@ -582220,7 +585505,118 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_385 } AND = {  AND = { flag = JX_R14_EXEC_104 } AND = {  NOT = { exists = U02 exists = IND } exists = U05 war = { country = JAP country = U05 }  }  } } type = trigger which = 28600124 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_385 } AND = {  AND = { flag = JX_R14_EXEC_104 } AND = {  NOT = { exists = U02 exists = IND } exists = HOL war = { country = JAP country = HOL }  }  } } type = trigger which = 28600125 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_385 } AND = {  AND = { flag = JX_R14_EXEC_104 } AND = {  NOT = { exists = U02 exists = IND } exists = U02 war = { country = JAP country = U02 }  }  } } type = trigger which = 28600126 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_385 } AND = {  AND = { flag = JX_R14_EXEC_104 } AND = {  NOT = { exists = U02 exists = IND }  }  } } type = event which = 28600128 where = JAP when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600128 where = MAN when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600128 where = USA when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600128 where = ENG when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600128 where = GER when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600128 where = ITA when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600128 where = SOV when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600128 where = PHI when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_385
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_104
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600128 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_385 } AND = {  flag = JX_R14_EXEC_104  } } type = event which = 28600130 where = JAP when = 3 }
   command = { trigger = { flag = JX_R14_EXEC_385 } type = clrflag which = JX_R14_EXEC_104 }
   command = { type = clrflag which = JX_R14_EXEC_385 }
@@ -582270,7 +585666,118 @@ event = {
   command = { trigger = { AND = { flag = JX_R14_EXEC_387 } AND = {  AND = { flag = JX_R14_EXEC_105 } AND = {  NOT = { exists = U02 exists = IND } exists = U05 war = { country = JAP country = U05 }  }  } } type = trigger which = 28600124 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_387 } AND = {  AND = { flag = JX_R14_EXEC_105 } AND = {  NOT = { exists = U02 exists = IND } exists = HOL war = { country = JAP country = HOL }  }  } } type = trigger which = 28600125 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_387 } AND = {  AND = { flag = JX_R14_EXEC_105 } AND = {  NOT = { exists = U02 exists = IND } exists = U02 war = { country = JAP country = U02 }  }  } } type = trigger which = 28600126 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_387 } AND = {  AND = { flag = JX_R14_EXEC_105 } AND = {  NOT = { exists = U02 exists = IND }  }  } } type = event which = 28600128 where = JAP when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   exists = MAN  } } type = event which = 28600128 where = MAN when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28600128 where = USA when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28600128 where = ENG when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28600128 where = GER when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28600128 where = ITA when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28600128 where = SOV when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28600128 where = PHI when = 1 }
+  command = { trigger = { AND = { AND = {
+	flag = JX_R14_EXEC_387
+}
+AND = {
+	AND = {
+		flag = JX_R14_EXEC_105
+	}
+	AND = {
+		NOT = {
+			exists = U02
+			exists = IND
+		}
+	}
+} } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28600128 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_387 } AND = {  flag = JX_R14_EXEC_105  } } type = event which = 28600130 where = JAP when = 3 }
   command = { trigger = { flag = JX_R14_EXEC_387 } type = clrflag which = JX_R14_EXEC_105 }
   command = { type = clrflag which = JX_R14_EXEC_387 }
@@ -618859,7 +622366,14 @@ type = event
 which = 28603083
 where = USA
 when = 180 }
-  command = { trigger = { flag = JX_R14_EXEC_696 } type = event which = 28602946 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   exists = MAN  } } type = event which = 28602946 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602946 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602946 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602946 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602946 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602946 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602946 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602946 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_696 } AND = {   exists = USA  } } type = event which = 28603084 where = USA when = 181 }
   command = { type = clrflag which = JX_R14_EXEC_696 }
  }
@@ -618900,7 +622414,14 @@ event = {
   command = { trigger = { flag = JX_R15_E_HAWAII_SEEN NOT = { flag = JX_R15_E_HAWAII_ORDERED flag = JX_R15_E_HAWAII_CLOSED } flag = JX_TIME_28602942_30 NOT = { AND = { flag = JX_ACTIVE exists = JAP NOT = { ai = JAP ispuppet = JAP } exists = USA war = { country = JAP country = USA } ai = USA NOT = { puppet = { country = USA country = JAP } } year = 1941 flag = JX_PACIFIC OR = { control = { province = 1734 data = JAP } } } } } type = setflag which = JX_R14_EXEC_697 }
   command = { trigger = { flag = JX_R14_EXEC_697 } type = setflag which = JX_R15_E_HAWAII_CLOSED }
   command = { trigger = { flag = JX_R14_EXEC_697 } type = setflag which = JX_R15_E_HAWAII_NOT_FUNDED }
-  command = { trigger = { flag = JX_R14_EXEC_697 } type = event which = 28602949 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   exists = MAN  } } type = event which = 28602949 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602949 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602949 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602949 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602949 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602949 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602949 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_697 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602949 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_697 }
  }
 }
@@ -618908,24 +622429,23 @@ event = {
 
 ### 28602946: America prepares to return to Hawaii
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-America has paid for three Marine divisions, four Destroyer flotillas and three transport flotillas. Training and fitting-out take 180 days. New equipment must be researched, and a safe assembly base must remain available. A continuing Japanese war is required; otherwise the enemy receives its payment back. The order is limited.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_hawaii_ordered:
 event = {
  id = 28602946
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_hawaii_ordered_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_hawaii_ordered_DESC
  style = 2
  picture = "jx_army"
  persistent = yes
  action = {
-  name = JX_r15_enemy_hawaii_ordered_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_HAWAII_ORDERED NOT = { flag = JX_R15_E_HAWAII_ORDER_TOLD } }
   command = { trigger = { flag = JX_R15_E_HAWAII_ORDERED NOT = { flag = JX_R15_E_HAWAII_ORDER_TOLD } } type = setflag which = JX_R14_EXEC_698 }
@@ -619062,7 +622582,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_699 } type = setflag which = JX_R15_E_HAWAII_FORMED }
   command = { trigger = { flag = JX_R14_EXEC_699 } type = setflag which = JX_R15_E_HAWAII_SITE_1886 }
   command = { trigger = { flag = JX_R14_EXEC_699 } type = setflag which = JX_R15_E_HAWAII_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_699 } type = event which = 28602948 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   exists = MAN  } } type = event which = 28602948 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602948 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602948 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602948 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602948 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602948 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602948 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_699 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602948 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_699 }
  }
  action = {
@@ -619168,7 +622695,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_700 } type = setflag which = JX_R15_E_HAWAII_FORMED }
   command = { trigger = { flag = JX_R14_EXEC_700 } type = setflag which = JX_R15_E_HAWAII_SITE_1887 }
   command = { trigger = { flag = JX_R14_EXEC_700 } type = setflag which = JX_R15_E_HAWAII_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_700 } type = event which = 28602948 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   exists = MAN  } } type = event which = 28602948 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602948 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602948 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602948 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602948 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602948 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602948 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_700 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602948 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_700 }
  }
  action = {
@@ -619274,7 +622808,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_701 } type = setflag which = JX_R15_E_HAWAII_FORMED }
   command = { trigger = { flag = JX_R14_EXEC_701 } type = setflag which = JX_R15_E_HAWAII_SITE_1889 }
   command = { trigger = { flag = JX_R14_EXEC_701 } type = setflag which = JX_R15_E_HAWAII_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_701 } type = event which = 28602948 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   exists = MAN  } } type = event which = 28602948 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602948 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602948 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602948 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602948 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602948 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602948 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_701 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602948 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_701 }
  }
  action = {
@@ -619289,7 +622830,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_702 } type = metalpool value = 2000 }
   command = { trigger = { flag = JX_R14_EXEC_702 } type = setflag which = JX_R15_E_HAWAII_REFUNDED }
   command = { trigger = { flag = JX_R14_EXEC_702 } type = setflag which = JX_R15_E_HAWAII_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_702 } type = event which = 28602949 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   exists = MAN  } } type = event which = 28602949 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602949 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602949 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602949 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602949 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602949 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602949 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_702 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602949 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_702 }
  }
  action = {
@@ -619303,24 +622851,23 @@ event = {
 
 ### 28602948: America prepares to return to Hawaii
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-America has completed three Marine divisions, four Destroyer flotillas and three transport flotillas. They formed at the stated rear base with their newest researched equipment. They need normal organisation recovery, oil and supplies. Their fleets and missions remain under the enemy command.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_hawaii_arrived:
 event = {
  id = 28602948
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_hawaii_arrived_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_hawaii_arrived_DESC
  style = 2
  picture = "jx_army"
  persistent = yes
  action = {
-  name = JX_r15_enemy_hawaii_arrived_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_HAWAII_FORMED NOT = { flag = JX_R15_E_HAWAII_ARRIVAL_TOLD } flag = JX_R15_E_HAWAII_SITE_1886 }
   command = { trigger = { flag = JX_R15_E_HAWAII_FORMED NOT = { flag = JX_R15_E_HAWAII_ARRIVAL_TOLD } flag = JX_R15_E_HAWAII_SITE_1886 } type = setflag which = JX_R14_EXEC_703 }
@@ -619330,7 +622877,7 @@ event = {
   command = { type = setflag which = JX_R155_SECOND_HAWAII_SCHEDULED }
  }
  action = {
-  name = JX_r15_enemy_hawaii_arrived_A1
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_HAWAII_FORMED NOT = { flag = JX_R15_E_HAWAII_ARRIVAL_TOLD } flag = JX_R15_E_HAWAII_SITE_1887 }
   command = { trigger = { flag = JX_R15_E_HAWAII_FORMED NOT = { flag = JX_R15_E_HAWAII_ARRIVAL_TOLD } flag = JX_R15_E_HAWAII_SITE_1887 } type = setflag which = JX_R14_EXEC_704 }
@@ -619340,7 +622887,7 @@ event = {
   command = { type = setflag which = JX_R155_SECOND_HAWAII_SCHEDULED }
  }
  action = {
-  name = JX_r15_enemy_hawaii_arrived_A2
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_HAWAII_FORMED NOT = { flag = JX_R15_E_HAWAII_ARRIVAL_TOLD } flag = JX_R15_E_HAWAII_SITE_1889 }
   command = { trigger = { flag = JX_R15_E_HAWAII_FORMED NOT = { flag = JX_R15_E_HAWAII_ARRIVAL_TOLD } flag = JX_R15_E_HAWAII_SITE_1889 } type = setflag which = JX_R14_EXEC_705 }
@@ -619360,24 +622907,23 @@ event = {
 
 ### 28602949: America prepares to return to Hawaii
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-This exceptional enemy order produced no new formations. Its budget or safe bases were unavailable, the war changed, or the government ceased to exist. If a surviving government had already paid, its full investment was returned. Normal enemy production and operations continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_hawaii_cancelled:
 event = {
  id = 28602949
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_hawaii_cancelled_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_hawaii_cancelled_DESC
  style = 2
  picture = "jx_pacific"
  persistent = yes
  action = {
-  name = JX_r15_enemy_hawaii_cancelled_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_HAWAII_CLOSED NOT = { flag = JX_R15_E_HAWAII_FORMED flag = JX_R15_E_HAWAII_CANCEL_TOLD } }
   command = { trigger = { flag = JX_R15_E_HAWAII_CLOSED NOT = { flag = JX_R15_E_HAWAII_FORMED flag = JX_R15_E_HAWAII_CANCEL_TOLD } } type = setflag which = JX_R14_EXEC_706 }
@@ -619417,7 +622963,14 @@ event = {
   command = { trigger = { flag = JX_R15_E_HAWAII_ORDERED NOT = { flag = JX_R15_E_HAWAII_CLOSED } flag = JX_TIME_28602944_180 NOT = { exists = USA } } type = setflag which = JX_R14_EXEC_707 }
   command = { trigger = { flag = JX_R14_EXEC_707 } type = setflag which = JX_R15_E_HAWAII_CLOSED }
   command = { trigger = { flag = JX_R14_EXEC_707 } type = setflag which = JX_R15_E_HAWAII_GOVERNMENT_GONE }
-  command = { trigger = { flag = JX_R14_EXEC_707 } type = event which = 28602949 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   exists = MAN  } } type = event which = 28602949 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602949 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602949 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602949 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602949 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602949 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602949 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_707 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602949 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_707 }
  }
  action = {
@@ -620163,7 +623716,14 @@ type = event
 which = 28603086
 where = AST
 when = 120 }
-  command = { trigger = { flag = JX_R14_EXEC_710 } type = event which = 28602955 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   exists = MAN  } } type = event which = 28602955 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602955 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602955 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602955 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602955 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602955 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602955 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602955 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_710 } AND = {   exists = AST  } } type = event which = 28603087 where = AST when = 121 }
   command = { type = clrflag which = JX_R14_EXEC_710 }
  }
@@ -620204,7 +623764,14 @@ event = {
   command = { trigger = { flag = JX_R15_E_AUSTRALIA_SEEN NOT = { flag = JX_R15_E_AUSTRALIA_ORDERED flag = JX_R15_E_AUSTRALIA_CLOSED } flag = JX_TIME_28602951_30 NOT = { AND = { flag = JX_ACTIVE exists = JAP NOT = { ai = JAP ispuppet = JAP } exists = AST war = { country = JAP country = AST } ai = AST NOT = { puppet = { country = AST country = JAP } } year = 1941 flag = JX_PACIFIC OR = { OR = { control = { province = 1726 data = JAP } } OR = { control = { province = 1607 data = JAP } AND = { exists = INO puppet = { country = INO country = JAP } control = { province = 1607 data = INO } NOT = { war = { country = JAP country = INO } } } } OR = { control = { province = 1697 data = JAP } AND = { exists = AST puppet = { country = AST country = JAP } control = { province = 1697 data = AST } NOT = { war = { country = JAP country = AST } } } } } } } } type = setflag which = JX_R14_EXEC_711 }
   command = { trigger = { flag = JX_R14_EXEC_711 } type = setflag which = JX_R15_E_AUSTRALIA_CLOSED }
   command = { trigger = { flag = JX_R14_EXEC_711 } type = setflag which = JX_R15_E_AUSTRALIA_NOT_FUNDED }
-  command = { trigger = { flag = JX_R14_EXEC_711 } type = event which = 28602958 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   exists = MAN  } } type = event which = 28602958 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602958 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602958 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602958 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602958 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602958 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602958 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_711 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602958 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_711 }
  }
 }
@@ -620212,24 +623779,23 @@ event = {
 
 ### 28602955: Australia prepares to defend its ports
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-Australia has paid for four Infantry divisions and two Interceptor wings. Training and fitting-out take 120 days. New equipment must be researched, and a safe assembly base must remain available. A continuing Japanese war is required; otherwise the enemy receives its payment back. The order is limited.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_australia_ordered:
 event = {
  id = 28602955
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_australia_ordered_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_australia_ordered_DESC
  style = 2
  picture = "jx_army"
  persistent = yes
  action = {
-  name = JX_r15_enemy_australia_ordered_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_AUSTRALIA_ORDERED NOT = { flag = JX_R15_E_AUSTRALIA_ORDER_TOLD } }
   command = { trigger = { flag = JX_R15_E_AUSTRALIA_ORDERED NOT = { flag = JX_R15_E_AUSTRALIA_ORDER_TOLD } } type = setflag which = JX_R14_EXEC_712 }
@@ -620350,7 +623916,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_713 } type = setflag which = JX_R15_E_AUSTRALIA_FORMED }
   command = { trigger = { flag = JX_R14_EXEC_713 } type = setflag which = JX_R15_E_AUSTRALIA_SITE_1704 }
   command = { trigger = { flag = JX_R14_EXEC_713 } type = setflag which = JX_R15_E_AUSTRALIA_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_713 } type = event which = 28602957 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   exists = MAN  } } type = event which = 28602957 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602957 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602957 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602957 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602957 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602957 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602957 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_713 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602957 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_713 }
  }
  action = {
@@ -620365,7 +623938,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_714 } type = metalpool value = 1000 }
   command = { trigger = { flag = JX_R14_EXEC_714 } type = setflag which = JX_R15_E_AUSTRALIA_REFUNDED }
   command = { trigger = { flag = JX_R14_EXEC_714 } type = setflag which = JX_R15_E_AUSTRALIA_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_714 } type = event which = 28602958 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   exists = MAN  } } type = event which = 28602958 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602958 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602958 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602958 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602958 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602958 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602958 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_714 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602958 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_714 }
  }
  action = {
@@ -620379,24 +623959,23 @@ event = {
 
 ### 28602957: Australia prepares to defend its ports
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-Australia has completed four Infantry divisions and two Interceptor wings. They formed at the stated rear base with their newest researched equipment. They need normal organisation recovery, oil and supplies. Their fleets and missions remain under the enemy command.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_australia_arrived:
 event = {
  id = 28602957
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_australia_arrived_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_australia_arrived_DESC
  style = 2
  picture = "jx_army"
  persistent = yes
  action = {
-  name = JX_r15_enemy_australia_arrived_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_AUSTRALIA_FORMED NOT = { flag = JX_R15_E_AUSTRALIA_ARRIVAL_TOLD } flag = JX_R15_E_AUSTRALIA_SITE_1704 }
   command = { trigger = { flag = JX_R15_E_AUSTRALIA_FORMED NOT = { flag = JX_R15_E_AUSTRALIA_ARRIVAL_TOLD } flag = JX_R15_E_AUSTRALIA_SITE_1704 } type = setflag which = JX_R14_EXEC_715 }
@@ -620416,24 +623995,23 @@ event = {
 
 ### 28602958: Australia prepares to defend its ports
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-This exceptional enemy order produced no new formations. Its budget or safe bases were unavailable, the war changed, or the government ceased to exist. If a surviving government had already paid, its full investment was returned. Normal enemy production and operations continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_australia_cancelled:
 event = {
  id = 28602958
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_australia_cancelled_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_australia_cancelled_DESC
  style = 2
  picture = "jx_pacific"
  persistent = yes
  action = {
-  name = JX_r15_enemy_australia_cancelled_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_AUSTRALIA_CLOSED NOT = { flag = JX_R15_E_AUSTRALIA_FORMED flag = JX_R15_E_AUSTRALIA_CANCEL_TOLD } }
   command = { trigger = { flag = JX_R15_E_AUSTRALIA_CLOSED NOT = { flag = JX_R15_E_AUSTRALIA_FORMED flag = JX_R15_E_AUSTRALIA_CANCEL_TOLD } } type = setflag which = JX_R14_EXEC_716 }
@@ -620473,7 +624051,14 @@ event = {
   command = { trigger = { flag = JX_R15_E_AUSTRALIA_ORDERED NOT = { flag = JX_R15_E_AUSTRALIA_CLOSED } flag = JX_TIME_28602953_120 NOT = { exists = AST } } type = setflag which = JX_R14_EXEC_717 }
   command = { trigger = { flag = JX_R14_EXEC_717 } type = setflag which = JX_R15_E_AUSTRALIA_CLOSED }
   command = { trigger = { flag = JX_R14_EXEC_717 } type = setflag which = JX_R15_E_AUSTRALIA_GOVERNMENT_GONE }
-  command = { trigger = { flag = JX_R14_EXEC_717 } type = event which = 28602958 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   exists = MAN  } } type = event which = 28602958 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602958 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602958 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602958 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602958 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602958 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602958 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_717 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602958 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_717 }
  }
  action = {
@@ -621427,7 +625012,14 @@ type = event
 which = 28603089
 where = ENG
 when = 150 }
-  command = { trigger = { flag = JX_R14_EXEC_720 } type = event which = 28602964 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   exists = MAN  } } type = event which = 28602964 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602964 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602964 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602964 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602964 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602964 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602964 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602964 where = INO when = 1 }
   command = { trigger = { AND = { flag = JX_R14_EXEC_720 } AND = {   exists = ENG  } } type = event which = 28603090 where = ENG when = 151 }
   command = { type = clrflag which = JX_R14_EXEC_720 }
  }
@@ -621468,7 +625060,14 @@ event = {
   command = { trigger = { flag = JX_R15_E_OCEAN_SEEN NOT = { flag = JX_R15_E_OCEAN_ORDERED flag = JX_R15_E_OCEAN_CLOSED } flag = JX_TIME_28602960_30 NOT = { AND = { flag = JX_ACTIVE exists = JAP NOT = { ai = JAP ispuppet = JAP } exists = ENG war = { country = JAP country = ENG } ai = ENG NOT = { puppet = { country = ENG country = JAP } } year = 1941 flag = JX_PACIFIC OR = { control = { province = 1432 data = JAP } AND = { exists = MLY puppet = { country = MLY country = JAP } control = { province = 1432 data = MLY } NOT = { war = { country = JAP country = MLY } } } AND = { exists = U75 puppet = { country = U75 country = JAP } control = { province = 1432 data = U75 } NOT = { war = { country = JAP country = U75 } } } } OR = { control = { province = 1511 data = JAP } AND = { exists = IND puppet = { country = IND country = JAP } control = { province = 1511 data = IND } NOT = { war = { country = JAP country = IND } } } AND = { exists = U83 puppet = { country = U83 country = JAP } control = { province = 1511 data = U83 } NOT = { war = { country = JAP country = U83 } } } } } } } type = setflag which = JX_R14_EXEC_721 }
   command = { trigger = { flag = JX_R14_EXEC_721 } type = setflag which = JX_R15_E_OCEAN_CLOSED }
   command = { trigger = { flag = JX_R14_EXEC_721 } type = setflag which = JX_R15_E_OCEAN_NOT_FUNDED }
-  command = { trigger = { flag = JX_R14_EXEC_721 } type = event which = 28602967 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   exists = MAN  } } type = event which = 28602967 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602967 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602967 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602967 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602967 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602967 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602967 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_721 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602967 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_721 }
  }
 }
@@ -621476,24 +625075,23 @@ event = {
 
 ### 28602964: Britain gathers an Indian Ocean force
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-Britain has paid for three Infantry divisions, four Destroyer flotillas and two transport flotillas. Training and fitting-out take 150 days. New equipment must be researched, and a safe assembly base must remain available. A continuing Japanese war is required; otherwise the enemy receives its payment back. The order is limited.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_ocean_ordered:
 event = {
  id = 28602964
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_ocean_ordered_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_ocean_ordered_DESC
  style = 2
  picture = "jx_army"
  persistent = yes
  action = {
-  name = JX_r15_enemy_ocean_ordered_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_OCEAN_ORDERED NOT = { flag = JX_R15_E_OCEAN_ORDER_TOLD } }
   command = { trigger = { flag = JX_R15_E_OCEAN_ORDERED NOT = { flag = JX_R15_E_OCEAN_ORDER_TOLD } } type = setflag which = JX_R14_EXEC_722 }
@@ -621622,7 +625220,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_723 } type = setflag which = JX_R15_E_OCEAN_FORMED }
   command = { trigger = { flag = JX_R14_EXEC_723 } type = setflag which = JX_R15_E_OCEAN_SITE_1053 }
   command = { trigger = { flag = JX_R14_EXEC_723 } type = setflag which = JX_R15_E_OCEAN_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_723 } type = event which = 28602966 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   exists = MAN  } } type = event which = 28602966 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602966 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602966 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602966 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602966 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602966 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602966 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_723 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602966 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_723 }
  }
  action = {
@@ -621637,7 +625242,14 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_724 } type = metalpool value = 1500 }
   command = { trigger = { flag = JX_R14_EXEC_724 } type = setflag which = JX_R15_E_OCEAN_REFUNDED }
   command = { trigger = { flag = JX_R14_EXEC_724 } type = setflag which = JX_R15_E_OCEAN_CLOSED }
-  command = { trigger = { flag = JX_R14_EXEC_724 } type = event which = 28602967 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   exists = MAN  } } type = event which = 28602967 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602967 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602967 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602967 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602967 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602967 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602967 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_724 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602967 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_724 }
  }
  action = {
@@ -621651,24 +625263,23 @@ event = {
 
 ### 28602966: Britain gathers an Indian Ocean force
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-Britain has completed three Infantry divisions, four Destroyer flotillas and two transport flotillas. They formed at the stated rear base with their newest researched equipment. They need normal organisation recovery, oil and supplies. Their fleets and missions remain under the enemy command.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_ocean_arrived:
 event = {
  id = 28602966
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_ocean_arrived_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_ocean_arrived_DESC
  style = 2
  picture = "jx_army"
  persistent = yes
  action = {
-  name = JX_r15_enemy_ocean_arrived_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_OCEAN_FORMED NOT = { flag = JX_R15_E_OCEAN_ARRIVAL_TOLD } flag = JX_R15_E_OCEAN_SITE_1053 }
   command = { trigger = { flag = JX_R15_E_OCEAN_FORMED NOT = { flag = JX_R15_E_OCEAN_ARRIVAL_TOLD } flag = JX_R15_E_OCEAN_SITE_1053 } type = setflag which = JX_R14_EXEC_725 }
@@ -621688,24 +625299,23 @@ event = {
 
 ### 28602967: Britain gathers an Indian Ocean force
 
-Country: JAP. Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
+Country: . Module: r15_enemy. Earliest year: 1941. Triggered receiver: True. Persistent: True.
 
-This exceptional enemy order produced no new formations. Its budget or safe bases were unavailable, the war changed, or the government ceased to exist. If a surviving government had already paid, its full investment was returned. Normal enemy production and operations continue.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r15_enemy_ocean_cancelled:
 event = {
  id = 28602967
  random = no
- country = JAP
  save_date = yes
- name = JX_r15_enemy_ocean_cancelled_NAME
+ name = "AI_EVENT"
  desc = JX_r15_enemy_ocean_cancelled_DESC
  style = 2
  picture = "jx_pacific"
  persistent = yes
  action = {
-  name = JX_r15_enemy_ocean_cancelled_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   trigger = { flag = JX_R15_E_OCEAN_CLOSED NOT = { flag = JX_R15_E_OCEAN_FORMED flag = JX_R15_E_OCEAN_CANCEL_TOLD } }
   command = { trigger = { flag = JX_R15_E_OCEAN_CLOSED NOT = { flag = JX_R15_E_OCEAN_FORMED flag = JX_R15_E_OCEAN_CANCEL_TOLD } } type = setflag which = JX_R14_EXEC_726 }
@@ -621745,7 +625355,14 @@ event = {
   command = { trigger = { flag = JX_R15_E_OCEAN_ORDERED NOT = { flag = JX_R15_E_OCEAN_CLOSED } flag = JX_TIME_28602962_150 NOT = { exists = ENG } } type = setflag which = JX_R14_EXEC_727 }
   command = { trigger = { flag = JX_R14_EXEC_727 } type = setflag which = JX_R15_E_OCEAN_CLOSED }
   command = { trigger = { flag = JX_R14_EXEC_727 } type = setflag which = JX_R15_E_OCEAN_GOVERNMENT_GONE }
-  command = { trigger = { flag = JX_R14_EXEC_727 } type = event which = 28602967 where = JAP when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   exists = MAN  } } type = event which = 28602967 where = MAN when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } exists = USA  } } type = event which = 28602967 where = USA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } exists = ENG  } } type = event which = 28602967 where = ENG when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } exists = GER  } } type = event which = 28602967 where = GER when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } exists = ITA  } } type = event which = 28602967 where = ITA when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } exists = SOV  } } type = event which = 28602967 where = SOV when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } exists = PHI  } } type = event which = 28602967 where = PHI when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_727 } AND = {   NOT = { exists = MAN } NOT = { exists = USA } NOT = { exists = ENG } NOT = { exists = GER } NOT = { exists = ITA } NOT = { exists = SOV } NOT = { exists = PHI } exists = INO  } } type = event which = 28602967 where = INO when = 1 }
   command = { type = clrflag which = JX_R14_EXEC_727 }
  }
  action = {
@@ -628437,11 +632054,11 @@ event = {
 }
 ```
 
-### 28603147: India accepts the selected agreement
+### 28603147: India's new government
 
 Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The successor government is ready. Apply the relationship chosen in the original settlement. The local government will then confirm access and any reserved Bombay base. No other Japanese war ends.
+The Indian government takes office under the terms already selected. Any reserved Bombay base follows under the same agreement. Japan's other wars continue.
 
 ```text
 # r16_ind_confirm:
@@ -628461,15 +632078,9 @@ event = {
  action = {
   name = JX_r16_ind_confirm_A0
   ai_chance = 100
-  trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_PUPPET }
   command = { trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_PUPPET } type = make_puppet which = IND }
   command = { trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_PUPPET } type = access which = IND }
   command = { trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_PUPPET } type = setflag which = JX_R16_IND_FINAL }
- }
- action = {
-  name = JX_r16_ind_confirm_A1
-  ai_chance = 100
-  trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_NEUTRAL }
   command = { trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_NEUTRAL } type = access which = IND }
   command = { trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } exists = IND NOT = { exists = U02 flag = JX_R16_IND_FINAL war = { country = JAP country = IND } } flag = JX_india_NEUTRAL } type = setflag which = JX_R16_IND_FINAL }
  }
@@ -628567,35 +632178,27 @@ event = {
 
 ### 28603151: A settlement for China has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_china_late:
 event = {
  id = 28603151
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_china_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_china_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } flag = JX_R16_china_LATE NOT = { flag = JX_R16_china_TOLD } }
+ trigger = { ai = yes flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } flag = JX_R16_china_LATE NOT = { flag = JX_R16_china_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_china_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_china_TOLD }
- }
- action = {
-  name = JX_r16_china_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_china_PENDING }
-  command = { type = setflag which = JX_china_DISMISSED }
   command = { type = setflag which = JX_R16_china_TOLD }
  }
 }
@@ -628628,35 +632231,27 @@ event = {
 
 ### 28603153: A settlement for India has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-India must exist under the selected relationship, the Raj must have withdrawn, and any reserved Bombay base must be Japanese-owned. Those terms are not all confirmed. Leave the agreement pending or end it permanently. Current borders and other Japanese wars remain.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_india_late:
 event = {
  id = 28603153
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_india_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_india_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } flag = JX_R16_india_LATE NOT = { flag = JX_R16_india_TOLD } }
+ trigger = { ai = yes flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED flag = JX_india_DISMISSED } flag = JX_R16_india_LATE NOT = { flag = JX_R16_india_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_india_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_india_TOLD }
- }
- action = {
-  name = JX_r16_india_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_india_PENDING }
-  command = { type = setflag which = JX_india_DISMISSED }
   command = { type = setflag which = JX_R16_india_TOLD }
  }
 }
@@ -628689,35 +632284,27 @@ event = {
 
 ### 28603155: A settlement for the Philippines has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_philippines_late:
 event = {
  id = 28603155
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_philippines_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_philippines_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } flag = JX_R16_philippines_LATE NOT = { flag = JX_R16_philippines_TOLD } }
+ trigger = { ai = yes flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } flag = JX_R16_philippines_LATE NOT = { flag = JX_R16_philippines_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_philippines_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_philippines_TOLD }
- }
- action = {
-  name = JX_r16_philippines_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_philippines_PENDING }
-  command = { type = setflag which = JX_philippines_DISMISSED }
   command = { type = setflag which = JX_R16_philippines_TOLD }
  }
 }
@@ -628750,35 +632337,27 @@ event = {
 
 ### 28603157: A settlement for Malaya has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_malaya_late:
 event = {
  id = 28603157
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_malaya_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_malaya_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } flag = JX_R16_malaya_LATE NOT = { flag = JX_R16_malaya_TOLD } }
+ trigger = { ai = yes flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } flag = JX_R16_malaya_LATE NOT = { flag = JX_R16_malaya_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_malaya_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_malaya_TOLD }
- }
- action = {
-  name = JX_r16_malaya_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_malaya_PENDING }
-  command = { type = setflag which = JX_malaya_DISMISSED }
   command = { type = setflag which = JX_R16_malaya_TOLD }
  }
 }
@@ -628811,35 +632390,27 @@ event = {
 
 ### 28603159: A settlement for Brunei has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_brunei_late:
 event = {
  id = 28603159
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_brunei_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_brunei_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } flag = JX_R16_brunei_LATE NOT = { flag = JX_R16_brunei_TOLD } }
+ trigger = { ai = yes flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } flag = JX_R16_brunei_LATE NOT = { flag = JX_R16_brunei_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_brunei_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_brunei_TOLD }
- }
- action = {
-  name = JX_r16_brunei_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_brunei_PENDING }
-  command = { type = setflag which = JX_brunei_DISMISSED }
   command = { type = setflag which = JX_R16_brunei_TOLD }
  }
 }
@@ -628872,35 +632443,27 @@ event = {
 
 ### 28603161: A settlement for Sarawak has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_sarawak_late:
 event = {
  id = 28603161
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_sarawak_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_sarawak_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } flag = JX_R16_sarawak_LATE NOT = { flag = JX_R16_sarawak_TOLD } }
+ trigger = { ai = yes flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } flag = JX_R16_sarawak_LATE NOT = { flag = JX_R16_sarawak_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_sarawak_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_sarawak_TOLD }
- }
- action = {
-  name = JX_r16_sarawak_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_sarawak_PENDING }
-  command = { type = setflag which = JX_sarawak_DISMISSED }
   command = { type = setflag which = JX_R16_sarawak_TOLD }
  }
 }
@@ -628933,35 +632496,27 @@ event = {
 
 ### 28603163: A settlement for Thailand has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_thailand_late:
 event = {
  id = 28603163
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_thailand_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_thailand_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } flag = JX_R16_thailand_LATE NOT = { flag = JX_R16_thailand_TOLD } }
+ trigger = { ai = yes flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } flag = JX_R16_thailand_LATE NOT = { flag = JX_R16_thailand_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_thailand_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_thailand_TOLD }
- }
- action = {
-  name = JX_r16_thailand_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_thailand_PENDING }
-  command = { type = setflag which = JX_thailand_DISMISSED }
   command = { type = setflag which = JX_R16_thailand_TOLD }
  }
 }
@@ -628994,35 +632549,27 @@ event = {
 
 ### 28603165: A settlement for Burma has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_burma_late:
 event = {
  id = 28603165
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_burma_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_burma_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } flag = JX_R16_burma_LATE NOT = { flag = JX_R16_burma_TOLD } }
+ trigger = { ai = yes flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } flag = JX_R16_burma_LATE NOT = { flag = JX_R16_burma_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_burma_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_burma_TOLD }
- }
- action = {
-  name = JX_r16_burma_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_burma_PENDING }
-  command = { type = setflag which = JX_burma_DISMISSED }
   command = { type = setflag which = JX_R16_burma_TOLD }
  }
 }
@@ -629055,35 +632602,27 @@ event = {
 
 ### 28603167: A settlement for Australia has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_australia_late:
 event = {
  id = 28603167
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_australia_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_australia_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } flag = JX_R16_australia_LATE NOT = { flag = JX_R16_australia_TOLD } }
+ trigger = { ai = yes flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } flag = JX_R16_australia_LATE NOT = { flag = JX_R16_australia_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_australia_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_australia_TOLD }
- }
- action = {
-  name = JX_r16_australia_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_australia_PENDING }
-  command = { type = setflag which = JX_australia_DISMISSED }
   command = { type = setflag which = JX_R16_australia_TOLD }
  }
 }
@@ -629116,35 +632655,27 @@ event = {
 
 ### 28603169: A settlement for New Zealand has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_newzealand_late:
 event = {
  id = 28603169
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_newzealand_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_newzealand_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } flag = JX_R16_newzealand_LATE NOT = { flag = JX_R16_newzealand_TOLD } }
+ trigger = { ai = yes flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } flag = JX_R16_newzealand_LATE NOT = { flag = JX_R16_newzealand_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_newzealand_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_newzealand_TOLD }
- }
- action = {
-  name = JX_r16_newzealand_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_newzealand_PENDING }
-  command = { type = setflag which = JX_newzealand_DISMISSED }
   command = { type = setflag which = JX_R16_newzealand_TOLD }
  }
 }
@@ -629177,35 +632708,27 @@ event = {
 
 ### 28603171: A settlement for Persia has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_persia_late:
 event = {
  id = 28603171
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_persia_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_persia_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } flag = JX_R16_persia_LATE NOT = { flag = JX_R16_persia_TOLD } }
+ trigger = { ai = yes flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } flag = JX_R16_persia_LATE NOT = { flag = JX_R16_persia_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_persia_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_persia_TOLD }
- }
- action = {
-  name = JX_r16_persia_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_persia_PENDING }
-  command = { type = setflag which = JX_persia_DISMISSED }
   command = { type = setflag which = JX_R16_persia_TOLD }
  }
 }
@@ -629238,35 +632761,27 @@ event = {
 
 ### 28603173: A settlement for Iraq has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_iraq_late:
 event = {
  id = 28603173
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_iraq_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_iraq_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } flag = JX_R16_iraq_LATE NOT = { flag = JX_R16_iraq_TOLD } }
+ trigger = { ai = yes flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } flag = JX_R16_iraq_LATE NOT = { flag = JX_R16_iraq_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_iraq_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_iraq_TOLD }
- }
- action = {
-  name = JX_r16_iraq_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_iraq_PENDING }
-  command = { type = setflag which = JX_iraq_DISMISSED }
   command = { type = setflag which = JX_R16_iraq_TOLD }
  }
 }
@@ -629299,35 +632814,27 @@ event = {
 
 ### 28603175: A settlement for Egypt has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_egypt_late:
 event = {
  id = 28603175
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_egypt_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_egypt_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } flag = JX_R16_egypt_LATE NOT = { flag = JX_R16_egypt_TOLD } }
+ trigger = { ai = yes flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } flag = JX_R16_egypt_LATE NOT = { flag = JX_R16_egypt_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_egypt_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_egypt_TOLD }
- }
- action = {
-  name = JX_r16_egypt_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_egypt_PENDING }
-  command = { type = setflag which = JX_egypt_DISMISSED }
   command = { type = setflag which = JX_R16_egypt_TOLD }
  }
 }
@@ -629360,35 +632867,27 @@ event = {
 
 ### 28603177: A settlement for Indonesia has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_indonesia_late:
 event = {
  id = 28603177
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_indonesia_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_indonesia_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } flag = JX_R16_indonesia_LATE NOT = { flag = JX_R16_indonesia_TOLD } }
+ trigger = { ai = yes flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } flag = JX_R16_indonesia_LATE NOT = { flag = JX_R16_indonesia_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_indonesia_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_indonesia_TOLD }
- }
- action = {
-  name = JX_r16_indonesia_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_indonesia_PENDING }
-  command = { type = setflag which = JX_indonesia_DISMISSED }
   command = { type = setflag which = JX_R16_indonesia_TOLD }
  }
 }
@@ -629421,35 +632920,27 @@ event = {
 
 ### 28603179: A settlement for Vietnam has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_vietnam_late:
 event = {
  id = 28603179
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_vietnam_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_vietnam_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } flag = JX_R16_vietnam_LATE NOT = { flag = JX_R16_vietnam_TOLD } }
+ trigger = { ai = yes flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } flag = JX_R16_vietnam_LATE NOT = { flag = JX_R16_vietnam_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_vietnam_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_vietnam_TOLD }
- }
- action = {
-  name = JX_r16_vietnam_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_vietnam_PENDING }
-  command = { type = setflag which = JX_vietnam_DISMISSED }
   command = { type = setflag which = JX_R16_vietnam_TOLD }
  }
 }
@@ -629482,35 +632973,27 @@ event = {
 
 ### 28603181: A settlement for Laos has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_laos_late:
 event = {
  id = 28603181
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_laos_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_laos_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } flag = JX_R16_laos_LATE NOT = { flag = JX_R16_laos_TOLD } }
+ trigger = { ai = yes flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } flag = JX_R16_laos_LATE NOT = { flag = JX_R16_laos_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_laos_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
-  command = { type = setflag which = JX_R16_laos_TOLD }
- }
- action = {
-  name = JX_r16_laos_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_laos_PENDING }
-  command = { type = setflag which = JX_laos_DISMISSED }
   command = { type = setflag which = JX_R16_laos_TOLD }
  }
 }
@@ -629543,36 +633026,136 @@ event = {
 
 ### 28603183: A settlement for Cambodia has not completed
 
-Country: JAP. Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
-The selected government or reserved bases have not all been confirmed. Existing borders and relationships remain. Leave the agreement pending or end it permanently. Negotiations will wait for your instructions.
+Technical follow-up; it can appear in a human campaign and has localised text.
 
 ```text
 # r16_cambodia_late:
 event = {
  id = 28603183
  random = no
- country = JAP
  save_date = yes
- name = JX_r16_cambodia_late_NAME
+ name = "AI_EVENT"
  desc = JX_r16_cambodia_late_DESC
  style = 2
  picture = "jx_naval"
- trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } flag = JX_R16_cambodia_LATE NOT = { flag = JX_R16_cambodia_TOLD } }
+ trigger = { ai = yes flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } flag = JX_R16_cambodia_LATE NOT = { flag = JX_R16_cambodia_TOLD } }
  date = { day = 0 month = january year = 1933 }
  offset = 1
  deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_cambodia_late_A0
+  name = ACTION_NAME_OK
   ai_chance = 100
   command = { type = setflag which = JX_R16_cambodia_TOLD }
  }
+}
+```
+
+### 28603184: Country agreements
+
+Country: . Module: settlements. Earliest year: 1933. Triggered receiver: False. Persistent: True.
+
+Technical follow-up; it can appear in a human campaign and has localised text.
+
+```text
+# r161_country_checks:
+event = {
+ id = 28603184
+ random = no
+ save_date = yes
+ name = "AI_EVENT"
+ desc = JX_r161_country_checks_DESC
+ style = 2
+ picture = "jx_naval"
+ persistent = yes
+ trigger = { ai = yes flag = JX_ACTIVE OR = { AND = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } AND = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } AND = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } AND = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } AND = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } AND = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } AND = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } AND = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } AND = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } AND = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } AND = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } AND = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } AND = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } AND = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } AND = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } AND = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } } }
+ date = { day = 0 month = january year = 1933 }
+ offset = 1
+ deathdate = { day = 29 month = december year = 1950 }
  action = {
-  name = JX_r16_cambodia_late_A1
-  ai_chance = 0
-  command = { type = clrflag which = JX_cambodia_PENDING }
-  command = { type = setflag which = JX_cambodia_DISMISSED }
-  command = { type = setflag which = JX_R16_cambodia_TOLD }
+  name = ACTION_NAME_OK
+  ai_chance = 100
+  command = { trigger = { flag = JX_china_PENDING NOT = { flag = JX_china_SETTLED flag = JX_china_DISMISSED } exists = U87 OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL access = { country = U87 country = JAP } access = { country = JAP country = U87 } } } NOT = { war = { country = JAP country = U87 } } OR = { AND = { flag = JX_china_PUPPET puppet = { country = U87 country = JAP } } AND = { flag = JX_china_NEUTRAL NOT = { ispuppet = U87 alliance = { country = JAP country = U87 } } } } OR = { NOT = { flag = JX_china_BASES } NOT = { flag = JX_china_HELD_1338 } owned = { province = 1338 data = JAP } } } type = setflag which = JX_R14_EXEC_1348 }
+  command = { trigger = { flag = JX_R14_EXEC_1348 } type = setflag which = JX_china_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1348 } type = clrflag which = JX_china_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1348 } type = setflag which = JX_china_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1348 }
+  command = { trigger = { flag = JX_philippines_PENDING NOT = { flag = JX_philippines_SETTLED flag = JX_philippines_DISMISSED } exists = PHI OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL access = { country = PHI country = JAP } access = { country = JAP country = PHI } } } NOT = { war = { country = JAP country = PHI } } OR = { AND = { flag = JX_philippines_PUPPET puppet = { country = PHI country = JAP } } AND = { flag = JX_philippines_NEUTRAL NOT = { ispuppet = PHI alliance = { country = JAP country = PHI } } } } OR = { NOT = { flag = JX_philippines_BASES } NOT = { flag = JX_philippines_HELD_1565 } owned = { province = 1565 data = JAP } } } type = setflag which = JX_R14_EXEC_1350 }
+  command = { trigger = { flag = JX_R14_EXEC_1350 } type = setflag which = JX_philippines_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1350 } type = clrflag which = JX_philippines_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1350 } type = setflag which = JX_philippines_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1350 }
+  command = { trigger = { flag = JX_malaya_PENDING NOT = { flag = JX_malaya_SETTLED flag = JX_malaya_DISMISSED } exists = MLY OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL access = { country = MLY country = JAP } access = { country = JAP country = MLY } } } NOT = { war = { country = JAP country = MLY } } OR = { AND = { flag = JX_malaya_PUPPET puppet = { country = MLY country = JAP } } AND = { flag = JX_malaya_NEUTRAL NOT = { ispuppet = MLY alliance = { country = JAP country = MLY } } } } OR = { NOT = { flag = JX_malaya_BASES } NOT = { flag = JX_malaya_HELD_1432 } owned = { province = 1432 data = JAP } } } type = setflag which = JX_R14_EXEC_1352 }
+  command = { trigger = { flag = JX_R14_EXEC_1352 } type = setflag which = JX_malaya_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1352 } type = clrflag which = JX_malaya_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1352 } type = setflag which = JX_malaya_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1352 }
+  command = { trigger = { flag = JX_brunei_PENDING NOT = { flag = JX_brunei_SETTLED flag = JX_brunei_DISMISSED } exists = BRU OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL access = { country = BRU country = JAP } access = { country = JAP country = BRU } } } NOT = { war = { country = JAP country = BRU } } OR = { AND = { flag = JX_brunei_PUPPET puppet = { country = BRU country = JAP } } AND = { flag = JX_brunei_NEUTRAL NOT = { ispuppet = BRU alliance = { country = JAP country = BRU } } } } } type = setflag which = JX_R14_EXEC_1354 }
+  command = { trigger = { flag = JX_R14_EXEC_1354 } type = setflag which = JX_brunei_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1354 } type = clrflag which = JX_brunei_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1354 } type = setflag which = JX_brunei_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1354 }
+  command = { trigger = { flag = JX_sarawak_PENDING NOT = { flag = JX_sarawak_SETTLED flag = JX_sarawak_DISMISSED } exists = SAR OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL access = { country = SAR country = JAP } access = { country = JAP country = SAR } } } NOT = { war = { country = JAP country = SAR } } OR = { AND = { flag = JX_sarawak_PUPPET puppet = { country = SAR country = JAP } } AND = { flag = JX_sarawak_NEUTRAL NOT = { ispuppet = SAR alliance = { country = JAP country = SAR } } } } } type = setflag which = JX_R14_EXEC_1356 }
+  command = { trigger = { flag = JX_R14_EXEC_1356 } type = setflag which = JX_sarawak_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1356 } type = clrflag which = JX_sarawak_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1356 } type = setflag which = JX_sarawak_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1356 }
+  command = { trigger = { flag = JX_thailand_PENDING NOT = { flag = JX_thailand_SETTLED flag = JX_thailand_DISMISSED } exists = SIA OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL access = { country = SIA country = JAP } access = { country = JAP country = SIA } } } NOT = { war = { country = JAP country = SIA } } OR = { AND = { flag = JX_thailand_PUPPET puppet = { country = SIA country = JAP } } AND = { flag = JX_thailand_NEUTRAL NOT = { ispuppet = SIA alliance = { country = JAP country = SIA } } } } } type = setflag which = JX_R14_EXEC_1358 }
+  command = { trigger = { flag = JX_R14_EXEC_1358 } type = setflag which = JX_thailand_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1358 } type = clrflag which = JX_thailand_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1358 } type = setflag which = JX_thailand_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1358 }
+  command = { trigger = { flag = JX_burma_PENDING NOT = { flag = JX_burma_SETTLED flag = JX_burma_DISMISSED } exists = BUR OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL access = { country = BUR country = JAP } access = { country = JAP country = BUR } } } NOT = { war = { country = JAP country = BUR } } OR = { AND = { flag = JX_burma_PUPPET puppet = { country = BUR country = JAP } } AND = { flag = JX_burma_NEUTRAL NOT = { ispuppet = BUR alliance = { country = JAP country = BUR } } } } } type = setflag which = JX_R14_EXEC_1360 }
+  command = { trigger = { flag = JX_R14_EXEC_1360 } type = setflag which = JX_burma_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1360 } type = clrflag which = JX_burma_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1360 } type = setflag which = JX_burma_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1360 }
+  command = { trigger = { flag = JX_australia_PENDING NOT = { flag = JX_australia_SETTLED flag = JX_australia_DISMISSED } exists = AST OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL access = { country = AST country = JAP } access = { country = JAP country = AST } } } NOT = { war = { country = JAP country = AST } } OR = { AND = { flag = JX_australia_PUPPET puppet = { country = AST country = JAP } } AND = { flag = JX_australia_NEUTRAL NOT = { ispuppet = AST alliance = { country = JAP country = AST } } } } OR = { NOT = { flag = JX_australia_BASES } NOT = { flag = JX_australia_HELD_1705 } owned = { province = 1705 data = JAP } } } type = setflag which = JX_R14_EXEC_1362 }
+  command = { trigger = { flag = JX_R14_EXEC_1362 } type = setflag which = JX_australia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1362 } type = clrflag which = JX_australia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1362 } type = setflag which = JX_australia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1362 }
+  command = { trigger = { flag = JX_newzealand_PENDING NOT = { flag = JX_newzealand_SETTLED flag = JX_newzealand_DISMISSED } exists = NZL OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL access = { country = NZL country = JAP } access = { country = JAP country = NZL } } } NOT = { war = { country = JAP country = NZL } } OR = { AND = { flag = JX_newzealand_PUPPET puppet = { country = NZL country = JAP } } AND = { flag = JX_newzealand_NEUTRAL NOT = { ispuppet = NZL alliance = { country = JAP country = NZL } } } } } type = setflag which = JX_R14_EXEC_1364 }
+  command = { trigger = { flag = JX_R14_EXEC_1364 } type = setflag which = JX_newzealand_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1364 } type = clrflag which = JX_newzealand_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1364 } type = setflag which = JX_newzealand_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1364 }
+  command = { trigger = { flag = JX_persia_PENDING NOT = { flag = JX_persia_SETTLED flag = JX_persia_DISMISSED } exists = PER OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL access = { country = PER country = JAP } access = { country = JAP country = PER } } } NOT = { war = { country = JAP country = PER } } OR = { AND = { flag = JX_persia_PUPPET puppet = { country = PER country = JAP } } AND = { flag = JX_persia_NEUTRAL NOT = { ispuppet = PER alliance = { country = JAP country = PER } } } } } type = setflag which = JX_R14_EXEC_1366 }
+  command = { trigger = { flag = JX_R14_EXEC_1366 } type = setflag which = JX_persia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1366 } type = clrflag which = JX_persia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1366 } type = setflag which = JX_persia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1366 }
+  command = { trigger = { flag = JX_iraq_PENDING NOT = { flag = JX_iraq_SETTLED flag = JX_iraq_DISMISSED } exists = IRQ OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL access = { country = IRQ country = JAP } access = { country = JAP country = IRQ } } } NOT = { war = { country = JAP country = IRQ } } OR = { AND = { flag = JX_iraq_PUPPET puppet = { country = IRQ country = JAP } } AND = { flag = JX_iraq_NEUTRAL NOT = { ispuppet = IRQ alliance = { country = JAP country = IRQ } } } } } type = setflag which = JX_R14_EXEC_1368 }
+  command = { trigger = { flag = JX_R14_EXEC_1368 } type = setflag which = JX_iraq_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1368 } type = clrflag which = JX_iraq_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1368 } type = setflag which = JX_iraq_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1368 }
+  command = { trigger = { flag = JX_egypt_PENDING NOT = { flag = JX_egypt_SETTLED flag = JX_egypt_DISMISSED } exists = EGY OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL access = { country = EGY country = JAP } access = { country = JAP country = EGY } } } NOT = { war = { country = JAP country = EGY } } OR = { AND = { flag = JX_egypt_PUPPET puppet = { country = EGY country = JAP } } AND = { flag = JX_egypt_NEUTRAL NOT = { ispuppet = EGY alliance = { country = JAP country = EGY } } } } } type = setflag which = JX_R14_EXEC_1370 }
+  command = { trigger = { flag = JX_R14_EXEC_1370 } type = setflag which = JX_egypt_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1370 } type = clrflag which = JX_egypt_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1370 } type = setflag which = JX_egypt_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1370 }
+  command = { trigger = { flag = JX_indonesia_PENDING NOT = { flag = JX_indonesia_SETTLED flag = JX_indonesia_DISMISSED } exists = INO OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL access = { country = INO country = JAP } access = { country = JAP country = INO } } } NOT = { war = { country = JAP country = INO } } OR = { AND = { flag = JX_indonesia_PUPPET puppet = { country = INO country = JAP } } AND = { flag = JX_indonesia_NEUTRAL NOT = { ispuppet = INO alliance = { country = JAP country = INO } } } } OR = { NOT = { flag = JX_indonesia_BASES } NOT = { flag = JX_indonesia_HELD_1653 } owned = { province = 1653 data = JAP } } } type = setflag which = JX_R14_EXEC_1372 }
+  command = { trigger = { flag = JX_R14_EXEC_1372 } type = setflag which = JX_indonesia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1372 } type = clrflag which = JX_indonesia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1372 } type = setflag which = JX_indonesia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1372 }
+  command = { trigger = { flag = JX_vietnam_PENDING NOT = { flag = JX_vietnam_SETTLED flag = JX_vietnam_DISMISSED } exists = VIE OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL access = { country = VIE country = JAP } access = { country = JAP country = VIE } } } NOT = { war = { country = JAP country = VIE } } OR = { AND = { flag = JX_vietnam_PUPPET puppet = { country = VIE country = JAP } } AND = { flag = JX_vietnam_NEUTRAL NOT = { ispuppet = VIE alliance = { country = JAP country = VIE } } } } OR = { NOT = { flag = JX_vietnam_BASES } NOT = { flag = JX_vietnam_HELD_1399 } owned = { province = 1399 data = JAP } } } type = setflag which = JX_R14_EXEC_1374 }
+  command = { trigger = { flag = JX_R14_EXEC_1374 } type = setflag which = JX_vietnam_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1374 } type = clrflag which = JX_vietnam_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1374 } type = setflag which = JX_vietnam_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1374 }
+  command = { trigger = { flag = JX_laos_PENDING NOT = { flag = JX_laos_SETTLED flag = JX_laos_DISMISSED } exists = LAO OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL access = { country = LAO country = JAP } access = { country = JAP country = LAO } } } NOT = { war = { country = JAP country = LAO } } OR = { AND = { flag = JX_laos_PUPPET puppet = { country = LAO country = JAP } } AND = { flag = JX_laos_NEUTRAL NOT = { ispuppet = LAO alliance = { country = JAP country = LAO } } } } } type = setflag which = JX_R14_EXEC_1376 }
+  command = { trigger = { flag = JX_R14_EXEC_1376 } type = setflag which = JX_laos_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1376 } type = clrflag which = JX_laos_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1376 } type = setflag which = JX_laos_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1376 }
+  command = { trigger = { flag = JX_cambodia_PENDING NOT = { flag = JX_cambodia_SETTLED flag = JX_cambodia_DISMISSED } exists = CMB OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL access = { country = CMB country = JAP } access = { country = JAP country = CMB } } } NOT = { war = { country = JAP country = CMB } } OR = { AND = { flag = JX_cambodia_PUPPET puppet = { country = CMB country = JAP } } AND = { flag = JX_cambodia_NEUTRAL NOT = { ispuppet = CMB alliance = { country = JAP country = CMB } } } } } type = setflag which = JX_R14_EXEC_1378 }
+  command = { trigger = { flag = JX_R14_EXEC_1378 } type = setflag which = JX_cambodia_SETTLED }
+  command = { trigger = { flag = JX_R14_EXEC_1378 } type = clrflag which = JX_cambodia_PENDING }
+  command = { trigger = { flag = JX_R14_EXEC_1378 } type = setflag which = JX_cambodia_ANNOUNCED }
+  command = { type = clrflag which = JX_R14_EXEC_1378 }
  }
 }
 ```

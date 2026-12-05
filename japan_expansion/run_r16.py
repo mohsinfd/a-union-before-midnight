@@ -33,7 +33,8 @@ for unit,info in a.ATTACHMENTS.items():
  for i,year in enumerate(info['years']):tooltip_safety.check_payload(rows['JX_'+unit+'_DESC'],info['name']+' '+str(year)+' ('+info['short']+'-'+str(i+1)+')')
 for unit,info in d.CLASSES.items():
  for i,name in enumerate(info['model_names']):tooltip_safety.check_payload(rows['JX_'+unit+'_DESC'],name+' ('+info['short']+'-'+str(i+1)+')')
-report=dict(version=b.VERSION,passed=True,events=len(b.EVENTS),registered_decisions=sum(e.decision for e in b.EVENTS),retained_ids=len(old),tests=r.testsRun,rendered_modules=len(modules),installed=False,game_run=False,qualification='Source and rendered-script checks. No engine execution. Live installation waits for the game to close.')
+import background_events
+report=dict(background_ui=background_events.REPORT,version=b.VERSION,passed=True,events=len(b.EVENTS),registered_decisions=sum(e.decision for e in b.EVENTS),retained_ids=len(old),tests=r.testsRun,rendered_modules=len(modules),installed=False,game_run=False,qualification='Source and rendered-script checks. No engine execution. Live installation waits for the game to close.')
 (b.HERE/'R16_COLD_AUDIT.json').write_text(json.dumps(report,indent=2))
 print(json.dumps(report),flush=True)
 if '--install' in sys.argv:

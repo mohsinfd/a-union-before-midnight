@@ -1,5 +1,5 @@
 {
-  "version": "JX 1.1 ALPHA 2 R16",
+  "version": "JX 1.1 ALPHA 2 R16.1",
   "note": "Canonical Git blob bytes; private saves excluded.",
   "files": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "sha256_git_blob_bytes": "c76fb23befd1b5ec69d09da2ae2897762b91a88bb3890d3a07708dc0317b63d9",
-      "bytes": 5400
+      "sha256_git_blob_bytes": "b65612915f5153960229c4c8c1d62736434c29895f8f3df7e792a73bdcd12630",
+      "bytes": 5397
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -134,8 +134,8 @@
     },
     {
       "path": "japan_expansion/EVENT_SPEC.md",
-      "sha256_git_blob_bytes": "016d964d1b2fc85ef45e27ff9c5ecec51ca21553f0648426b425cdcded567541",
-      "bytes": 53927238
+      "sha256_git_blob_bytes": "31325dbc122d40bd17f563c813f068ecaf7821fb2cabd8e04f1e687cb0f4e4a5",
+      "bytes": 54053908
     },
     {
       "path": "japan_expansion/FINAL_EVENT_INTEGRITY_review.py",
@@ -144,8 +144,8 @@
     },
     {
       "path": "japan_expansion/FINAL_INSTALL_REVIEW.json",
-      "sha256_git_blob_bytes": "489b37c5405df393dd484cc9fe6f734dee6a7dc84fee1dbfb9144943de5ad22c",
-      "bytes": 6026
+      "sha256_git_blob_bytes": "98f2e1b2a9f721d7466ade5c56f929ead92fa6bff5f4d876c7ad0c1f9607ab4f",
+      "bytes": 6028
     },
     {
       "path": "japan_expansion/FINAL_INSTALL_review.py",
@@ -264,8 +264,8 @@
     },
     {
       "path": "japan_expansion/PROGRESS.md",
-      "sha256_git_blob_bytes": "1e176a31db10d9774b5689795401ea562616c953354031245d725d98949ad51a",
-      "bytes": 3198
+      "sha256_git_blob_bytes": "b70f4e37fca618cd2147d368786286ccaf32a8ab21fa264beddd92c4ddf4912b",
+      "bytes": 3387
     },
     {
       "path": "japan_expansion/PURCHASE_AUDIT_1936_APRIL.json",
@@ -659,8 +659,8 @@
     },
     {
       "path": "japan_expansion/R15_INSTALL_RECEIPT.json",
-      "sha256_git_blob_bytes": "4326b10cdb85233897b9c0fbe4e5a90dcf4a297ab363b318d04948ad6261749f",
-      "bytes": 2125
+      "sha256_git_blob_bytes": "afc9b1846e72d8da70c4d092b185e996922364636a4cade3d899cdf614be2304",
+      "bytes": 5777
     },
     {
       "path": "japan_expansion/R15_README.md",
@@ -678,14 +678,19 @@
       "bytes": 5769
     },
     {
+      "path": "japan_expansion/R16_1_CHANGES.md",
+      "sha256_git_blob_bytes": "533a1809820298084ed6dc8f0c8e9d80e349e36779ced5bf683fcf2b200e534d",
+      "bytes": 1668
+    },
+    {
       "path": "japan_expansion/R16_CHANGES.md",
       "sha256_git_blob_bytes": "743302e47ca09ca9ca4d67e8adf78b69d0f1846aec4479142fa8fba78f5c867c",
       "bytes": 2127
     },
     {
       "path": "japan_expansion/R16_COLD_AUDIT.json",
-      "sha256_git_blob_bytes": "923ad3a4858d2cb315de8d6d6a6fecb3e9299083093208d348f5af400babb214",
-      "bytes": 401
+      "sha256_git_blob_bytes": "08f718c7bd67dc649e22f7205bc596d1c2a441ba40a1eb02d5574f02abac66ca",
+      "bytes": 3651
     },
     {
       "path": "japan_expansion/R16_ISSUE_REGISTER.json",
@@ -699,8 +704,8 @@
     },
     {
       "path": "japan_expansion/R16_NEW_GAME.md",
-      "sha256_git_blob_bytes": "ff8beabeee90391f8186b9733243a64c698ae1843ccd429016bc5d83142a54a5",
-      "bytes": 3300
+      "sha256_git_blob_bytes": "ad79e0f733dbceafab3b7301265f457d9df8a48296673c0a7ad22843788a6831",
+      "bytes": 3428
     },
     {
       "path": "japan_expansion/R16_SPEC.md",
@@ -719,8 +724,8 @@
     },
     {
       "path": "japan_expansion/README.md",
-      "sha256_git_blob_bytes": "dafe7ca9c5e0d0806697948eebd01077df49f55737b1a77a5c29b04475e00687",
-      "bytes": 18592
+      "sha256_git_blob_bytes": "43d1fae7fc78d8856830a604e676389010bfc70a7d469224f9bd3e283ed5d6b9",
+      "bytes": 18781
     },
     {
       "path": "japan_expansion/RECRUITMENT_review.py",
@@ -759,12 +764,12 @@
     },
     {
       "path": "japan_expansion/SPEC_SHA256.txt",
-      "sha256_git_blob_bytes": "2a24b9ea55f2199276a84e5454f42de8e997a7be13f27c8c496bb1950f5b8160",
+      "sha256_git_blob_bytes": "d27653149c825cbcf655d2672b2a66e003f806025ab17137769304f2fbc8c39d",
       "bytes": 65
     },
     {
       "path": "japan_expansion/STATIC_VALIDATION.json",
-      "sha256_git_blob_bytes": "42fc3b2008017a2bf270ef4b3fad54b427bd7fdb331938a9b93725f1359790eb",
+      "sha256_git_blob_bytes": "2dc276c097382205963142800aad2bcef524be013acdcd9be42f56f4c10c2a39",
       "bytes": 244
     },
     {
@@ -1033,6 +1038,11 @@
       "bytes": 14341
     },
     {
+      "path": "japan_expansion/background_events.py",
+      "sha256_git_blob_bytes": "fad8106af5b294dcb8bd1cb2529326add0b719b70b5780fa7319e492682a83a5",
+      "bytes": 4995
+    },
+    {
       "path": "japan_expansion/balance_b1_review.py",
       "sha256_git_blob_bytes": "16a1a560ab825965b15d1174641c1286f7e7a17c42299263618aae2a1425e56a",
       "bytes": 9078
@@ -1044,8 +1054,8 @@
     },
     {
       "path": "japan_expansion/build.py",
-      "sha256_git_blob_bytes": "57be9f3da502403c20773f8760a446abc89ee6ac85f13596e97097d1e1b74996",
-      "bytes": 47800
+      "sha256_git_blob_bytes": "c9bca186037f6407aacbf8a8d851156f501863d18d113ca1de36de6d3f161539",
+      "bytes": 47869
     },
     {
       "path": "japan_expansion/cabinet_expansion.py",
@@ -1069,8 +1079,8 @@
     },
     {
       "path": "japan_expansion/catalog.py",
-      "sha256_git_blob_bytes": "ad1a929d0661b617b6703257e8a4ed671c45c365aab33c46ac829ea1b3719e4e",
-      "bytes": 46271
+      "sha256_git_blob_bytes": "2b3bf3ac05178d75e18ac74e95ef75be0cc93188ea3f8feb23e6739d25fb4f7b",
+      "bytes": 46273
     },
     {
       "path": "japan_expansion/china_legacy_b1.json",
@@ -1144,8 +1154,8 @@
     },
     {
       "path": "japan_expansion/events.json",
-      "sha256_git_blob_bytes": "7641a1c4c9fa29d4b29b888e302c88cc7fd9d8465e9a437c2c05f17e8af4ae5b",
-      "bytes": 55252507
+      "sha256_git_blob_bytes": "d2f3587c9197f76a4693fb5e05880bb3be81095a0390ae51d675b8327f9effb6",
+      "bytes": 55373522
     },
     {
       "path": "japan_expansion/final_event_integrity.py",
@@ -1259,8 +1269,8 @@
     },
     {
       "path": "japan_expansion/portable_verify.py",
-      "sha256_git_blob_bytes": "138cabe38a7401dcf105ff540f63b5996c59370278d6528218843cbbd84cb190",
-      "bytes": 6046
+      "sha256_git_blob_bytes": "e66f21264f90f114a51a2a6f70f57ba08356519d2f43cb7ac96bcc025af028a1",
+      "bytes": 6085
     },
     {
       "path": "japan_expansion/prewar_content.py",
@@ -1389,8 +1399,8 @@
     },
     {
       "path": "japan_expansion/r16_review.py",
-      "sha256_git_blob_bytes": "4fa5723ea07c9140f016e90fdc2ab30e3169c8e39610bdb2a688f2fa5a3a5963",
-      "bytes": 6717
+      "sha256_git_blob_bytes": "8f6f4feaf24f411c37bf9975b94960c884e967503f8620152cb543d57f3fa3c4",
+      "bytes": 8424
     },
     {
       "path": "japan_expansion/readiness_review.py",
@@ -1489,8 +1499,8 @@
     },
     {
       "path": "japan_expansion/run_r16.py",
-      "sha256_git_blob_bytes": "3f3f6de12171740cf40c6199a15e6a92bf327916532e60f335a97c913438f5ff",
-      "bytes": 4221
+      "sha256_git_blob_bytes": "8e568962c3faa4ff873250e79023370f845b843626e52685e2c3c2d7a87dfb7f",
+      "bytes": 4285
     },
     {
       "path": "japan_expansion/runtime.py",
@@ -1624,8 +1634,8 @@
     },
     {
       "path": "tools/check_source_release.py",
-      "sha256_git_blob_bytes": "43e1678e8e529668766b003aab7ffedfb86b310848e0ee5cd7d1d46d73a5e4c7",
-      "bytes": 5142
+      "sha256_git_blob_bytes": "2ef62b025eb92ede1a9c771b036f6a5ff7557347f50821a85a5435ffacac7689",
+      "bytes": 5168
     }
   ]
 }

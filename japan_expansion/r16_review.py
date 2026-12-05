@@ -48,7 +48,7 @@ class R16Review(unittest.TestCase):
   self.assertTrue(w.atwar('JAP','USA'));self.assertTrue(w.atwar('JAP','SOV'))
   before=copy.deepcopy((w.masters,w.owned,w.wars));w.cached('r16_ind_confirm',0);self.assertEqual((w.masters,w.owned,w.wars),before)
  def test_indian_neutral_policy_is_separate(self):
-  w=india_world();w.action('india',2);poll(w,'r16_ind_raj');poll(w,'r16_ind_confirm',1);poll(w,'r16_ind_local');poll(w,'r16_ind_done')
+  w=india_world();w.action('india',2);poll(w,'r16_ind_raj');poll(w,'r16_ind_confirm');poll(w,'r16_ind_local');poll(w,'r16_ind_done')
   self.assertNotIn('IND',w.masters);self.assertNotEqual(w.owned[1517],'JAP');self.assertIn('JX_india_SETTLED',w.flags)
  def test_stuck_autosave_flags_are_recoverable(self):
   w=india_world();w.flags.update(JX_india_PENDING=1,JX_india_PUPPET=1,JX_india_BASES=1,JX_india_HELD_1517=1,JX_R156_INDIA_HANDOFF=1)
@@ -100,5 +100,35 @@ class R16Review(unittest.TestCase):
   self.assertNotIn('U02',w.countries);self.assertTrue(poll(w,'r16_ind_confirm'))
   poll(w,'r16_ind_local');self.assertTrue(poll(w,'r16_ind_done'))
   self.assertEqual(w.masters.get('IND'),'JAP')
+
+
+class BackgroundUIReview(unittest.TestCase):
+ def test_all_country_verifiers_run_outside_human_japan(self):
+  for root in b.EVENTS:
+   if root.module=='settlements' and root.decision and root.key!='india':
+    e=BY[root.key+'_verify'];self.assertEqual(e.country,'',e.key)
+    self.assertTrue(getattr(e,'engine_hidden',False),e.key)
+    self.assertTrue(all(b.get(b.parse(c),'type') in {'setflag','clrflag'} for a in e.actions for c in a.commands),e.key)
+ def test_early_verifier_keeps_agreement_pending(self):
+  w=World();w.flags['JX_indonesia_PENDING']=1
+  w.action('indonesia_verify',0);self.assertIn('JX_indonesia_PENDING',w.flags)
+  self.assertNotIn('JX_indonesia_SETTLED',w.flags)
+ def test_background_check_finishes_actual_country_terms(self):
+  w=World();w.flags.update(JX_indonesia_PENDING=1,JX_indonesia_PUPPET=1)
+  w.masters['INO']='JAP';w.wars.clear()
+  self.assertTrue(poll(w,'r161_country_checks'))
+  self.assertIn('JX_indonesia_SETTLED',w.flags);self.assertNotIn('JX_indonesia_PENDING',w.flags)
+ def test_no_failed_or_confirmed_country_popups(self):
+  for root in b.EVENTS:
+   if root.module=='settlements' and root.decision and root.key!='india':
+    for suffix in ('failed','confirmed'):
+     e=BY[root.key+'_'+suffix];self.assertEqual(e.country,'',e.key)
+     self.assertFalse(any(a.commands for a in e.actions),e.key)
+ def test_actual_japanese_results_keep_their_actor(self):
+  for key in ('r16_ind_confirm','merchant_prewar_finish_0','first_industry_finish_0'):
+   self.assertEqual(BY[key].country,'JAP',key)
+  self.assertEqual(len(BY['r16_ind_confirm'].actions),1)
+  for e in b.EVENTS:
+   if e.key.startswith('r16_') and e.key.endswith('_late'):self.assertNotEqual(e.country,'JAP',e.key)
 
 if __name__=='__main__':unittest.main(verbosity=2)

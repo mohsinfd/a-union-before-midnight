@@ -370,6 +370,8 @@ def prepare_catalog():
     access_handoff.apply()
     import r16_campaign
     r16_campaign.apply()
+    import background_events
+    background_events.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
@@ -809,7 +811,7 @@ def compile_mod(digest,china_cores):
                  "R15_README.md","R15_ENEMY.md","R15_RECOVERY.md","R15_STRATEGY.md"):
         shutil.copy2(HERE/name,docs/name)
     shutil.copy2(WORKSPACE/"JAPAN_EXPANSION_SPEC.md",docs/"DESIGN_AND_AUDIT.md")
-    if VERSION.endswith("R16"):
+    if VERSION.endswith(("R16","R16.1")):
         import r16_foundation
         r16_foundation.install(TARGET,read,write,SOURCE)
     manifest={"version":VERSION,"mod_name":MOD_NAME,"source":str(SOURCE),"target":str(TARGET),"state":"built-awaiting-validation","spec_sha256":digest,"events":len(EVENTS),"decisions":sum(e.decision for e in EVENTS),"patches":PATCHES,"art":list(ART_INPUTS),"excluded":"All Indian overhaul/terrain/compact code and installed Indian team overrides"}

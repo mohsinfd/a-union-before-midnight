@@ -1,3 +1,7 @@
+# R16.1 - Background verification
+
+Country verification and repeated acknowledgements now run outside human Japan. See R16_1_CHANGES.md for scope and the remaining native outcome notices.
+
 # R16 new-game overhaul
 
 Reversible recruiting curve; native Indian government stages; cancellable country agreements; timed failure notices; attainable US negotiations; parallel paid programmes; conservative inherited data repairs. Cold validation is recorded in R16_COLD_AUDIT.json. No live game test.
