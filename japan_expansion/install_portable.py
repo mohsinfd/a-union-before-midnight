@@ -27,7 +27,7 @@ def main():
     stages=(('build.py',['spec']),('build.py',['install']),
                         ('UNIQUE_UNIT_EVENTS_review.py',[]),('ENEMY_TRANSPORT_AI_review.py',[]),
                         ('PLAYER_COPY_review.py',[]),('validate.py',[]))+cold+(('portable_verify.py',[]),)
-    if VERSION.endswith('R17'):
+    if VERSION.endswith(('R17','R17.1')):
         stages=(('run_r17.py',['--install','--portable']),('R17_CONSTRUCTION_review.py',[]))
     for script,tail in stages:
         print('Running '+script+' '+' '.join(tail),flush=True)

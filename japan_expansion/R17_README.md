@@ -1,6 +1,8 @@
-# Starting Japan Rising R17
+# Japan Rising R17 / R17.1 campaign guide
 
-Use the Japan Rising JX1 Alpha2 desktop shortcut, select the 1933 campaign and confirm R17 in the scenario title and welcome. Start a new campaign: old saves embed older teams and ministers. They have not been modified.
+R17.1 removes added dark artwork padding. Existing campaigns can continue; no new game is needed for the graphics fix.
+
+For the R17 gameplay improvements below, use the Japan Rising JX1 Alpha2 desktop shortcut, select the 1933 campaign and confirm R17 in the scenario title and welcome. Start a new campaign: old saves embed older teams and ministers. They have not been modified.
 
 ## Preparation and industry
 

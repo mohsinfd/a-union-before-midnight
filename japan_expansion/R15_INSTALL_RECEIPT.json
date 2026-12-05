@@ -1,5 +1,5 @@
 {
-  "version": "JX 1.1 ALPHA 2 R17",
+  "version": "JX 1.1 ALPHA 2 R17.1",
   "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
   "state": "installed-offline-validated",
   "events": 3198,
@@ -880,7 +880,7 @@
         "routed": 88,
         "remaining_native_outcomes": "Japanese country-scoped deliveries and India establishment retain one outcome notice; no technical verification choice is attached."
       },
-      "version": "JX 1.1 ALPHA 2 R17",
+      "version": "JX 1.1 ALPHA 2 R17.1",
       "passed": true,
       "events": 3198,
       "registered_decisions": 131,
@@ -898,7 +898,20 @@
       "unchanged_saves": 28,
       "construction_stress_scenarios": 30,
       "research_gap_projects_checked": 4,
-      "original_artworks": 3
+      "original_artworks": 3,
+      "asset_only_update": {
+        "version": "JX 1.1 ALPHA 2 R17.1",
+        "passed": true,
+        "unit_cards_and_icons": 78,
+        "research_portraits": 66,
+        "unchanged_gameplay_and_save_files": 1422,
+        "stock_large_card_frame_preserved": true,
+        "decision_and_counter_assets_unchanged": true,
+        "game_run": false,
+        "qualification": "Pixel, format and file-hash checks; no in-game visual execution."
+      },
+      "mechanics_test_version": "R17",
+      "mechanics_retested": false
     }
   },
   "qualification": "Source/event/model/localisation/art parity and fresh documented-command tests; no running-engine or long-campaign guarantee."

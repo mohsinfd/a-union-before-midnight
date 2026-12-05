@@ -1,0 +1,11 @@
+{
+  "version": "JX 1.1 ALPHA 2 R17.1",
+  "passed": true,
+  "unit_cards_and_icons": 78,
+  "research_portraits": 66,
+  "unchanged_gameplay_and_save_files": 1422,
+  "stock_large_card_frame_preserved": true,
+  "decision_and_counter_assets_unchanged": true,
+  "game_run": false,
+  "qualification": "Pixel, format and file-hash checks; no in-game visual execution."
+}

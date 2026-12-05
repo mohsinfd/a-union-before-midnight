@@ -48,11 +48,19 @@ def preserve_sources(art_root, workspace):
 def install_cards(target, workspace, divisions, attachments):
     from PIL import Image, ImageOps
     target=Path(target);art=Path(workspace)/'art';rows=[]
+    from runtime_paths import SOURCE
+    with Image.open(SOURCE/'gfx/interface/models/ill_div_JAP_0_0.bmp') as opened:
+        native_frame=opened.convert('RGB').copy()
     def save(im,path,size):
-        # Preserve the complete ship/aircraft instead of cropping bow or wings.
-        frame=Image.new('RGB',size,(25,31,32));subject=ImageOps.contain(im,size,Image.Resampling.LANCZOS)
-        frame.paste(subject,((size[0]-subject.width)//2,(size[1]-subject.height)//2))
-        frame.save(path)
+        # Fill the image rectangle proportionally. The former contain-on-dark
+        # canvas baked black letterboxing into every card and small icon.
+        focus=(.80,.5) if '60_' in path.name else (.5,.5)
+        if size==(192,104):
+            out=native_frame.copy()
+            out.paste(ImageOps.fit(im.convert('RGB'),(188,100),method=Image.Resampling.LANCZOS,centering=focus),(2,2))
+        else:
+            out=ImageOps.fit(im.convert('RGB'),size,method=Image.Resampling.LANCZOS,centering=focus)
+        out.save(path,format='BMP')
     for kind,entries in [('division',divisions),('brigade',attachments)]:
         for unit,info in entries.items():
             key=info.get('artkey',info.get('art'))

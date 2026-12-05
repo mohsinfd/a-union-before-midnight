@@ -33,7 +33,7 @@ audit=json.loads((project/'R14_COLD_AUDIT.json').read_text(encoding='utf-8'))
 catalogue=ast.parse((project/'catalog.py').read_text(encoding='utf-8'))
 version=next(ast.literal_eval(n.value) for n in catalogue.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='VERSION' for t in n.targets))
 assert audit['passed']
-if version.endswith('R17'):
+if version.endswith(('R17','R17.1')):
     audit=json.loads((project/'R17_COLD_AUDIT.json').read_text(encoding='utf-8'))
 elif version.endswith(('R16','R16.1')):
     audit=json.loads((project/'R16_COLD_AUDIT.json').read_text(encoding='utf-8'))
@@ -54,14 +54,14 @@ elif version.endswith('R15.1'):
 assert audit['version']==version
 r15_audit=json.loads((project/'R15_COLD_AUDIT.json').read_text(encoding='utf-8'))
 assert r15_audit['passed']
-if not version.endswith(('R15.1','R15.2','R15.3','R15.4','R15.5','R15.6','R15.7','R16','R16.1','R17')):assert r15_audit['version']==version and r15_audit['events']==audit['events']
-if version.endswith(('R15.3','R15.4','R15.5','R15.6','R15.7','R16','R16.1','R17')):
+if not version.endswith(('R15.1','R15.2','R15.3','R15.4','R15.5','R15.6','R15.7','R16','R16.1','R17','R17.1')):assert r15_audit['version']==version and r15_audit['events']==audit['events']
+if version.endswith(('R15.3','R15.4','R15.5','R15.6','R15.7','R16','R16.1','R17','R17.1')):
     tooltip_rows=json.loads((project/'R15_3_TOOLTIPS.json').read_text(encoding='utf-8'))
     for entry in tooltip_rows:
         payload=(entry['description']+'\n'+entry['label']+'\0').encode('latin1')
         assert len(payload)==entry['bytes'] and len(payload)<=224
         assert '%' not in entry['description']+entry['label']
-if version.endswith('R17'):
+if version.endswith(('R17','R17.1')):
     for row in json.loads((project/'R17_ART_MANIFEST.json').read_text()):
         assert hashlib.sha256((project/row['path']).read_bytes()).hexdigest()==row['sha256']
     base=json.loads((project/'R16_1_BASELINE_IDS.json').read_text())

@@ -1,7 +1,7 @@
 [
   {
     "key": "welcome",
-    "title": "Japan Rising - JX 1.1 ALPHA 2 R17",
+    "title": "Japan Rising - JX 1.1 ALPHA 2 R17.1",
     "desc": "Japan enters 1933 with a powerful fleet, limited industrial resources and competing demands from the Army and Navy. Invest in factories, shipping, training and reserves to prepare for conflict in China and across the Pacific. Choose Japan's future alliances and peace terms from the position we build.\n\nGarrisons defend local bases, Mountain Infantry handle difficult terrain and Marines lead opposed landings. Production priorities and regional agreements can support the forces you build.\n\nExpanded recruiting starts with 250 manpower and 0.6 extra manpower daily. The supplement rises to 1.5 in the Chinese war or 2.6 against Britain, America or the USSR. Rates replace one another; equipment and reinforcement still require industry and supplies.",
     "country": "JAP",
     "gate": "ai = no NOT = { ispuppet = JAP } NOT = { flag = JX_ACTIVE }",

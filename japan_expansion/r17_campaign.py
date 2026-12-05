@@ -145,7 +145,7 @@ def install_personnel(source,target,read,write,parse,serialise):
   if r[0].isdigit():
    original=r[2];assert original and original.lower()!='unknownminister',(r[0],r[1])
    src=locate(original);dest=pics/('jx_research_'+r[0]+'.bmp')
-   with Image.open(src) as image:ImageOps.pad(image.convert('RGB'),(96,96),method=Image.Resampling.LANCZOS,color=(27,29,27)).save(dest)
+   with Image.open(src) as image:ImageOps.fit(image.convert('RGB'),(96,96),method=Image.Resampling.LANCZOS,centering=(.5,.38)).save(dest)
    r[2]=dest.stem;art.append(dict(id=int(r[0]),name=r[1],original_portrait=original,installed=dest.name,sha256=hashlib.sha256(dest.read_bytes()).hexdigest()))
   out.append(';'.join(r))
  write(path,'\n'.join(out)+'\n')

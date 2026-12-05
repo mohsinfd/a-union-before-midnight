@@ -1,3 +1,7 @@
+# R17.1 - Artwork framing repaired
+
+Unit cards/icons and research portraits have no added dark padding. Existing campaigns remain compatible. See R17_1_CHANGES.md and R17_1_ASSET_AUDIT.json.
+
 # R17 - Forces worth building
 
 See R17_README.md for the new campaign and R17_CHANGES.md for exact scope. This revision retains R16 recruiting and R16.1 background verification.
