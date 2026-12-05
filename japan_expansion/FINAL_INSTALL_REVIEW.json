@@ -1,7 +1,7 @@
 {
-  "version": "JX 1.1 ALPHA 2 R15.6",
+  "version": "JX 1.1 ALPHA 2 R15.7",
   "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2",
-  "selected_mod": "Japan Rising JX1 Alpha2",
+  "selected_mod": "Germany Overhaul Campaign",
   "shortcut": {
     "path": "C:\\Users\\Mohsin Dingankar\\OneDrive\\Desktop\\Japan Rising JX1 Alpha2.lnk",
     "arguments": "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\Mohsin Dingankar\\Downloads\\India Mod\\japan_expansion\\Launch Japan Rising Alpha2.ps1\"",
@@ -12,8 +12,8 @@
   "registered_modules": 43,
   "loaded_english_matches": 7902,
   "hashes": {
-    "JAPAN_RISING_BUILD.json": "544d87717b3abc61d4489cbbd71b645817452d28d86d36f89635934803ccbfd6",
-    "config/mods.csv": "461fd7919717a2eb260d9ba391bacbcf8b2f02bcbf5413abdacd954ac87c714b",
+    "JAPAN_RISING_BUILD.json": "f3376d817ee2f4e34d530546f027411e103c997035ea5b8ed2379aaabc7449fb",
+    "config/mods.csv": "5ccf977355a0b48d6a7bc868abcd2427344b46719dfa28389cce4628a93f1d4f",
     "db/events.txt": "6893d903da9edfb01a27d27d81874ed6a60d612767ed9651385e95759d758bf2",
     "db/events/japan_rising/activities.txt": "f3c13123d9fc191edbc6d3f3360042b6214e2ef2a6b521ebc85b2644978c7af1",
     "db/events/japan_rising/air.txt": "994b7dc26a53d231540b9fba3ecbdad854c6a634e0dfe3ae578fcdb27b3261b9",
@@ -44,7 +44,7 @@
     "db/events/japan_rising/r15_strategy.txt": "ec718c74ae5d0fb79c767f2e701f40e48926c79c27151b751648c99ec561401b",
     "db/events/japan_rising/release_support.txt": "8c46523ae6d80e2a66cdc181572052385ea57b51c6a0e0e4fbf1f0c503b87f97",
     "db/events/japan_rising/research.txt": "f6f5430a8e38e75d2983d0f5181bb0af24cc2466fa17cfdfd82166c45caa7780",
-    "db/events/japan_rising/settlements.txt": "dc0cdec9ec8825a1163c2c3282cbeb263c2927ed86a25818eed22bce7c6f89ae",
+    "db/events/japan_rising/settlements.txt": "2f62b5020a7ce55b1e2c70fc43a2cc58b7f0cdbf14ac9f3f15820bde0c7db8d7",
     "db/events/japan_rising/shipping.txt": "f58810e01a48a3329c63fda2613f3e6c3021c76dea69cb3129ac966f2c764d84",
     "db/events/japan_rising/snlf_cabinet.txt": "b63923f10fbc4031b2e754414d8a278dca034f0eace697c5e72d3efba8beef35",
     "db/events/japan_rising/soviet.txt": "ab9172c0f7903946a8a5a6c27bcf9b081091f62c87412548276f3d9ade0f9968",

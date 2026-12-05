@@ -1,3 +1,7 @@
+# Japan Rising R15.7
+
+For the latest autosave, load JAPAN_R15_7_AUTOSAVE_CONTINUE.eug. See R15_7_CHANGES.md for the access-first Indian handoff and save migration. Game not run.
+
 # Japan Rising R15.6
 
 Current release: **R15.6**. Load **JAPAN_R15_6_OCK_CONTINUE.eug** for the repaired OCK campaign. See [R15_6_CHANGES.md](R15_6_CHANGES.md) for India, American terms, replacement reserves, fuel and aid prices.

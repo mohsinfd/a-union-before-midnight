@@ -7,12 +7,14 @@ import subprocess
 import build
 
 
-def audit():
+def audit(allow_other_mod=False):
     build.prepare_catalog()
     root,target=build.GAME.resolve(),build.TARGET.resolve()
     settings=build.read(root/'settings.cfg').splitlines()
     assert settings[13].split('#')[0].strip()=='Mods'
-    assert settings[14].split('#')[0].strip()==build.MOD_NAME
+    assert settings[14].split('#')[0].strip()==build.MOD_NAME or allow_other_mod
+    if allow_other_mod:
+        assert '$settings[14] = $modFolderName' in (build.HERE/'Launch Japan Rising Alpha2.ps1').read_text()
     assert (root/'Darkest Hour.exe').is_file()
     manifest=json.loads((target/'JAPAN_RISING_BUILD.json').read_text())
     assert Path(manifest['target']).resolve()==target

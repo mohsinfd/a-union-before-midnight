@@ -1,4 +1,4 @@
-# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R15.6
+# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R15.7
 
 This catalogue is compiled into the installed event files. It lists every event, including technical receivers, cooldowns and verification. IDs and conditions below are generated from the same objects used by the build.
 
@@ -3158,7 +3158,7 @@ Total: 3140 events; 130 actionable decision entries. Counts include alternative 
 
 ## Exact events, gates and actions
 
-### 28600001: Japan Rising - JX 1.1 ALPHA 2 R15.6
+### 28600001: Japan Rising - JX 1.1 ALPHA 2 R15.7
 
 Country: JAP. Module: opening. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
@@ -10657,7 +10657,11 @@ event = {
   name = ACTION_NAME_OK
   ai_chance = 0
   trigger = { flag = JX_india_PENDING war = { country = JAP country = IND } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } }
-  command = { trigger = { NOT = {
+  command = { trigger = { flag = JX_india_PENDING war = { country = JAP country = IND } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } } type = setflag which = JX_R14_EXEC_1343 }
+  command = { trigger = { flag = JX_R14_EXEC_1343 } type = clrflag which = JX_R157_ACCESS_28600121_0 }
+  command = { trigger = { flag = JX_R14_EXEC_1343 } type = access which = JAP }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  access = { country = IND country = JAP }  } } type = setflag which = JX_R157_ACCESS_28600121_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  NOT = {
 	ispuppet = JAP
 }
 OR = {
@@ -10790,14 +10794,16 @@ OR = {
 			}
 		}
 	}
-} } type = setflag which = JX_R14_EXEC_809 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_india_PENDING war = { country = JAP country = IND } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED }  } } type = setflag which = JX_R14_EXEC_108 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_R14_EXEC_108  } } type = setflag which = JX_R14_india_WITHDRAWING }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_809 } AND = {  AND = { flag = JX_R14_EXEC_108 } AND = {  ispuppet = IND  }  } } type = end_puppet }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_R14_EXEC_108  } } type = leave_alliance when = 1 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_R14_EXEC_108  } } type = peace which = JAP value = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_809 } type = clrflag which = JX_R14_EXEC_108 }
-  command = { type = clrflag which = JX_R14_EXEC_809 }
+}  }  } } type = setflag which = JX_R14_EXEC_809 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_india_PENDING war = { country = JAP country = IND } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED }  }  }  } } type = setflag which = JX_R14_EXEC_108 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_R14_EXEC_108  }  }  } } type = setflag which = JX_R14_india_WITHDRAWING }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  AND = { flag = JX_R14_EXEC_809 } AND = {  AND = { flag = JX_R14_EXEC_108 } AND = {  ispuppet = IND  }  }  }  } } type = end_puppet }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_R14_EXEC_108  }  }  } } type = leave_alliance when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  AND = { flag = JX_R14_EXEC_809 } AND = {  flag = JX_R14_EXEC_108  }  }  } } type = peace which = JAP value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  AND = { flag = JX_R157_ACCESS_28600121_0 } AND = {  flag = JX_R14_EXEC_809  }  } } type = clrflag which = JX_R14_EXEC_108 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1343 } AND = {  flag = JX_R157_ACCESS_28600121_0  } } type = clrflag which = JX_R14_EXEC_809 }
+  command = { trigger = { flag = JX_R14_EXEC_1343 } type = clrflag which = JX_R157_ACCESS_28600121_0 }
+  command = { type = clrflag which = JX_R14_EXEC_1343 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -12157,7 +12163,11 @@ event = {
   name = JX_india_withdraw_A0
   ai_chance = 100
   trigger = { flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } NOT = { exists = IND } }
-  command = { trigger = { NOT = {
+  command = { trigger = { flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } NOT = { exists = IND } } type = setflag which = JX_R14_EXEC_1341 }
+  command = { trigger = { flag = JX_R14_EXEC_1341 } type = clrflag which = JX_R157_ACCESS_28600129_0 }
+  command = { trigger = { flag = JX_R14_EXEC_1341 } type = access which = JAP }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  access = { country = U02 country = JAP }  } } type = setflag which = JX_R157_ACCESS_28600129_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  NOT = {
 	ispuppet = JAP
 }
 OR = {
@@ -12290,21 +12300,28 @@ OR = {
 			}
 		}
 	}
-} } type = setflag which = JX_R14_EXEC_806 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } NOT = { exists = IND }  } } type = setflag which = JX_R14_EXEC_112 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  } } type = setflag which = JX_R14_india_WITHDRAWING }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_806 } AND = {  AND = { flag = JX_R14_EXEC_112 } AND = {  ispuppet = U02  }  } } type = end_puppet }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  } } type = leave_alliance when = 1 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  } } type = peace which = JAP value = 1 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  } } type = country which = IND }
-  command = { trigger = { flag = JX_R14_EXEC_806 } type = clrflag which = JX_R14_EXEC_112 }
-  command = { type = clrflag which = JX_R14_EXEC_806 }
+}  }  } } type = setflag which = JX_R14_EXEC_806 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } NOT = { exists = IND }  }  }  } } type = setflag which = JX_R14_EXEC_112 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  }  }  } } type = setflag which = JX_R14_india_WITHDRAWING }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  AND = { flag = JX_R14_EXEC_806 } AND = {  AND = { flag = JX_R14_EXEC_112 } AND = {  ispuppet = U02  }  }  }  } } type = end_puppet }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  }  }  } } type = leave_alliance when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  }  }  } } type = peace which = JAP value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  AND = { flag = JX_R14_EXEC_806 } AND = {  flag = JX_R14_EXEC_112  }  }  } } type = country which = IND }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  flag = JX_R157_ACCESS_28600129_0  } } type = access which = JAP }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_0 } AND = {  flag = JX_R14_EXEC_806  }  } } type = clrflag which = JX_R14_EXEC_112 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1341 } AND = {  flag = JX_R157_ACCESS_28600129_0  } } type = clrflag which = JX_R14_EXEC_806 }
+  command = { trigger = { flag = JX_R14_EXEC_1341 } type = clrflag which = JX_R157_ACCESS_28600129_0 }
+  command = { type = clrflag which = JX_R14_EXEC_1341 }
  }
  action = {
   name = JX_india_withdraw_A1
   ai_chance = 100
   trigger = { flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } exists = IND }
-  command = { trigger = { NOT = {
+  command = { trigger = { flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } exists = IND } type = setflag which = JX_R14_EXEC_1342 }
+  command = { trigger = { flag = JX_R14_EXEC_1342 } type = clrflag which = JX_R157_ACCESS_28600129_1 }
+  command = { trigger = { flag = JX_R14_EXEC_1342 } type = access which = JAP }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  access = { country = U02 country = JAP }  } } type = setflag which = JX_R157_ACCESS_28600129_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  NOT = {
 	ispuppet = JAP
 }
 OR = {
@@ -12437,15 +12454,17 @@ OR = {
 			}
 		}
 	}
-} } type = setflag which = JX_R14_EXEC_807 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } exists = IND  } } type = setflag which = JX_R14_EXEC_113 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  } } type = setflag which = JX_R14_india_WITHDRAWING }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_807 } AND = {  AND = { flag = JX_R14_EXEC_113 } AND = {  ispuppet = U02  }  } } type = end_puppet }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  } } type = leave_alliance when = 1 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  } } type = peace which = JAP value = 1 }
-  command = { trigger = { AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  } } type = event which = 28600581 where = IND when = 1 }
-  command = { trigger = { flag = JX_R14_EXEC_807 } type = clrflag which = JX_R14_EXEC_113 }
-  command = { type = clrflag which = JX_R14_EXEC_807 }
+}  }  } } type = setflag which = JX_R14_EXEC_807 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_india_PENDING war = { country = JAP country = U02 } flag = JX_india_PENDING NOT = { flag = JX_india_SETTLED } exists = IND  }  }  } } type = setflag which = JX_R14_EXEC_113 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  }  }  } } type = setflag which = JX_R14_india_WITHDRAWING }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  AND = { flag = JX_R14_EXEC_807 } AND = {  AND = { flag = JX_R14_EXEC_113 } AND = {  ispuppet = U02  }  }  }  } } type = end_puppet }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  }  }  } } type = leave_alliance when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  }  }  } } type = peace which = JAP value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  AND = { flag = JX_R14_EXEC_807 } AND = {  flag = JX_R14_EXEC_113  }  }  } } type = event which = 28600581 where = IND when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  AND = { flag = JX_R157_ACCESS_28600129_1 } AND = {  flag = JX_R14_EXEC_807  }  } } type = clrflag which = JX_R14_EXEC_113 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1342 } AND = {  flag = JX_R157_ACCESS_28600129_1  } } type = clrflag which = JX_R14_EXEC_807 }
+  command = { trigger = { flag = JX_R14_EXEC_1342 } type = clrflag which = JX_R157_ACCESS_28600129_1 }
+  command = { type = clrflag which = JX_R14_EXEC_1342 }
  }
  action = {
   name = ACTION_NAME_OK

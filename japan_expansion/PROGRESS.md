@@ -1,3 +1,7 @@
+# R15.7 autosave and entry-rights repair
+
+Latest autosave migrated separately; originals preserved. Access is granted and checked before Indian withdrawal. Offline command-order tests; actual engine troop retention untested.
+
 # R15.6 OCK endgame repair
 
 India delayed handoff; attainable American terms; finite replacement/refining reserves; earlier paid fuel orders; lower Axis aid costs and OCK price credit. Original save preserved. Game not run.

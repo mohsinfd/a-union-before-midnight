@@ -366,6 +366,8 @@ def prepare_catalog():
     campaign_sustainment.apply()
     import endgame_repair
     endgame_repair.apply()
+    import access_handoff
+    access_handoff.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
