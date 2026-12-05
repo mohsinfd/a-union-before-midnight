@@ -1,0 +1,127 @@
+[
+  {
+    "issue": "Sustained manpower",
+    "status": "changed",
+    "change": "New 1933 reserve and reversible peace/China/major-war supplements replace stacking temporary daily grants."
+  },
+  {
+    "issue": "India selection stalls",
+    "status": "changed",
+    "change": "Native polled Raj, Japanese confirmation and Indian local stages replace legacy immediate callbacks."
+  },
+  {
+    "issue": "No-op India response",
+    "status": "changed",
+    "change": "Old India receivers are retired; the new confirmation requires the actual successor government."
+  },
+  {
+    "issue": "Troops sent home on peace",
+    "status": "improved_runtime_unverified",
+    "change": "Both access directions are ordered before withdrawal and renewed after identity change; engine troop retention is not certified."
+  },
+  {
+    "issue": "Pending country offers disappear",
+    "status": "changed",
+    "change": "All 17 country offers reopen while pending, with an explicitly permanent stop action."
+  },
+  {
+    "issue": "Silent failed settlements",
+    "status": "changed",
+    "change": "One delayed warning per attempt names the unfinished agreement; completion blocks the warning."
+  },
+  {
+    "issue": "Repeated acknowledgement spam",
+    "status": "retained_checked",
+    "change": "AI_EVENT token and AI-recipient bookkeeping retained; new clocks are AI-only."
+  },
+  {
+    "issue": "US army growth blocks peace",
+    "status": "changed",
+    "change": "The 100-formation cutoff is removed; territory and western-port requirements remain."
+  },
+  {
+    "issue": "US refusal wait is too long",
+    "status": "changed",
+    "change": "Actual refusal return commands use 30 days, including generic AI routing."
+  },
+  {
+    "issue": "Bureaucratic global programme limits",
+    "status": "changed",
+    "change": "Unrelated R15 orders can run concurrently; per-project payment/pending receipts remain."
+  },
+  {
+    "issue": "Paid orders never arrive",
+    "status": "retained_checked",
+    "change": "Native numeric targets and saved maturity callbacks retained; custom dispatch targets are validated."
+  },
+  {
+    "issue": "New units at zero strength",
+    "status": "retained_checked",
+    "change": "Japanese direct awards retain explicit named strength restoration; no unit-model stats are nerfed."
+  },
+  {
+    "issue": "Accidental naval brigades",
+    "status": "retained_checked",
+    "change": "Direct Japanese award commands are checked for unintended positive brigade arguments."
+  },
+  {
+    "issue": "Unique units/upgrade paths",
+    "status": "retained_checked",
+    "change": "Existing ten specialist classes/attachments, research gates, free first issues and model artwork retained."
+  },
+  {
+    "issue": "Ministers and teams",
+    "status": "retained_checked",
+    "change": "Existing expanded personnel, traits, team coverage and loaded model/portrait assets retained; no India-player rosters imported."
+  },
+  {
+    "issue": "Unreadable text / unknown names",
+    "status": "retained_checked",
+    "change": "Loaded English, owned format safety, compact specialist tooltips and editorial vocabulary checks retained."
+  },
+  {
+    "issue": "Puppets without forces or shipping",
+    "status": "retained_checked",
+    "change": "Common finite starter kit, earmarked defence manpower, stocks and civilian convoy pools retained."
+  },
+  {
+    "issue": "Oil scarcity and aid costs",
+    "status": "retained_checked",
+    "change": "Earlier paid conversion orders, finite refining reserve and reduced optional Axis shipments retained."
+  },
+  {
+    "issue": "Unscreened AI transports",
+    "status": "engine_limit",
+    "change": "Existing initial grouping and construction protections retained; native later regrouping is not guaranteed."
+  },
+  {
+    "issue": "Automatic island oil/supply convoys",
+    "status": "engine_limit",
+    "change": "No fabricated engine allocator replacement; convoy demand and assignment still require engine playtesting."
+  },
+  {
+    "issue": "Invalid inherited mobilisation dates",
+    "status": "foundation_repair",
+    "change": "AI mobilisation day=30 deadlines are normalised to valid day=29."
+  },
+  {
+    "issue": "Invalid Soviet partition region",
+    "status": "foundation_repair",
+    "change": "Zabaikalye is ceded as its actual map area rather than a nonexistent region."
+  },
+  {
+    "issue": "Missing British defence AI",
+    "status": "foundation_repair",
+    "change": "Missing profile is supplied using the shipped Channel-protection profile."
+  },
+  {
+    "issue": "Invalid starting DD torpedoes",
+    "status": "foundation_repair",
+    "change": "Existing small torpedo attachments become legal on destroyers; no model statistics or extra ships are added."
+  },
+  {
+    "issue": "India-player event/color complaints",
+    "status": "out_of_scope",
+    "change": "Japan remains separate from the Indian overhaul. Delhi politics, Nepal/Bhutan and indigo/jade map requests are not imported."
+  }
+]

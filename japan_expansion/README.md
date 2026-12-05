@@ -1,3 +1,7 @@
+# Japan Rising R16
+
+Start a **new 1933 campaign** through the Japan Rising shortcut. R16 changes recruiting across the campaign and replaces the Indian settlement sequence. See [R16_CHANGES.md](R16_CHANGES.md), [R16_SPEC.md](R16_SPEC.md) and [R16_ISSUE_REGISTER.json](R16_ISSUE_REGISTER.json). Existing saves are preserved but are not the recommended starting point. The game has not been run by the audit.
+
 # Japan Rising R15.7
 
 For the latest autosave, load JAPAN_R15_7_AUTOSAVE_CONTINUE.eug. See R15_7_CHANGES.md for the access-first Indian handoff and save migration. Game not run.

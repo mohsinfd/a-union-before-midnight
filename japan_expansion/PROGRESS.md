@@ -1,3 +1,7 @@
+# R16 new-game overhaul
+
+Reversible recruiting curve; native Indian government stages; cancellable country agreements; timed failure notices; attainable US negotiations; parallel paid programmes; conservative inherited data repairs. Cold validation is recorded in R16_COLD_AUDIT.json. No live game test.
+
 # R15.7 autosave and entry-rights repair
 
 Latest autosave migrated separately; originals preserved. Access is granted and checked before Indian withdrawal. Offline command-order tests; actual engine troop retention untested.

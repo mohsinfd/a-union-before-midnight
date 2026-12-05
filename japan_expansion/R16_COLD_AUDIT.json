@@ -1,0 +1,15 @@
+{
+  "version": "JX 1.1 ALPHA 2 R16",
+  "passed": true,
+  "events": 3183,
+  "registered_decisions": 130,
+  "retained_ids": 3140,
+  "tests": 14,
+  "rendered_modules": 43,
+  "installed": true,
+  "game_run": false,
+  "qualification": "Offline source, rendered and installed checks; no engine execution.",
+  "unchanged_unit_files": 105,
+  "destroyer_model_stats_unchanged": true,
+  "unchanged_saves": 28
+}

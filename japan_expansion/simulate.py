@@ -305,7 +305,7 @@ class World:
         while self.queue and self.queue[0][0]<=until:
             when,_,key=heapq.heappop(self.queue)
             self.apply_trade_ledger(self.day,when);self.day=when
-            if BY_KEY[key].country in self.countries:self.dispatch(key)
+            if (BY_KEY[key].country or 'MAN') in self.countries:self.dispatch(key)
         self.apply_trade_ledger(self.day,until)
         self.day=until
 
