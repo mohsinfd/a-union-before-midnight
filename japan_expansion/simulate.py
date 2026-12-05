@@ -155,7 +155,7 @@ class World:
         if typ in {"money","supplies","manpowerpool","oilpool","energypool","metalpool","rarematerialspool"}:
             key={"manpowerpool":"manpower","oilpool":"oil","energypool":"energy","metalpool":"metal","rarematerialspool":"rare_materials"}.get(typ,typ);self.resources[actor][key]+=float(value)
         elif typ=='free_ic':self.free_ic[actor]+=float(value)
-        elif typ in {'free_manpower','free_oil','wartime_ic_mod','repair_mod'}:
+        elif typ in {'free_manpower','free_oil','free_energy','free_metal','free_rare_materials','wartime_ic_mod','repair_mod'}:
             self.properties[actor,typ,which,get(n,'where')]+=float(value)
         elif typ=='construct':
             p=int(get(n,'where'));delta=float(value);key=(p,which)

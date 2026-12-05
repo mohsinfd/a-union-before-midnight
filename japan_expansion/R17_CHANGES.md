@@ -1,0 +1,15 @@
+# R17 - Forces worth building
+
+For a new 1933 Japan campaign. R16 recruitment and R16.1 background settlement checks remain. No saves are edited and no game is launched.
+
+- Expeditionary Assault infantry gain stronger soft attack and toughness, higher speed and better jungle/river/urban attacks. They now carry a meaningful construction premium instead of being cheaper-supplied ordinary infantry with weaker antitank fire.
+- Light Mountain Divisions become available in 1935 with research 1250. They use nine manpower, fewer supplies and less transport capacity, with less firepower and defence than full mountain divisions.
+- Motorised Advance Divisions become available in 1937 with research 1396. They use ten manpower, 45 percent less fuel and roughly 44 percent fewer base construction IC-days than full motorised divisions. They have lighter weapons and weaker defence. Each new class receives one free equipped formation, then uses normal production and research upgrades through 1948.
+- Both new land classes have original artwork, country/model names, counters, legal conversion paths, technology hooks and matching Japanese programme/minister effects. The three rejected early experimental classes remain retired.
+- Flying boats gain much greater search range and detection, lower construction and fuel costs, and much weaker surface strikes. Naval attack bombers hit over three times harder but have shorter reach, weaker detection and higher fuel demand and vulnerability. Only supported aircraft statistics are used.
+- All thirteen custom Japanese minister personalities have more consequential effects and clear drawbacks. Several alternate civilian appointments become available in 1933-36. Trait descriptions are generated from actual commands; the native government menu handles appointments.
+- Air doctrine, infantry, mountain, marine and naval technical teams receive targeted skill/speciality improvements. Genda Minoru and Rikugun Koku Shikan Gakko join the research roster. Naval technical research becomes available from 1937. All Japanese team portraits are installed explicitly in the mod using existing identity/institution artwork and an original air-academy illustration, including Genda's actual leader portrait.
+- Industrial openings in 1934, 1936 and 1939 each add six national off-map IC and daily inputs of 12 energy, 6 metal and 3 rare materials. Total additional capacity is eighteen IC. These awards avoid province construction caps and transfer failures.
+- The 1937 heavy-battleship research opens a one-time Yamato/Musashi appropriation: pay 200 money and 1,500 supplies, keep twenty manpower available, then fund two real production lines at a fixed two IC per hull. They use their normal crews and construction time. No other battleships receive the subsidy; the offer closes after 1944 heavy-hull research.
+
+Offline validation cannot certify long-war Hard balance, native convoy allocation, or the production screen's live handling of the two fixed-cost orders. The queue arguments follow the shipped engine documentation. No claim of an engine-tested campaign is made.

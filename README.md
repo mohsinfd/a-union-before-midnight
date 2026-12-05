@@ -1,14 +1,14 @@
-# Japan Rising - R16.1
+# Japan Rising - R17
 
 A human-Japan campaign for **Darkest Hour 1.05.2 + Blood and Iron v1.1**, beginning in 1933. Historical diplomacy through Pearl Harbor leads into alternative Pacific, Indian Ocean, Chinese, Soviet and American campaigns through 1950.
 
 This is the **japan-rising** branch of `mohsinfd/a-union-before-midnight`. The India project remains on its existing branches; this branch contains the separate Japan mod.
 
-R16.1 moves country verification and repeated technical acknowledgements into AI background processing. It preserves R16 recruitment and settlement improvements. Native Japanese deliveries and India's establishment retain one outcome notice. See [the UI changes](japan_expansion/R16_1_CHANGES.md) and [campaign guide](japan_expansion/R16_NEW_GAME.md). No game was run.
+R17 adds useful light mountain and motorised land formations, stronger assault infantry, clearly separated maritime search and strike aircraft, consequential cabinet choices, improved research with complete portraits, eighteen extra national IC and finite Yamato/Musashi production support. R16 recruiting and R16.1 background settlement processing remain. Start a new 1933 campaign. See [the guide](japan_expansion/R17_README.md) and [changes](japan_expansion/R17_CHANGES.md). Cold checks passed; no game was run.
 
 ## Download and install
 
-Download the source ZIP from [Releases](https://github.com/mohsinfd/a-union-before-midnight/releases/tag/japan-rising-r16.1), or clone this branch:
+Download the source ZIP from [Releases](https://github.com/mohsinfd/a-union-before-midnight/releases/tag/japan-rising-r17), or clone this branch:
 
 ```powershell
 git clone --branch japan-rising --single-branch https://github.com/mohsinfd/a-union-before-midnight.git

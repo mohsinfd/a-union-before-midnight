@@ -1,8 +1,8 @@
-# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R16.1
+# Japan Rising: executable event specification — JX 1.1 ALPHA 2 R17
 
 This catalogue is compiled into the installed event files. It lists every event, including technical receivers, cooldowns and verification. IDs and conditions below are generated from the same objects used by the build.
 
-Total: 3184 events; 130 actionable decision entries. Counts include alternative paths and technical follow-ups; a campaign does not display them all.
+Total: 3198 events; 131 actionable decision entries. Counts include alternative paths and technical follow-ups; a campaign does not display them all.
 
 ## Cascade rules
 
@@ -3199,10 +3199,24 @@ Total: 3184 events; 130 actionable decision entries. Counts include alternative 
 | 28603182 | r16_cambodia_clock |  | settlements | receiver |  |
 | 28603183 | r16_cambodia_late |  | settlements | automatic |  |
 | 28603184 | r161_country_checks |  | settlements | automatic |  |
+| 28603185 | r17_intro_d_20 | JAP | unique_unit_introductions | automatic |  |
+| 28603186 | r17_intro_d_21 | JAP | unique_unit_introductions | automatic |  |
+| 28603187 | unique_upgrade_d_20_1 | JAP | unique_unit_upgrades | automatic |  |
+| 28603188 | unique_upgrade_d_20_2 | JAP | unique_unit_upgrades | automatic |  |
+| 28603189 | unique_upgrade_d_20_3 | JAP | unique_unit_upgrades | automatic |  |
+| 28603190 | unique_upgrade_d_20_4 | JAP | unique_unit_upgrades | automatic |  |
+| 28603191 | unique_upgrade_d_21_1 | JAP | unique_unit_upgrades | automatic |  |
+| 28603192 | unique_upgrade_d_21_2 | JAP | unique_unit_upgrades | automatic |  |
+| 28603193 | unique_upgrade_d_21_3 | JAP | unique_unit_upgrades | automatic |  |
+| 28603194 | unique_upgrade_d_21_4 | JAP | unique_unit_upgrades | automatic |  |
+| 28603195 | r17_industry_1934 | JAP | industry | automatic |  |
+| 28603196 | r17_industry_1936 | JAP | industry | automatic |  |
+| 28603197 | r17_industry_1939 | JAP | industry | automatic |  |
+| 28603198 | r17_yamato | JAP | navy | decision |  |
 
 ## Exact events, gates and actions
 
-### 28600001: Japan Rising - JX 1.1 ALPHA 2 R16.1
+### 28600001: Japan Rising - JX 1.1 ALPHA 2 R17
 
 Country: JAP. Module: opening. Earliest year: 1933. Triggered receiver: False. Persistent: False.
 
@@ -5778,6 +5792,10 @@ event = {
   command = { type = setflag which = JX_guards_DONE }
   command = { type = clrflag which = JX_guards_PENDING }
   command = { type = setflag which = JX_PRODUCTION_guards_1 }
+  command = { type = build_time
+when = on_upgrade
+value = -30
+which = d_20 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -5904,6 +5922,10 @@ event = {
   command = { type = setflag which = JX_mobile_army_DONE }
   command = { type = clrflag which = JX_mobile_army_PENDING }
   command = { type = setflag which = JX_PRODUCTION_mobile_army_0 }
+  command = { type = build_time
+when = on_upgrade
+value = -30
+which = d_21 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -53499,6 +53521,10 @@ event = {
   command = { type = setflag which = JX_cold_training_DONE }
   command = { type = clrflag which = JX_cold_training_PENDING }
   command = { type = setflag which = JX_PRODUCTION_cold_training_1 }
+  command = { type = build_time
+when = on_upgrade
+value = -30
+which = d_20 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -58150,6 +58176,12 @@ event = {
   command = { type = frozen_defense which = bergsjaeger value = 5 }
   command = { type = setflag which = JX_winter_school_DONE }
   command = { type = clrflag which = JX_winter_school_PENDING }
+  command = { type = frozen_move
+value = 5
+which = d_20 }
+  command = { type = frozen_defense
+value = 5
+which = d_20 }
  }
  action = {
   name = JX_winter_school_finish_0_A1
@@ -59045,6 +59077,10 @@ event = {
   command = { type = setflag which = JX_mobile_columns_DONE }
   command = { type = clrflag which = JX_mobile_columns_PENDING }
   command = { type = setflag which = JX_PRODUCTION_mobile_columns_0 }
+  command = { type = build_time
+when = on_upgrade
+value = -30
+which = d_21 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -176481,6 +176517,14 @@ which = d_19 }
 when = on_upgrade
 value = -43.5
 which = d_19 }
+  command = { type = build_cost
+when = on_upgrade
+value = -1.2
+which = d_20 }
+  command = { type = build_time
+when = on_upgrade
+value = -43.5
+which = d_20 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -176522,6 +176566,14 @@ event = {
   command = { type = tc_mod value = 10 }
   command = { type = setflag which = JX_army_production_DONE }
   command = { type = clrflag which = JX_army_production_PENDING }
+  command = { type = build_cost
+when = on_upgrade
+value = -3.0
+which = d_21 }
+  command = { type = build_time
+when = on_upgrade
+value = -47.25
+which = d_21 }
  }
  action = {
   name = ACTION_NAME_OK
@@ -197064,7 +197116,7 @@ which = JX_UNIQUE_INTRO_B_02_DONE }
 
 Country: JAP. Module: unique_unit_introductions. Earliest year: 1938. Triggered receiver: False. Persistent: True.
 
-Large flying boats give Japan a long-range maritime search force. H6K equipment enters service from 1938; H8K equipment follows from 1942 when its research is complete. One initially recruited formation joins at an operational Japanese home airfield. Its equipment uses the latest researched model whose service year has arrived. The first formation is already funded and recruited: this issue takes no money, manpower or supplies from the national pool. Further formations require normal production, crews and maintenance. If no listed home base is usable, the issue waits until one is ready.
+Flying boats search distant sea lanes and patrol shipping routes. Their long endurance, detection equipment and low fuel use come at the cost of weak strikes against surface fleets. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.
 
 ```text
 # unique_intro_d_14:
@@ -348429,7 +348481,7 @@ event = {
 
 Country: JAP. Module: unique_unit_introductions. Earliest year: 1937. Triggered receiver: False. Persistent: True.
 
-This expeditionary division combines full infantry strength with assault engineers and a lighter support train. It improves jungle, forest, river and urban operations while using fewer supplies, at the cost of some defence and anti-armour strength. This organisation is an alternative development for Japan. One initially recruited formation joins at an operational Japanese home assembly area. Its equipment uses the latest researched model whose service year has arrived. The first formation is already funded and recruited: this issue takes no money, manpower or supplies from the national pool. Further formations require normal production, crews and maintenance. If no listed home base is usable, the issue waits until one is ready.
+Assault infantry bring stronger firepower, offensive endurance and engineers for jungle, river and urban fighting. They cost more than ordinary infantry and sacrifice some defence. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.
 
 ```text
 # unique_intro_d_19:
@@ -384429,7 +384481,7 @@ which = JX_UNIQUE_INTRO_D_19_DONE }
 
 Country: JAP. Module: unique_unit_introductions. Earliest year: 1938. Triggered receiver: False. Persistent: True.
 
-Long-range land-based naval bombers retain full naval striking power. They cost less to construct but use more fuel and are more vulnerable than standard naval bombers. Flying boats remain better maritime search aircraft. One initially recruited formation joins at an operational Japanese home airfield. Its equipment uses the latest researched model whose service year has arrived. The first formation is already funded and recruited: this issue takes no money, manpower or supplies from the national pool. Further formations require normal production, crews and maintenance. If no listed home base is usable, the issue waits until one is ready.
+Naval attack bombers concentrate torpedo and bomb strikes against fleets. They hit much harder than flying boats but have less endurance, weaker search capability and greater fuel demand. The first formation is already funded and recruited. It arrives fully equipped at an operational Japanese home base after the required research. Further formations require normal production, crews and upkeep. Organisation recovers normally.
 
 ```text
 # unique_intro_d_17:
@@ -633156,6 +633208,6282 @@ event = {
   command = { trigger = { flag = JX_R14_EXEC_1378 } type = clrflag which = JX_cambodia_PENDING }
   command = { trigger = { flag = JX_R14_EXEC_1378 } type = setflag which = JX_cambodia_ANNOUNCED }
   command = { type = clrflag which = JX_R14_EXEC_1378 }
+ }
+}
+```
+
+### 28603185: Light Mountain Division enters service
+
+Country: JAP. Module: unique_unit_introductions. Earliest year: 1935. Triggered receiver: False. Persistent: True.
+
+The first light mountain division is ready, fully equipped and recruited. It takes no money, manpower or supplies from the national reserve. Further divisions use normal production and upkeep. Later equipment follows the matching Mountain Infantry research. Allow time for organisation to recover before fighting.
+
+```text
+# r17_intro_d_20:
+event = {
+ id = 28603185
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_r17_intro_d_20_NAME
+ desc = JX_r17_intro_d_20_DESC
+ style = 2
+ picture = "jx_r17_mountain"
+ persistent = yes
+ trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } OR = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } AND = { owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } } } }
+ date = { day = 0 month = january year = 1935 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_r17_intro_d_20_A0
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP }  }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP }  } type = setflag which = JX_R14_EXEC_1379 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = activate_unit_type which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_20_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_UNIQUE_D_20_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+	year = 1939
+	technology = 1260
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1270
+			}
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+	year = 1942
+	technology = 1270
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+	year = 1945
+	technology = 1280
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+	year = 1948
+	technology = 1290
+ } } type = new_model
+which = d_20
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 27240 NOT = { flag = JX_UNIQUE_D_20_TECH_27240 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_27240 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2400
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2400
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2400 NOT = { flag = JX_UNIQUE_D_20_TECH_2400 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2400 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2410
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2410
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2410 NOT = { flag = JX_UNIQUE_D_20_TECH_2410 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2410 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2420
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2420
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2420 NOT = { flag = JX_UNIQUE_D_20_TECH_2420 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2420 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2430
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2430
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2430 NOT = { flag = JX_UNIQUE_D_20_TECH_2430 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2430 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_20
+value = -42.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_20_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_20_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_20_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5960 NOT = { flag = JX_UNIQUE_D_20_TECH_5960 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5960 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_20_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_move
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_attack
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_defense
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6160 NOT = { flag = JX_UNIQUE_D_20_TECH_6160 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_move
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_attack
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_defense
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6190 NOT = { flag = JX_UNIQUE_D_20_TECH_6190 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6190 }
+  command = { trigger = { flag = JX_R14_EXEC_1379 } type = add_corps which = "1st Light Mountain Division" value = land where = 1552 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  year = 1935 technology = 1250 NOT = { OR = { AND = { year = 1939 technology = 1260 } AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  year = 1939 technology = 1260 NOT = { OR = { AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  year = 1942 technology = 1270 NOT = { OR = { AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  year = 1945 technology = 1280 NOT = { OR = { AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1379 } AND = {  year = 1948 technology = 1290  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1379 } type = damage_division which = "1st Light Mountain Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1379 } type = setflag which = JX_R17_ISSUED_d_20 }
+  command = { type = clrflag which = JX_R14_EXEC_1379 }
+ }
+ action = {
+  name = JX_r17_intro_d_20_A1
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } } type = setflag which = JX_R14_EXEC_1380 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = activate_unit_type which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_20_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_UNIQUE_D_20_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+	year = 1939
+	technology = 1260
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1270
+			}
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+	year = 1942
+	technology = 1270
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+	year = 1945
+	technology = 1280
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+	year = 1948
+	technology = 1290
+ } } type = new_model
+which = d_20
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 27240 NOT = { flag = JX_UNIQUE_D_20_TECH_27240 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_27240 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2400
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2400
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2400 NOT = { flag = JX_UNIQUE_D_20_TECH_2400 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2400 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2410
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2410
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2410 NOT = { flag = JX_UNIQUE_D_20_TECH_2410 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2410 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2420
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2420
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2420 NOT = { flag = JX_UNIQUE_D_20_TECH_2420 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2420 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2430
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2430
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2430 NOT = { flag = JX_UNIQUE_D_20_TECH_2430 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2430 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_20
+value = -42.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_20_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_20_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_20_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5960 NOT = { flag = JX_UNIQUE_D_20_TECH_5960 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5960 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_20_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_move
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_attack
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_defense
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6160 NOT = { flag = JX_UNIQUE_D_20_TECH_6160 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_move
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_attack
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_defense
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6190 NOT = { flag = JX_UNIQUE_D_20_TECH_6190 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6190 }
+  command = { trigger = { flag = JX_R14_EXEC_1380 } type = add_corps which = "1st Light Mountain Division" value = land where = 1554 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  year = 1935 technology = 1250 NOT = { OR = { AND = { year = 1939 technology = 1260 } AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  year = 1939 technology = 1260 NOT = { OR = { AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  year = 1942 technology = 1270 NOT = { OR = { AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  year = 1945 technology = 1280 NOT = { OR = { AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1380 } AND = {  year = 1948 technology = 1290  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1380 } type = damage_division which = "1st Light Mountain Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1380 } type = setflag which = JX_R17_ISSUED_d_20 }
+  command = { type = clrflag which = JX_R14_EXEC_1380 }
+ }
+ action = {
+  name = JX_r17_intro_d_20_A2
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } } type = setflag which = JX_R14_EXEC_1381 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = activate_unit_type which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_20_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_UNIQUE_D_20_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+	year = 1939
+	technology = 1260
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1270
+			}
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+	year = 1942
+	technology = 1270
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+	year = 1945
+	technology = 1280
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+	year = 1948
+	technology = 1290
+ } } type = new_model
+which = d_20
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 27240 NOT = { flag = JX_UNIQUE_D_20_TECH_27240 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_27240 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2400
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2400
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2400 NOT = { flag = JX_UNIQUE_D_20_TECH_2400 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2400 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2410
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2410
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2410 NOT = { flag = JX_UNIQUE_D_20_TECH_2410 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2410 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2420
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2420
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2420 NOT = { flag = JX_UNIQUE_D_20_TECH_2420 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2420 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2430
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2430
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2430 NOT = { flag = JX_UNIQUE_D_20_TECH_2430 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2430 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_20
+value = -42.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_20_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_20_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_20_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5960 NOT = { flag = JX_UNIQUE_D_20_TECH_5960 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5960 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_20_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_move
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_attack
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_defense
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6160 NOT = { flag = JX_UNIQUE_D_20_TECH_6160 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_move
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_attack
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_defense
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6190 NOT = { flag = JX_UNIQUE_D_20_TECH_6190 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6190 }
+  command = { trigger = { flag = JX_R14_EXEC_1381 } type = add_corps which = "1st Light Mountain Division" value = land where = 1557 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  year = 1935 technology = 1250 NOT = { OR = { AND = { year = 1939 technology = 1260 } AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  year = 1939 technology = 1260 NOT = { OR = { AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  year = 1942 technology = 1270 NOT = { OR = { AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  year = 1945 technology = 1280 NOT = { OR = { AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1381 } AND = {  year = 1948 technology = 1290  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1381 } type = damage_division which = "1st Light Mountain Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1381 } type = setflag which = JX_R17_ISSUED_d_20 }
+  command = { type = clrflag which = JX_R14_EXEC_1381 }
+ }
+ action = {
+  name = JX_r17_intro_d_20_A3
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } NOT = { AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_R17_ISSUED_d_20 } owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } NOT = { AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } } } type = setflag which = JX_R14_EXEC_1382 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = activate_unit_type which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1935 technology = 1250  NOT = { flag = JX_UNIQUE_D_20_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_20_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1935 technology = 1250 NOT = { flag = JX_UNIQUE_D_20_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+	year = 1939
+	technology = 1260
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1270
+			}
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+	year = 1942
+	technology = 1270
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+	year = 1945
+	technology = 1280
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+ } } type = new_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+	year = 1948
+	technology = 1290
+ } } type = new_model
+which = d_20
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+ } } type = scrap_model
+which = d_20
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_20_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = jungle_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_attack
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 27240
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_27240
+	}
+ } } type = swamp_move
+value = 5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 27240 NOT = { flag = JX_UNIQUE_D_20_TECH_27240 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_27240 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2400
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2400
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2400 NOT = { flag = JX_UNIQUE_D_20_TECH_2400 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2400 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2410
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2410
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2410 NOT = { flag = JX_UNIQUE_D_20_TECH_2410 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2410 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2420
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2420
+	}
+ } } type = hard_attack
+value = 0.5
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2420 NOT = { flag = JX_UNIQUE_D_20_TECH_2420 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2420 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 2430
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_2430
+	}
+ } } type = hard_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 2430 NOT = { flag = JX_UNIQUE_D_20_TECH_2430 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_2430 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_20
+value = -42.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_20_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = frozen_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5920
+	}
+ } } type = snow_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_20_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_move
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_attack
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5940
+	}
+ } } type = forest_defense
+value = 3
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_20_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_move
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_attack
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5960
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5960
+	}
+ } } type = desert_defense
+value = 1
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5960 NOT = { flag = JX_UNIQUE_D_20_TECH_5960 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5960 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = mountain_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_move
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_attack
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_5980
+	}
+ } } type = muddy_defense
+value = 2
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_20_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_move
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_attack
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6160
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6160
+	}
+ } } type = night_defense
+value = 10
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6160 NOT = { flag = JX_UNIQUE_D_20_TECH_6160 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_move
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_attack
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	technology = 6190
+	NOT = {
+		flag = JX_UNIQUE_D_20_TECH_6190
+	}
+ } } type = night_defense
+value = 20
+which = d_20 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  country = JAP flag = JX_UNIQUE_D_20_ACTIVE technology = 6190 NOT = { flag = JX_UNIQUE_D_20_TECH_6190 }  } } type = setflag which = JX_UNIQUE_D_20_TECH_6190 }
+  command = { trigger = { flag = JX_R14_EXEC_1382 } type = add_corps which = "1st Light Mountain Division" value = land where = 1549 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  year = 1935 technology = 1250 NOT = { OR = { AND = { year = 1939 technology = 1260 } AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  year = 1939 technology = 1260 NOT = { OR = { AND = { year = 1942 technology = 1270 } AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  year = 1942 technology = 1270 NOT = { OR = { AND = { year = 1945 technology = 1280 } AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  year = 1945 technology = 1280 NOT = { OR = { AND = { year = 1948 technology = 1290 } } }  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1382 } AND = {  year = 1948 technology = 1290  } } type = add_division which = "1st Light Mountain Division" value = d_20 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1382 } type = damage_division which = "1st Light Mountain Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1382 } type = setflag which = JX_R17_ISSUED_d_20 }
+  command = { type = clrflag which = JX_R14_EXEC_1382 }
+ }
+}
+```
+
+### 28603186: Motorised Advance Division enters service
+
+Country: JAP. Module: unique_unit_introductions. Earliest year: 1937. Triggered receiver: False. Persistent: True.
+
+The first motorised advance division is ready, fully equipped and recruited. It takes no money, manpower or supplies from the national reserve. Further divisions use normal production and upkeep. Later equipment follows the matching Motorised Infantry research. Allow time for organisation to recover before fighting.
+
+```text
+# r17_intro_d_21:
+event = {
+ id = 28603186
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_r17_intro_d_21_NAME
+ desc = JX_r17_intro_d_21_DESC
+ style = 2
+ picture = "jx_r17_mobile"
+ persistent = yes
+ trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } OR = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } AND = { owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } } } }
+ date = { day = 0 month = january year = 1937 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_r17_intro_d_21_A0
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP }  }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP }  } type = setflag which = JX_R14_EXEC_1383 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = activate_unit_type which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_21_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_UNIQUE_D_21_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+	year = 1939
+	technology = 1400
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1410
+			}
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+	year = 1942
+	technology = 1410
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+	year = 1945
+	technology = 1420
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+	year = 1948
+	technology = 1430
+ } } type = new_model
+which = d_21
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5160
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5160
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -40.95 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5160 NOT = { flag = JX_UNIQUE_D_21_TECH_5160 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -22.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_21_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_21_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5930 NOT = { flag = JX_UNIQUE_D_21_TECH_5930 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5930 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_21_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5950 NOT = { flag = JX_UNIQUE_D_21_TECH_5950 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5950 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_move
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_defense
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5970 NOT = { flag = JX_UNIQUE_D_21_TECH_5970 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5970 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_21_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5990 NOT = { flag = JX_UNIQUE_D_21_TECH_5990 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5990 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_move
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6740 NOT = { flag = JX_UNIQUE_D_21_TECH_6740 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6740 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = muddy_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = desert_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = mountain_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = hill_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = forest_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = swamp_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = urban_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6070 NOT = { flag = JX_UNIQUE_D_21_TECH_6070 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6070 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6450 NOT = { flag = JX_UNIQUE_D_21_TECH_6450 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6450 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6460 NOT = { flag = JX_UNIQUE_D_21_TECH_6460 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6460 }
+  command = { trigger = { flag = JX_R14_EXEC_1383 } type = add_corps which = "1st Motorised Advance Division" value = land where = 1552 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  year = 1937 technology = 1396 NOT = { OR = { AND = { year = 1939 technology = 1400 } AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  year = 1939 technology = 1400 NOT = { OR = { AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  year = 1942 technology = 1410 NOT = { OR = { AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  year = 1945 technology = 1420 NOT = { OR = { AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1383 } AND = {  year = 1948 technology = 1430  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1383 } type = damage_division which = "1st Motorised Advance Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1383 } type = setflag which = JX_R17_ISSUED_d_21 }
+  command = { type = clrflag which = JX_R14_EXEC_1383 }
+ }
+ action = {
+  name = JX_r17_intro_d_21_A1
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } } type = setflag which = JX_R14_EXEC_1384 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = activate_unit_type which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_21_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_UNIQUE_D_21_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+	year = 1939
+	technology = 1400
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1410
+			}
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+	year = 1942
+	technology = 1410
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+	year = 1945
+	technology = 1420
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+	year = 1948
+	technology = 1430
+ } } type = new_model
+which = d_21
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5160
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5160
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -40.95 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5160 NOT = { flag = JX_UNIQUE_D_21_TECH_5160 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -22.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_21_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_21_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5930 NOT = { flag = JX_UNIQUE_D_21_TECH_5930 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5930 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_21_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5950 NOT = { flag = JX_UNIQUE_D_21_TECH_5950 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5950 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_move
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_defense
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5970 NOT = { flag = JX_UNIQUE_D_21_TECH_5970 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5970 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_21_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5990 NOT = { flag = JX_UNIQUE_D_21_TECH_5990 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5990 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_move
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6740 NOT = { flag = JX_UNIQUE_D_21_TECH_6740 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6740 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = muddy_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = desert_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = mountain_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = hill_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = forest_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = swamp_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = urban_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6070 NOT = { flag = JX_UNIQUE_D_21_TECH_6070 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6070 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6450 NOT = { flag = JX_UNIQUE_D_21_TECH_6450 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6450 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6460 NOT = { flag = JX_UNIQUE_D_21_TECH_6460 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6460 }
+  command = { trigger = { flag = JX_R14_EXEC_1384 } type = add_corps which = "1st Motorised Advance Division" value = land where = 1554 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  year = 1937 technology = 1396 NOT = { OR = { AND = { year = 1939 technology = 1400 } AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  year = 1939 technology = 1400 NOT = { OR = { AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  year = 1942 technology = 1410 NOT = { OR = { AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  year = 1945 technology = 1420 NOT = { OR = { AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1384 } AND = {  year = 1948 technology = 1430  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1384 } type = damage_division which = "1st Motorised Advance Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1384 } type = setflag which = JX_R17_ISSUED_d_21 }
+  command = { type = clrflag which = JX_R14_EXEC_1384 }
+ }
+ action = {
+  name = JX_r17_intro_d_21_A2
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } } type = setflag which = JX_R14_EXEC_1385 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = activate_unit_type which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_21_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_UNIQUE_D_21_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+	year = 1939
+	technology = 1400
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1410
+			}
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+	year = 1942
+	technology = 1410
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+	year = 1945
+	technology = 1420
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+	year = 1948
+	technology = 1430
+ } } type = new_model
+which = d_21
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5160
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5160
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -40.95 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5160 NOT = { flag = JX_UNIQUE_D_21_TECH_5160 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -22.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_21_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_21_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5930 NOT = { flag = JX_UNIQUE_D_21_TECH_5930 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5930 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_21_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5950 NOT = { flag = JX_UNIQUE_D_21_TECH_5950 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5950 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_move
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_defense
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5970 NOT = { flag = JX_UNIQUE_D_21_TECH_5970 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5970 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_21_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5990 NOT = { flag = JX_UNIQUE_D_21_TECH_5990 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5990 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_move
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6740 NOT = { flag = JX_UNIQUE_D_21_TECH_6740 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6740 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = muddy_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = desert_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = mountain_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = hill_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = forest_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = swamp_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = urban_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6070 NOT = { flag = JX_UNIQUE_D_21_TECH_6070 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6070 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6450 NOT = { flag = JX_UNIQUE_D_21_TECH_6450 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6450 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6460 NOT = { flag = JX_UNIQUE_D_21_TECH_6460 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6460 }
+  command = { trigger = { flag = JX_R14_EXEC_1385 } type = add_corps which = "1st Motorised Advance Division" value = land where = 1557 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  year = 1937 technology = 1396 NOT = { OR = { AND = { year = 1939 technology = 1400 } AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  year = 1939 technology = 1400 NOT = { OR = { AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  year = 1942 technology = 1410 NOT = { OR = { AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  year = 1945 technology = 1420 NOT = { OR = { AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1385 } AND = {  year = 1948 technology = 1430  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1385 } type = damage_division which = "1st Motorised Advance Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1385 } type = setflag which = JX_R17_ISSUED_d_21 }
+  command = { type = clrflag which = JX_R14_EXEC_1385 }
+ }
+ action = {
+  name = JX_r17_intro_d_21_A3
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } NOT = { AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_R17_ISSUED_d_21 } owned = { province = 1549 data = JAP } control = { province = 1549 data = JAP } NOT = { AND = { owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } } NOT = { AND = { owned = { province = 1554 data = JAP } control = { province = 1554 data = JAP } } } NOT = { AND = { owned = { province = 1557 data = JAP } control = { province = 1557 data = JAP } } } } type = setflag which = JX_R14_EXEC_1386 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = activate_unit_type which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 1396  NOT = { flag = JX_UNIQUE_D_21_ACTIVE }  } } type = setflag which = JX_UNIQUE_D_21_ACTIVE }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1937 technology = 1396 NOT = { flag = JX_UNIQUE_D_21_MODEL_0 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+	year = 1939
+	technology = 1400
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1410
+			}
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+	year = 1942
+	technology = 1410
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+	year = 1945
+	technology = 1420
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+ } } type = new_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+	year = 1948
+	technology = 1430
+ } } type = new_model
+which = d_21
+value = 4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+ } } type = scrap_model
+which = d_21
+value = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 }  } } type = setflag which = JX_UNIQUE_D_21_MODEL_4 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5160
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5160
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -40.95 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5160 NOT = { flag = JX_UNIQUE_D_21_TECH_5160 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5160 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5180
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5180
+	}
+ } } type = build_time
+when = on_upgrade
+which = d_21
+value = -22.05 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5180 NOT = { flag = JX_UNIQUE_D_21_TECH_5180 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5180 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5920
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5920
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5920 NOT = { flag = JX_UNIQUE_D_21_TECH_5920 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5920 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = frozen_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5930
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5930
+	}
+ } } type = snow_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5930 NOT = { flag = JX_UNIQUE_D_21_TECH_5930 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5930 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5940
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5940
+	}
+ } } type = forest_defense
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5940 NOT = { flag = JX_UNIQUE_D_21_TECH_5940 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5940 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_move
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = jungle_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5950
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5950
+	}
+ } } type = forest_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5950 NOT = { flag = JX_UNIQUE_D_21_TECH_5950 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5950 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_move
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5970
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5970
+	}
+ } } type = desert_defense
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5970 NOT = { flag = JX_UNIQUE_D_21_TECH_5970 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5970 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5980
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5980
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5980 NOT = { flag = JX_UNIQUE_D_21_TECH_5980 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5980 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = mountain_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_move
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 5990
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_5990
+	}
+ } } type = muddy_defense
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 5990 NOT = { flag = JX_UNIQUE_D_21_TECH_5990 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_5990 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_move
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6740
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6740
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6740 NOT = { flag = JX_UNIQUE_D_21_TECH_6740 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6740 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = muddy_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = desert_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = mountain_attack
+value = 3
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = hill_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = forest_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = jungle_attack
+value = 1
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = swamp_attack
+value = 2
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6070
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6070
+	}
+ } } type = urban_attack
+value = 4
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6070 NOT = { flag = JX_UNIQUE_D_21_TECH_6070 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6070 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6450
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6450
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6450 NOT = { flag = JX_UNIQUE_D_21_TECH_6450 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6450 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_attack
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	technology = 6460
+	NOT = {
+		flag = JX_UNIQUE_D_21_TECH_6460
+	}
+ } } type = night_defense
+value = 10
+which = d_21 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  country = JAP flag = JX_UNIQUE_D_21_ACTIVE technology = 6460 NOT = { flag = JX_UNIQUE_D_21_TECH_6460 }  } } type = setflag which = JX_UNIQUE_D_21_TECH_6460 }
+  command = { trigger = { flag = JX_R14_EXEC_1386 } type = add_corps which = "1st Motorised Advance Division" value = land where = 1549 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  year = 1937 technology = 1396 NOT = { OR = { AND = { year = 1939 technology = 1400 } AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 0 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  year = 1939 technology = 1400 NOT = { OR = { AND = { year = 1942 technology = 1410 } AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 1 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  year = 1942 technology = 1410 NOT = { OR = { AND = { year = 1945 technology = 1420 } AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 2 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  year = 1945 technology = 1420 NOT = { OR = { AND = { year = 1948 technology = 1430 } } }  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 3 }
+  command = { trigger = { AND = { flag = JX_R14_EXEC_1386 } AND = {  year = 1948 technology = 1430  } } type = add_division which = "1st Motorised Advance Division" value = d_21 when = 4 }
+  command = { trigger = { flag = JX_R14_EXEC_1386 } type = damage_division which = "1st Motorised Advance Division" value = JAP where = -100 }
+  command = { trigger = { flag = JX_R14_EXEC_1386 } type = setflag which = JX_R17_ISSUED_d_21 }
+  command = { type = clrflag which = JX_R14_EXEC_1386 }
+ }
+}
+```
+
+### 28603187: Light Mountain Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1939. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_20_1:
+event = {
+ id = 28603187
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_20_1_NAME
+ desc = JX_unique_upgrade_d_20_1_DESC
+ style = 2
+ picture = "jx_r17_mountain"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 } }
+ date = { day = 0 month = january year = 1939 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_20_1_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+	year = 1939
+	technology = 1260
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1270
+			}
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+}
+type = new_model
+which = d_20
+value = 1 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1939
+	technology = 1260
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_1
+	}
+}
+type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1939 technology = 1260 NOT = { flag = JX_UNIQUE_D_20_MODEL_1 } } type = setflag which = JX_UNIQUE_D_20_MODEL_1 }
+ }
+}
+```
+
+### 28603188: Light Mountain Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1942. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_20_2:
+event = {
+ id = 28603188
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_20_2_NAME
+ desc = JX_unique_upgrade_d_20_2_DESC
+ style = 2
+ picture = "jx_r17_mountain"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 } }
+ date = { day = 0 month = january year = 1942 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_20_2_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+	year = 1942
+	technology = 1270
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1280
+			}
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+}
+type = new_model
+which = d_20
+value = 2 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+}
+type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1942
+	technology = 1270
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_2
+	}
+}
+type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1942 technology = 1270 NOT = { flag = JX_UNIQUE_D_20_MODEL_2 } } type = setflag which = JX_UNIQUE_D_20_MODEL_2 }
+ }
+}
+```
+
+### 28603189: Light Mountain Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1945. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_20_3:
+event = {
+ id = 28603189
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_20_3_NAME
+ desc = JX_unique_upgrade_d_20_3_DESC
+ style = 2
+ picture = "jx_r17_mountain"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 } }
+ date = { day = 0 month = january year = 1945 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_20_3_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+	year = 1945
+	technology = 1280
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1290
+			}
+		}
+	}
+}
+type = new_model
+which = d_20
+value = 3 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+}
+type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+}
+type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1945
+	technology = 1280
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_3
+	}
+}
+type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1945 technology = 1280 NOT = { flag = JX_UNIQUE_D_20_MODEL_3 } } type = setflag which = JX_UNIQUE_D_20_MODEL_3 }
+ }
+}
+```
+
+### 28603190: Light Mountain Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1948. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_20_4:
+event = {
+ id = 28603190
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_20_4_NAME
+ desc = JX_unique_upgrade_d_20_4_DESC
+ style = 2
+ picture = "jx_r17_mountain"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 } }
+ date = { day = 0 month = january year = 1948 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_20_4_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+	year = 1948
+	technology = 1290
+}
+type = new_model
+which = d_20
+value = 4 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+}
+type = scrap_model
+which = d_20
+value = 0 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+}
+type = scrap_model
+which = d_20
+value = 1 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+}
+type = scrap_model
+which = d_20
+value = 2 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_20_ACTIVE
+	year = 1948
+	technology = 1290
+	NOT = {
+		flag = JX_UNIQUE_D_20_MODEL_4
+	}
+}
+type = scrap_model
+which = d_20
+value = 3 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_20_ACTIVE year = 1948 technology = 1290 NOT = { flag = JX_UNIQUE_D_20_MODEL_4 } } type = setflag which = JX_UNIQUE_D_20_MODEL_4 }
+ }
+}
+```
+
+### 28603191: Motorised Advance Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1939. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_21_1:
+event = {
+ id = 28603191
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_21_1_NAME
+ desc = JX_unique_upgrade_d_21_1_DESC
+ style = 2
+ picture = "jx_r17_mobile"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 } }
+ date = { day = 0 month = january year = 1939 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_21_1_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+	year = 1939
+	technology = 1400
+	NOT = {
+		OR = {
+			AND = {
+				year = 1942
+				technology = 1410
+			}
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+}
+type = new_model
+which = d_21
+value = 1 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1939
+	technology = 1400
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_1
+	}
+}
+type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1939 technology = 1400 NOT = { flag = JX_UNIQUE_D_21_MODEL_1 } } type = setflag which = JX_UNIQUE_D_21_MODEL_1 }
+ }
+}
+```
+
+### 28603192: Motorised Advance Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1942. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_21_2:
+event = {
+ id = 28603192
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_21_2_NAME
+ desc = JX_unique_upgrade_d_21_2_DESC
+ style = 2
+ picture = "jx_r17_mobile"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 } }
+ date = { day = 0 month = january year = 1942 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_21_2_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+	year = 1942
+	technology = 1410
+	NOT = {
+		OR = {
+			AND = {
+				year = 1945
+				technology = 1420
+			}
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+}
+type = new_model
+which = d_21
+value = 2 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+}
+type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1942
+	technology = 1410
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_2
+	}
+}
+type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1942 technology = 1410 NOT = { flag = JX_UNIQUE_D_21_MODEL_2 } } type = setflag which = JX_UNIQUE_D_21_MODEL_2 }
+ }
+}
+```
+
+### 28603193: Motorised Advance Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1945. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_21_3:
+event = {
+ id = 28603193
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_21_3_NAME
+ desc = JX_unique_upgrade_d_21_3_DESC
+ style = 2
+ picture = "jx_r17_mobile"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 } }
+ date = { day = 0 month = january year = 1945 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_21_3_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+	year = 1945
+	technology = 1420
+	NOT = {
+		OR = {
+			AND = {
+				year = 1948
+				technology = 1430
+			}
+		}
+	}
+}
+type = new_model
+which = d_21
+value = 3 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+}
+type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+}
+type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1945
+	technology = 1420
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_3
+	}
+}
+type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1945 technology = 1420 NOT = { flag = JX_UNIQUE_D_21_MODEL_3 } } type = setflag which = JX_UNIQUE_D_21_MODEL_3 }
+ }
+}
+```
+
+### 28603194: Motorised Advance Division equipment improves
+
+Country: JAP. Module: unique_unit_upgrades. Earliest year: 1948. Triggered receiver: False. Persistent: True.
+
+The researched equipment is now available for these divisions. Existing formations can upgrade through normal production funding.
+
+```text
+# unique_upgrade_d_21_4:
+event = {
+ id = 28603194
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_unique_upgrade_d_21_4_NAME
+ desc = JX_unique_upgrade_d_21_4_DESC
+ style = 2
+ picture = "jx_r17_mobile"
+ persistent = yes
+ trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 } }
+ date = { day = 0 month = january year = 1948 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_unique_upgrade_d_21_4_A0
+  ai_chance = 100
+  trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 } }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+	year = 1948
+	technology = 1430
+}
+type = new_model
+which = d_21
+value = 4 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+}
+type = scrap_model
+which = d_21
+value = 0 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+}
+type = scrap_model
+which = d_21
+value = 1 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+}
+type = scrap_model
+which = d_21
+value = 2 }
+  command = { trigger = {
+	country = JAP
+	flag = JX_UNIQUE_D_21_ACTIVE
+	year = 1948
+	technology = 1430
+	NOT = {
+		flag = JX_UNIQUE_D_21_MODEL_4
+	}
+}
+type = scrap_model
+which = d_21
+value = 3 }
+  command = { trigger = { country = JAP flag = JX_UNIQUE_D_21_ACTIVE year = 1948 technology = 1430 NOT = { flag = JX_UNIQUE_D_21_MODEL_4 } } type = setflag which = JX_UNIQUE_D_21_MODEL_4 }
+ }
+}
+```
+
+### 28603195: New factories open
+
+Country: JAP. Module: industry. Earliest year: 1934. Triggered receiver: False. Persistent: False.
+
+Dispersed machine shops and subcontractors add six IC to national industrial capacity. Domestic contracts add 12 energy, 6 metal and 3 rare materials daily. These openings occur once; they grant no oil or military formations.
+
+```text
+# r17_industry_1934:
+event = {
+ id = 28603195
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_r17_industry_1934_NAME
+ desc = JX_r17_industry_1934_DESC
+ style = 2
+ picture = "jx_industry"
+ trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1934 NOT = { flag = JX_R17_INDUSTRY_1934 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+ date = { day = 0 month = january year = 1934 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_r17_industry_1934_A0
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1934 NOT = { flag = JX_R17_INDUSTRY_1934 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1934 NOT = { flag = JX_R17_INDUSTRY_1934 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } type = setflag which = JX_R14_EXEC_1387 }
+  command = { trigger = { flag = JX_R14_EXEC_1387 } type = free_ic value = 6 }
+  command = { trigger = { flag = JX_R14_EXEC_1387 } type = free_energy value = 12 }
+  command = { trigger = { flag = JX_R14_EXEC_1387 } type = free_metal value = 6 }
+  command = { trigger = { flag = JX_R14_EXEC_1387 } type = free_rare_materials value = 3 }
+  command = { trigger = { flag = JX_R14_EXEC_1387 } type = setflag which = JX_R17_INDUSTRY_1934 }
+  command = { type = clrflag which = JX_R14_EXEC_1387 }
+ }
+}
+```
+
+### 28603196: New factories open
+
+Country: JAP. Module: industry. Earliest year: 1936. Triggered receiver: False. Persistent: False.
+
+Dispersed machine shops and subcontractors add six IC to national industrial capacity. Domestic contracts add 12 energy, 6 metal and 3 rare materials daily. These openings occur once; they grant no oil or military formations.
+
+```text
+# r17_industry_1936:
+event = {
+ id = 28603196
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_r17_industry_1936_NAME
+ desc = JX_r17_industry_1936_DESC
+ style = 2
+ picture = "jx_industry"
+ trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1936 NOT = { flag = JX_R17_INDUSTRY_1936 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+ date = { day = 0 month = january year = 1936 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_r17_industry_1936_A0
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1936 NOT = { flag = JX_R17_INDUSTRY_1936 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1936 NOT = { flag = JX_R17_INDUSTRY_1936 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } type = setflag which = JX_R14_EXEC_1388 }
+  command = { trigger = { flag = JX_R14_EXEC_1388 } type = free_ic value = 6 }
+  command = { trigger = { flag = JX_R14_EXEC_1388 } type = free_energy value = 12 }
+  command = { trigger = { flag = JX_R14_EXEC_1388 } type = free_metal value = 6 }
+  command = { trigger = { flag = JX_R14_EXEC_1388 } type = free_rare_materials value = 3 }
+  command = { trigger = { flag = JX_R14_EXEC_1388 } type = setflag which = JX_R17_INDUSTRY_1936 }
+  command = { type = clrflag which = JX_R14_EXEC_1388 }
+ }
+}
+```
+
+### 28603197: New factories open
+
+Country: JAP. Module: industry. Earliest year: 1939. Triggered receiver: False. Persistent: False.
+
+Dispersed machine shops and subcontractors add six IC to national industrial capacity. Domestic contracts add 12 energy, 6 metal and 3 rare materials daily. These openings occur once; they grant no oil or military formations.
+
+```text
+# r17_industry_1939:
+event = {
+ id = 28603197
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_r17_industry_1939_NAME
+ desc = JX_r17_industry_1939_DESC
+ style = 2
+ picture = "jx_industry"
+ trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1939 NOT = { flag = JX_R17_INDUSTRY_1939 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+ date = { day = 0 month = january year = 1939 }
+ offset = 3
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_r17_industry_1939_A0
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1939 NOT = { flag = JX_R17_INDUSTRY_1939 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1939 NOT = { flag = JX_R17_INDUSTRY_1939 } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } type = setflag which = JX_R14_EXEC_1389 }
+  command = { trigger = { flag = JX_R14_EXEC_1389 } type = free_ic value = 6 }
+  command = { trigger = { flag = JX_R14_EXEC_1389 } type = free_energy value = 12 }
+  command = { trigger = { flag = JX_R14_EXEC_1389 } type = free_metal value = 6 }
+  command = { trigger = { flag = JX_R14_EXEC_1389 } type = free_rare_materials value = 3 }
+  command = { trigger = { flag = JX_R14_EXEC_1389 } type = setflag which = JX_R17_INDUSTRY_1939 }
+  command = { type = clrflag which = JX_R14_EXEC_1389 }
+ }
+}
+```
+
+### 28603198: Fund Yamato and Musashi
+
+Country: JAP. Module: navy. Earliest year: 1937. Triggered receiver: False. Persistent: True.
+
+A special naval appropriation supports two heavy battleships. Pay 200 money and 1,500 supplies to place Yamato and Musashi in Production. Each line costs a fixed 2 IC daily and needs its normal construction time and crew. Fund both lines with 4 IC. Keep 20 manpower available when ordering; the ships use only their normal crews, not the full reserve. They are not completed ships. The offer requires the 1937 super-heavy battleship research and closes when the 1944 heavy hull is researched. No other battleship receives this subsidy.
+
+```text
+# r17_yamato:
+event = {
+ id = 28603198
+ random = no
+ country = JAP
+ save_date = yes
+ name = JX_r17_yamato_NAME
+ desc = JX_r17_yamato_DESC
+ style = 2
+ picture = "jx_naval"
+ persistent = yes
+ decision = { year = 1937 ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+ decision_trigger = { manpower = 20 money = 200 supplies = 1500 }
+ decision_picture = "jx_decision_naval"
+ trigger = { ai = yes ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } manpower = 20 money = 200 supplies = 1500 }
+ date = { day = 0 month = january year = 1937 }
+ offset = 7
+ deathdate = { day = 29 month = december year = 1950 }
+ action = {
+  name = JX_r17_yamato_A0
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } manpower = 20 money = 200 supplies = 1500 }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } manpower = 20 money = 200 supplies = 1500 } type = setflag which = JX_R14_EXEC_1390 }
+  command = { trigger = { flag = JX_R14_EXEC_1390 } type = money value = -200 }
+  command = { trigger = { flag = JX_R14_EXEC_1390 } type = supplies value = -1500 }
+  command = { trigger = { flag = JX_R14_EXEC_1390 } type = build_division which = battleship when = 1 cost = -2 name = "Yamato" }
+  command = { trigger = { flag = JX_R14_EXEC_1390 } type = build_division which = battleship when = 1 cost = -2 name = "Musashi" }
+  command = { trigger = { flag = JX_R14_EXEC_1390 } type = setflag which = JX_R17_YAMATO_ORDERED }
+  command = { type = clrflag which = JX_R14_EXEC_1390 }
+ }
+ action = {
+  name = JX_r17_yamato_A1
+  ai_chance = 0
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+  command = { }
+ }
+ action = {
+  name = JX_r17_yamato_A2
+  ai_chance = 100
+  trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } }
+  command = { trigger = { ai = no NOT = { ispuppet = JAP } flag = JX_ACTIVE year = 1937 technology = 3490 NOT = { technology = 12050 flag = JX_R17_YAMATO_ORDERED flag = JX_R17_YAMATO_DECLINED } owned = { province = 1552 data = JAP } control = { province = 1552 data = JAP } } type = setflag which = JX_R14_EXEC_1391 }
+  command = { trigger = { flag = JX_R14_EXEC_1391 } type = setflag which = JX_R17_YAMATO_DECLINED }
+  command = { type = clrflag which = JX_R14_EXEC_1391 }
  }
 }
 ```

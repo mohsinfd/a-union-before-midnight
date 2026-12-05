@@ -90,14 +90,11 @@ def models(unit):
                      'convoyattack':round(native.num(m,'convoyattack')*.8,2),
                      'airdetectioncapability':native.num(m,'airdetectioncapability')+1}
         elif unit=='d_14':
-            longest_range=max(longest_range,round(native.num(m,'range')*1.7))
-            changes={'cost':round(native.num(m,'cost')*1.15,2),
-                     'buildtime':round(native.num(m,'buildtime')*1.10),
-                     'range':longest_range,
-                     'surfacedetectioncapability':native.num(m,'surfacedetectioncapability')+2,
-                     'navalattack':round(native.num(m,'navalattack')*.75,2),
-                     'softattack':round(native.num(m,'softattack')*.75,2),
-                     'hardattack':round(native.num(m,'hardattack')*.75,2)}
+            longest_range=max(longest_range,round(native.num(m,'range')*2.2))
+            changes={'cost':round(native.num(m,'cost')*.9,2),'buildtime':round(native.num(m,'buildtime')*.9),
+                     'range':longest_range,'surfacedetectioncapability':native.num(m,'surfacedetectioncapability')+5,
+                     'navalattack':round(native.num(m,'navalattack')*.4,2),
+                     'softattack':0,'hardattack':0,'fuelconsumption':round(native.num(m,'fuelconsumption')*.85,3)}
         elif unit=='d_15':
             changes={'cost':round(native.num(m,'cost')*1.15,2),
                      'buildtime':round(native.num(m,'buildtime')*1.10),
@@ -110,10 +107,11 @@ def models(unit):
                      'range':longest_range,'airdefence':round(native.num(m,'airdefence')*1.15,2),
                      'maxspeed':round(native.num(m,'maxspeed')*.95),'fuelconsumption':round(native.num(m,'fuelconsumption')*1.1,3)}
         elif unit=='d_17':
-            longest_range=max(longest_range,round(native.num(m,'range')*1.5))
+            longest_range=max(longest_range,round(native.num(m,'range')*1.6))
             changes={'cost':round(native.num(m,'cost')*.95,2),'buildtime':round(native.num(m,'buildtime')*.95),
-                     'range':longest_range,'airdefence':round(native.num(m,'airdefence')*1.25,2),
-                     'fuelconsumption':round(native.num(m,'fuelconsumption')*1.15,3),
+                     'range':longest_range,'navalattack':round(native.num(m,'navalattack')*1.3,2),
+                     'airdefence':round(native.num(m,'airdefence')*1.3,2),
+                     'fuelconsumption':round(native.num(m,'fuelconsumption')*1.25,3),
                      'softattack':round(native.num(m,'softattack')*.5,2),'hardattack':round(native.num(m,'hardattack')*.5,2)}
         elif unit=='d_18':
             changes={'cost':round(native.num(m,'cost')*.8,3),'buildtime':round(native.num(m,'buildtime')*.8),
@@ -122,11 +120,29 @@ def models(unit):
                      'airattack':round(native.num(m,'airattack')*.8,2),'subattack':round(native.num(m,'subattack')*1.2,2),
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*.75,3)}
         elif unit=='d_19':
-            changes={'cost':round(native.num(m,'cost')*1.05,2),'buildtime':round(native.num(m,'buildtime')*.95),
+            changes={'cost':round(native.num(m,'cost')*1.2,2),'buildtime':round(native.num(m,'buildtime')*1.05),
+                     'softattack':round(native.num(m,'softattack')*1.25,2),
+                     'toughness':round(native.num(m,'toughness')*1.2,2),
+                     'maxspeed':native.num(m,'maxspeed')+1,
                      'supplyconsumption':round(native.num(m,'supplyconsumption')*.8,3),
                      'fuelconsumption':round(native.num(m,'fuelconsumption')*.75,3),
-                     'defensiveness':round(native.num(m,'defensiveness')*.9,2),
-                     'hardattack':max(0,native.num(m,'hardattack')-1)}
+                     'defensiveness':round(native.num(m,'defensiveness')*.95,2)}
+        elif unit=='d_20':
+            changes={'cost':round(native.num(m,'cost')*.85,2),'buildtime':round(native.num(m,'buildtime')*.85),
+                     'manpower':9,'maxspeed':native.num(m,'maxspeed')+1,
+                     'softattack':round(native.num(m,'softattack')*.85,2),'hardattack':round(native.num(m,'hardattack')*.65,2),
+                     'defensiveness':round(native.num(m,'defensiveness')*.85,2),
+                     'supplyconsumption':round(native.num(m,'supplyconsumption')*.65,3),
+                     'transportweight':round(native.num(m,'transportweight')*.7,2)}
+        elif unit=='d_21':
+            changes={'cost':round(native.num(m,'cost')*.7,2),'buildtime':round(native.num(m,'buildtime')*.8),
+                     'manpower':10,'maxspeed':round(native.num(m,'maxspeed')*.85,2),
+                     'softattack':round(native.num(m,'softattack')*.85,2),'hardattack':round(native.num(m,'hardattack')*.7,2),
+                     'toughness':round(native.num(m,'toughness')*.85,2),'defensiveness':round(native.num(m,'defensiveness')*.85,2),
+                     'fuelconsumption':round(native.num(m,'fuelconsumption')*.55,3),
+                     'supplyconsumption':round(native.num(m,'supplyconsumption')*.8,3),
+                     'transportweight':round(native.num(m,'transportweight')*.6,2)}
+        if unit in {'d_20','d_21'}:m[:]=[(k,v) for k,v in m if k!='equipment']
         for key,value in changes.items(): _replace(m,key,value)
         out.append(m)
     return out
@@ -251,6 +267,8 @@ def localisation_rows():
         'd_18':'Affordable Matsu/Tachibana escort flotilla. Base IC cost and time -20%, ASW attack +20%, fuel -25%. Surface and convoy attack -45%, AA attack -20%, speed -20%, range -35%. A map destroyer flotilla, not convoy escort points.',
         'd_19':'Full-size expeditionary infantry with assault engineers: ordinary manpower, soft attack, speed and attachments. Supplies -20%, fuel -25%; jungle attack/movement +15, forest attack/movement +10, river attack +15, urban attack +10 percentage points. Defence -10%, hard attack -1; IC +5%, time -5%. Normal Infantry amphibious limits apply.',
     }
+    import tooltip_safety
+    descriptions.update(tooltip_safety.DESCRIPTIONS)
     return [(key,value) for unit,info in CLASSES.items()
             for key,value in (('JX_'+unit+'_NAME',info['name']),('JX_'+unit+'_SHORT',info['short']),
                               ('JX_'+unit+'_DESC',descriptions[unit]))]

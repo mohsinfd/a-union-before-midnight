@@ -372,6 +372,8 @@ def prepare_catalog():
     r16_campaign.apply()
     import background_events
     background_events.apply()
+    import r17_campaign
+    r17_campaign.apply()
     IDS.update({e.key:e.id for e in EVENTS})
     PREPARED_CORES=china_cores
     return china_cores
@@ -724,7 +726,8 @@ def graphics(teams):
     for name,filename in ART_INPUTS.items():
         source=ART_ROOT/filename
         local_source=workspace_art/(name+".png")
-        if source.exists():shutil.copy2(source,local_source)
+        if source.exists():
+            if source.resolve()!=local_source.resolve():shutil.copy2(source,local_source)
         elif not local_source.exists():raise FileNotFoundError(source)
         img=Image.open(local_source).convert("RGB")
         event_size=Image.open(SOURCE/"gfx/events_pics/news_paper.bmp").size
@@ -780,16 +783,18 @@ def compile_mod(digest,china_cores):
     r15_enemy.install(SOURCE,TARGET,read,write,parse,serialise)
     teams=teams_and_units()
     graphics(teams)
+    japan_personnel.graphics(TARGET,HERE/'art')
     specialist_units.install(SOURCE,TARGET,write,serialise)
     unique_divisions.install(SOURCE,TARGET,read,write,parse,serialise)
     japan_personnel.apply_roster(SOURCE,TARGET,read,write,parse,serialise)
+    import r17_campaign
+    r17_campaign.install_personnel(SOURCE,TARGET,read,write,parse,serialise)
     force_value.apply_personnel(TARGET,read,write,parse,serialise)
     force_delivery_audit.apply_personnel(TARGET,read,write,parse,serialise)
     unique_divisions.install_personnel(TARGET,read,write,parse,serialise)
     unique_attachments.install(SOURCE,TARGET,read,write,parse,serialise)
     minister_integrity.apply_personnel(TARGET,read,write,parse,serialise)
     unique_art.install_cards(TARGET,HERE,unique_divisions.CLASSES,{})
-    japan_personnel.graphics(TARGET,HERE/'art')
     docs=TARGET/"Japan Rising Documentation";docs.mkdir(exist_ok=True)
     for name in ("EVENT_SPEC.md","events.json","README.md","SPECIALIST_REVIEW.md","R9_CHANGE_REGISTER.json",
                  "READINESS_ASSESSMENT.md","CONSTRUCTION_BALANCE.md","ENDURANCE_AUDIT.md","ENDURANCE_AUDIT.json",
@@ -811,7 +816,7 @@ def compile_mod(digest,china_cores):
                  "R15_README.md","R15_ENEMY.md","R15_RECOVERY.md","R15_STRATEGY.md"):
         shutil.copy2(HERE/name,docs/name)
     shutil.copy2(WORKSPACE/"JAPAN_EXPANSION_SPEC.md",docs/"DESIGN_AND_AUDIT.md")
-    if VERSION.endswith(("R16","R16.1")):
+    if VERSION.endswith(("R16","R16.1","R17")):
         import r16_foundation
         r16_foundation.install(TARGET,read,write,SOURCE)
     manifest={"version":VERSION,"mod_name":MOD_NAME,"source":str(SOURCE),"target":str(TARGET),"state":"built-awaiting-validation","spec_sha256":digest,"events":len(EVENTS),"decisions":sum(e.decision for e in EVENTS),"patches":PATCHES,"art":list(ART_INPUTS),"excluded":"All Indian overhaul/terrain/compact code and installed Indian team overrides"}

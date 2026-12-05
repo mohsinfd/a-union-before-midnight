@@ -578,5 +578,205 @@
       44
     ],
     "sha256": "4e7ce2f73553f3486285c8c91f3c496c3328095b210050ac9444eabbd3f8065c"
+  },
+  {
+    "unit": "d_20",
+    "model": 0,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_60_0.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "f271227ded49d56311278bfd1483aa1a75ad1c3de28244bfe1ff277092f0324b"
+  },
+  {
+    "unit": "d_20",
+    "model": 0,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_60_0.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "5a0db221d65cf9e6ff5443d50f122acdd50fe488ca4782b4fbf63d15887ec47f"
+  },
+  {
+    "unit": "d_20",
+    "model": 1,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_60_1.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "f271227ded49d56311278bfd1483aa1a75ad1c3de28244bfe1ff277092f0324b"
+  },
+  {
+    "unit": "d_20",
+    "model": 1,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_60_1.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "5a0db221d65cf9e6ff5443d50f122acdd50fe488ca4782b4fbf63d15887ec47f"
+  },
+  {
+    "unit": "d_20",
+    "model": 2,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_60_2.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "f271227ded49d56311278bfd1483aa1a75ad1c3de28244bfe1ff277092f0324b"
+  },
+  {
+    "unit": "d_20",
+    "model": 2,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_60_2.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "5a0db221d65cf9e6ff5443d50f122acdd50fe488ca4782b4fbf63d15887ec47f"
+  },
+  {
+    "unit": "d_20",
+    "model": 3,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_60_3.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "f271227ded49d56311278bfd1483aa1a75ad1c3de28244bfe1ff277092f0324b"
+  },
+  {
+    "unit": "d_20",
+    "model": 3,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_60_3.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "5a0db221d65cf9e6ff5443d50f122acdd50fe488ca4782b4fbf63d15887ec47f"
+  },
+  {
+    "unit": "d_20",
+    "model": 4,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_60_4.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "f271227ded49d56311278bfd1483aa1a75ad1c3de28244bfe1ff277092f0324b"
+  },
+  {
+    "unit": "d_20",
+    "model": 4,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_60_4.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "5a0db221d65cf9e6ff5443d50f122acdd50fe488ca4782b4fbf63d15887ec47f"
+  },
+  {
+    "unit": "d_21",
+    "model": 0,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_61_0.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "587f976d98f432c6649062d18135e44ec101a61e9c96c182b12dcf2624665fca"
+  },
+  {
+    "unit": "d_21",
+    "model": 0,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_61_0.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "703ec254e16cecae7bb62fb4f2728331ba20bfb4a6a9278f67a793fa3bfc0661"
+  },
+  {
+    "unit": "d_21",
+    "model": 1,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_61_1.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "587f976d98f432c6649062d18135e44ec101a61e9c96c182b12dcf2624665fca"
+  },
+  {
+    "unit": "d_21",
+    "model": 1,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_61_1.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "703ec254e16cecae7bb62fb4f2728331ba20bfb4a6a9278f67a793fa3bfc0661"
+  },
+  {
+    "unit": "d_21",
+    "model": 2,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_61_2.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "587f976d98f432c6649062d18135e44ec101a61e9c96c182b12dcf2624665fca"
+  },
+  {
+    "unit": "d_21",
+    "model": 2,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_61_2.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "703ec254e16cecae7bb62fb4f2728331ba20bfb4a6a9278f67a793fa3bfc0661"
+  },
+  {
+    "unit": "d_21",
+    "model": 3,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_61_3.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "587f976d98f432c6649062d18135e44ec101a61e9c96c182b12dcf2624665fca"
+  },
+  {
+    "unit": "d_21",
+    "model": 3,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_61_3.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "703ec254e16cecae7bb62fb4f2728331ba20bfb4a6a9278f67a793fa3bfc0661"
+  },
+  {
+    "unit": "d_21",
+    "model": 4,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\ill_div_JAP_61_4.bmp",
+    "size": [
+      192,
+      104
+    ],
+    "sha256": "587f976d98f432c6649062d18135e44ec101a61e9c96c182b12dcf2624665fca"
+  },
+  {
+    "unit": "d_21",
+    "model": 4,
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Darkest Hour A HOI Game\\Mods\\Japan Rising JX1 Alpha2\\gfx\\interface\\models\\JAP_model_61_4.bmp",
+    "size": [
+      67,
+      44
+    ],
+    "sha256": "703ec254e16cecae7bb62fb4f2728331ba20bfb4a6a9278f67a793fa3bfc0661"
   }
 ]

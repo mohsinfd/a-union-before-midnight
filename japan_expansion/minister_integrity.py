@@ -57,7 +57,7 @@ def describe(command):
     labels = {'destroyer': 'Destroyer', 'transport': 'Troop transport',
               'carrier': 'Fleet carrier', 'battleship': 'Battleship',
               'battlecruiser': 'Battlecruiser', 'interceptor': 'Interceptor',
-              'naval_bomber': 'Naval bomber', 'land': 'Land division',
+              'naval_bomber': 'Naval bomber', 'multi_role': 'Fighter', 'cas': 'Close air support', 'land': 'Land division',
               'air': 'Air division', 'navy': 'Naval division',
               'cag': 'Carrier air group', 'light_cag': 'Light carrier air group'}
     if typ in {'unit', 'extra'}:
@@ -74,10 +74,11 @@ def describe(command):
         stat = 'IC cost' if when == 'cost' else 'time'
         return f'{building} construction {stat} {percent}'
     if typ == 'research':
-        category = {'naval': 'Naval equipment', 'aircraft': 'Aircraft equipment'}[which]
-        return f'{category} research {when or "time"} {percent} (doctrines excluded)'
+        category = {'naval': 'Naval equipment', 'aircraft': 'Aircraft equipment','naval_doctrines':'Naval doctrine','land_doctrines':'Land doctrine','air_doctrines':'Air doctrine'}[which]
+        suffix=' (doctrines excluded)' if which in {'naval','aircraft'} else ''
+        return f'{category} research {when or "time"} {percent}'+suffix
     if typ == 'production':
-        label = {'consumer': 'Consumer goods requirement', 'supplies': 'Supply production'}[which]
+        label = {'consumer': 'Consumer goods requirement', 'supplies': 'Supply production','production':'National IC output'}[which]
         return f'{label} {percent}'
     if typ == 'resource':
         return f'All resource output {percent} (including oil and money; trade imports excluded)'

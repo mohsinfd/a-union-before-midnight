@@ -1,0 +1,23 @@
+[
+  {
+    "key": "r17_mountain",
+    "mode": "built-in image_gen",
+    "path": "art/r17_mountain.png",
+    "sha256": "6e2c6941163b26b79771de93fec53dbd80b224c1553846a4f0fac9e2429ce7b3",
+    "prompt": "Original historical strategy-game unit illustration, wide 3:1 landscape. A Japanese light mountain infantry column in credible late 1930s khaki uniforms and steel helmets, pack mules carrying disassembled small mountain guns, narrow rocky trail in misty forested Asian mountains. No modern equipment, no text, no slogans, no flags, no UI. Muted realistic military-history painting, distinct silhouettes readable at 192x104 pixels. Full soldiers and mule in the central band with generous crop margins. This illustrates an alternative light divisional organisation, not a specific named historic division."
+  },
+  {
+    "key": "r17_mobile",
+    "mode": "built-in image_gen",
+    "path": "art/r17_mobile.png",
+    "sha256": "f283bbadaa3ffe3119def23dcf9c0f443927f6681eb140c35afe0f130d752235",
+    "prompt": "Original historical strategy-game unit illustration, wide 3:1 landscape. A Japanese motorised advance group in credible early 1940s khaki uniforms and steel helmets, period Japanese six-wheel army trucks carrying infantry along a dry open road, motorcycle scout and compact towed field gun. A mobile combined infantry column, not an armoured division. No modern gear, no text, no slogans, no flags, no UI. Muted realistic military-history painting in warm dusty colours, strong clear vehicle silhouettes readable at 192x104 pixels. Main truck and scout entirely within central band, generous crop margins."
+  },
+  {
+    "key": "r17_air_academy",
+    "mode": "built-in image_gen",
+    "path": "art/r17_air_academy.png",
+    "sha256": "9610cf11739f26fdc72187304613523967e25f314a698815f969178a8f4a1302",
+    "prompt": "Create one original square historical strategy-game research-team illustration for a Japanese Army aviation academy in 1937. Historically inspired painted institutional scene, not an archival photograph. Period Japanese pilot trainees in khaki flight suits with leather flying helmets studying a map beside a small late-1930s Japanese propeller training aircraft outside a modest wooden airfield classroom and hangar. Training, instruction and ground coordination, clear distinct subject readable at 96x96 pixels. Muted sepia and olive military-history painting, natural daylight. No text, signs, captions, watermarks, interface, flags, sunburst emblems or generic insignia. Do not depict a named individual. Frame central trainee and instructor with generous margins."
+  }
+]

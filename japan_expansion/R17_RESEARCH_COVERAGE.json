@@ -1,0 +1,38 @@
+[
+  {
+    "technology": 4150,
+    "year": 1940,
+    "name": "Mitsubishi Hikoki",
+    "id": 50005,
+    "skill": 7,
+    "matched": 5,
+    "components": 5
+  },
+  {
+    "technology": 9270,
+    "year": 1941,
+    "name": "Imperial Japanese Army Air Force",
+    "id": 50048,
+    "skill": 8,
+    "matched": 5,
+    "components": 5
+  },
+  {
+    "technology": 9350,
+    "year": 1941,
+    "name": "Rikugun Koku Shikan Gakko",
+    "id": 286021,
+    "skill": 8,
+    "matched": 5,
+    "components": 5
+  },
+  {
+    "technology": 8980,
+    "year": 1940,
+    "name": "Kaigun Gijutsu Kenkyujo",
+    "id": 286015,
+    "skill": 7,
+    "matched": 5,
+    "components": 5
+  }
+]

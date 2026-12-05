@@ -1,3 +1,7 @@
+# R17 - Forces worth building
+
+See R17_README.md for the new campaign and R17_CHANGES.md for exact scope. This revision retains R16 recruiting and R16.1 background verification.
+
 # R16.1 - Background verification
 
 Country verification and repeated acknowledgements now run outside human Japan. See R16_1_CHANGES.md for scope and the remaining native outcome notices.

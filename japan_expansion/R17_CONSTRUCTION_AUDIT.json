@@ -1,0 +1,3205 @@
+{
+  "passed": true,
+  "game_executed": false,
+  "unit_families": 5,
+  "rows": [
+    {
+      "year": 1939,
+      "unit": "d_14",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 2,
+          "template_ic": 15.0,
+          "template_days": 240.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 11.0,
+          "days": 180.0,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 301.158,
+          "stressed_ic_days_multiplicative": 357.5672
+        },
+        {
+          "unit": "d_14",
+          "model": 0,
+          "template_ic": 13.5,
+          "template_days": 216.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 9.5,
+          "days": 156.0,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 225.4122,
+          "stressed_ic_days_multiplicative": 267.6336
+        }
+      ],
+      "ratio": 0.7485,
+      "stress_ratio": 0.7485
+    },
+    {
+      "year": 1939,
+      "unit": "d_17",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 2,
+          "template_ic": 15.0,
+          "template_days": 240.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 11.0,
+          "days": 180.0,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 301.158,
+          "stressed_ic_days_multiplicative": 357.5672
+        },
+        {
+          "unit": "d_17",
+          "model": 0,
+          "template_ic": 14.25,
+          "template_days": 228.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 10.25,
+          "days": 168.0,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 261.9162,
+          "stressed_ic_days_multiplicative": 310.9751
+        }
+      ],
+      "ratio": 0.8697,
+      "stress_ratio": 0.8697
+    },
+    {
+      "year": 1939,
+      "unit": "d_19",
+      "parent": "infantry",
+      "models": [
+        {
+          "unit": "infantry",
+          "model": 10,
+          "template_ic": 5.0,
+          "template_days": 290.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 4.0,
+          "days": 217.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 11.8755,
+          "stressed_ic_days_multiplicative": 71.8646
+        },
+        {
+          "unit": "d_19",
+          "model": 1,
+          "template_ic": 6.0,
+          "template_days": 304.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 5.0,
+          "days": 231.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 15.7999,
+          "stressed_ic_days_multiplicative": 95.6129
+        }
+      ],
+      "ratio": 1.3305,
+      "stress_ratio": 1.3305
+    },
+    {
+      "year": 1939,
+      "unit": "d_20",
+      "parent": "bergsjaeger",
+      "models": [
+        {
+          "unit": "bergsjaeger",
+          "model": 10,
+          "template_ic": 6.0,
+          "template_days": 420.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 4.8,
+          "days": 376.5,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 274.8751,
+          "stressed_ic_days_multiplicative": 333.0094
+        },
+        {
+          "unit": "d_20",
+          "model": 1,
+          "template_ic": 5.1,
+          "template_days": 357.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 3.9,
+          "days": 313.5,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 185.9651,
+          "stressed_ic_days_multiplicative": 225.2955
+        }
+      ],
+      "ratio": 0.6765,
+      "stress_ratio": 0.6765
+    },
+    {
+      "year": 1939,
+      "unit": "d_21",
+      "parent": "motorized",
+      "models": [
+        {
+          "unit": "motorized",
+          "model": 1,
+          "template_ic": 14.0,
+          "template_days": 315.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 11.0,
+          "days": 267.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 447.9725,
+          "stressed_ic_days_multiplicative": 542.7158
+        },
+        {
+          "unit": "d_21",
+          "model": 1,
+          "template_ic": 9.8,
+          "template_days": 252.0,
+          "technology_effects": [],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 6.8,
+          "days": 204.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 211.7688,
+          "stressed_ic_days_multiplicative": 256.5566
+        }
+      ],
+      "ratio": 0.4727,
+      "stress_ratio": 0.4727
+    },
+    {
+      "year": 1941,
+      "unit": "d_14",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 2,
+          "template_ic": 15.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 11.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 221.6523,
+          "stressed_ic_days_multiplicative": 263.1695
+        },
+        {
+          "unit": "d_14",
+          "model": 0,
+          "template_ic": 13.5,
+          "template_days": 216.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 9.5,
+          "days": 108.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 156.7482,
+          "stressed_ic_days_multiplicative": 186.1083
+        }
+      ],
+      "ratio": 0.7072,
+      "stress_ratio": 0.7072
+    },
+    {
+      "year": 1941,
+      "unit": "d_17",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 3,
+          "template_ic": 16.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 12.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 241.8025,
+          "stressed_ic_days_multiplicative": 287.094
+        },
+        {
+          "unit": "d_17",
+          "model": 1,
+          "template_ic": 15.2,
+          "template_days": 228.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 11.2,
+          "days": 120.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 205.2401,
+          "stressed_ic_days_multiplicative": 243.6831
+        }
+      ],
+      "ratio": 0.8488,
+      "stress_ratio": 0.8488
+    },
+    {
+      "year": 1941,
+      "unit": "d_19",
+      "parent": "infantry",
+      "models": [
+        {
+          "unit": "infantry",
+          "model": 10,
+          "template_ic": 5.0,
+          "template_days": 290.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 4.0,
+          "days": 159.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 8.7087,
+          "stressed_ic_days_multiplicative": 52.7007
+        },
+        {
+          "unit": "d_19",
+          "model": 1,
+          "template_ic": 6.0,
+          "template_days": 304.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 5.0,
+          "days": 173.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 11.8414,
+          "stressed_ic_days_multiplicative": 71.6581
+        }
+      ],
+      "ratio": 1.3597,
+      "stress_ratio": 1.3597
+    },
+    {
+      "year": 1941,
+      "unit": "d_20",
+      "parent": "bergsjaeger",
+      "models": [
+        {
+          "unit": "bergsjaeger",
+          "model": 10,
+          "template_ic": 6.0,
+          "template_days": 420.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 4.8,
+          "days": 334.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 244.1753,
+          "stressed_ic_days_multiplicative": 295.8168
+        },
+        {
+          "unit": "d_20",
+          "model": 1,
+          "template_ic": 5.1,
+          "template_days": 357.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 3.9,
+          "days": 271.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 161.0214,
+          "stressed_ic_days_multiplicative": 195.0764
+        }
+      ],
+      "ratio": 0.6595,
+      "stress_ratio": 0.6594
+    },
+    {
+      "year": 1941,
+      "unit": "d_21",
+      "parent": "motorized",
+      "models": [
+        {
+          "unit": "motorized",
+          "model": 1,
+          "template_ic": 14.0,
+          "template_days": 315.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.949999999999996
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 11.0,
+          "days": 204.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 342.5672,
+          "stressed_ic_days_multiplicative": 415.018
+        },
+        {
+          "unit": "d_21",
+          "model": 1,
+          "template_ic": 9.8,
+          "template_days": 252.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.95
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 6.8,
+          "days": 141.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 146.6092,
+          "stressed_ic_days_multiplicative": 177.6161
+        }
+      ],
+      "ratio": 0.428,
+      "stress_ratio": 0.428
+    },
+    {
+      "year": 1942,
+      "unit": "d_14",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 3,
+          "template_ic": 16.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 12.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 241.8025,
+          "stressed_ic_days_multiplicative": 287.094
+        },
+        {
+          "unit": "d_14",
+          "model": 1,
+          "template_ic": 14.4,
+          "template_days": 216.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 10.4,
+          "days": 108.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 171.598,
+          "stressed_ic_days_multiplicative": 203.7396
+        }
+      ],
+      "ratio": 0.7097,
+      "stress_ratio": 0.7097
+    },
+    {
+      "year": 1942,
+      "unit": "d_17",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 3,
+          "template_ic": 16.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 12.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 241.8025,
+          "stressed_ic_days_multiplicative": 287.094
+        },
+        {
+          "unit": "d_17",
+          "model": 1,
+          "template_ic": 15.2,
+          "template_days": 228.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 11.2,
+          "days": 120.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 205.2401,
+          "stressed_ic_days_multiplicative": 243.6831
+        }
+      ],
+      "ratio": 0.8488,
+      "stress_ratio": 0.8488
+    },
+    {
+      "year": 1942,
+      "unit": "d_19",
+      "parent": "infantry",
+      "models": [
+        {
+          "unit": "infantry",
+          "model": 11,
+          "template_ic": 5.0,
+          "template_days": 290.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 4.0,
+          "days": 159.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 8.7087,
+          "stressed_ic_days_multiplicative": 52.7007
+        },
+        {
+          "unit": "d_19",
+          "model": 2,
+          "template_ic": 6.0,
+          "template_days": 304.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 5.0,
+          "days": 173.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 11.8414,
+          "stressed_ic_days_multiplicative": 71.6581
+        }
+      ],
+      "ratio": 1.3597,
+      "stress_ratio": 1.3597
+    },
+    {
+      "year": 1942,
+      "unit": "d_20",
+      "parent": "bergsjaeger",
+      "models": [
+        {
+          "unit": "bergsjaeger",
+          "model": 11,
+          "template_ic": 6.0,
+          "template_days": 420.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 4.8,
+          "days": 334.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 244.1753,
+          "stressed_ic_days_multiplicative": 295.8168
+        },
+        {
+          "unit": "d_20",
+          "model": 2,
+          "template_ic": 5.1,
+          "template_days": 357.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 3.9,
+          "days": 271.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 161.0214,
+          "stressed_ic_days_multiplicative": 195.0764
+        }
+      ],
+      "ratio": 0.6595,
+      "stress_ratio": 0.6594
+    },
+    {
+      "year": 1942,
+      "unit": "d_21",
+      "parent": "motorized",
+      "models": [
+        {
+          "unit": "motorized",
+          "model": 2,
+          "template_ic": 12.0,
+          "template_days": 315.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.949999999999996
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 9.0,
+          "days": 204.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 280.2823,
+          "stressed_ic_days_multiplicative": 339.5602
+        },
+        {
+          "unit": "d_21",
+          "model": 2,
+          "template_ic": 8.4,
+          "template_days": 252.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.95
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 5.4,
+          "days": 141.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 116.4249,
+          "stressed_ic_days_multiplicative": 141.0481
+        }
+      ],
+      "ratio": 0.4154,
+      "stress_ratio": 0.4154
+    },
+    {
+      "year": 1944,
+      "unit": "d_14",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 4,
+          "template_ic": 18.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 14.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 282.1029,
+          "stressed_ic_days_multiplicative": 334.943
+        },
+        {
+          "unit": "d_14",
+          "model": 2,
+          "template_ic": 16.2,
+          "template_days": 216.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 12.2,
+          "days": 108.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 201.2977,
+          "stressed_ic_days_multiplicative": 239.0023
+        }
+      ],
+      "ratio": 0.7136,
+      "stress_ratio": 0.7136
+    },
+    {
+      "year": 1944,
+      "unit": "d_17",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 4,
+          "template_ic": 18.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 14.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 282.1029,
+          "stressed_ic_days_multiplicative": 334.943
+        },
+        {
+          "unit": "d_17",
+          "model": 2,
+          "template_ic": 17.1,
+          "template_days": 228.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 13.1,
+          "days": 120.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 240.0576,
+          "stressed_ic_days_multiplicative": 285.0222
+        }
+      ],
+      "ratio": 0.851,
+      "stress_ratio": 0.851
+    },
+    {
+      "year": 1944,
+      "unit": "d_19",
+      "parent": "infantry",
+      "models": [
+        {
+          "unit": "infantry",
+          "model": 11,
+          "template_ic": 5.0,
+          "template_days": 290.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 4.0,
+          "days": 159.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 8.7087,
+          "stressed_ic_days_multiplicative": 52.7007
+        },
+        {
+          "unit": "d_19",
+          "model": 2,
+          "template_ic": 6.0,
+          "template_days": 304.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 5.0,
+          "days": 173.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 11.8414,
+          "stressed_ic_days_multiplicative": 71.6581
+        }
+      ],
+      "ratio": 1.3597,
+      "stress_ratio": 1.3597
+    },
+    {
+      "year": 1944,
+      "unit": "d_20",
+      "parent": "bergsjaeger",
+      "models": [
+        {
+          "unit": "bergsjaeger",
+          "model": 11,
+          "template_ic": 6.0,
+          "template_days": 420.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 4.8,
+          "days": 334.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 244.1753,
+          "stressed_ic_days_multiplicative": 295.8168
+        },
+        {
+          "unit": "d_20",
+          "model": 2,
+          "template_ic": 5.1,
+          "template_days": 357.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 3.9,
+          "days": 271.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 161.0214,
+          "stressed_ic_days_multiplicative": 195.0764
+        }
+      ],
+      "ratio": 0.6595,
+      "stress_ratio": 0.6594
+    },
+    {
+      "year": 1944,
+      "unit": "d_21",
+      "parent": "motorized",
+      "models": [
+        {
+          "unit": "motorized",
+          "model": 2,
+          "template_ic": 12.0,
+          "template_days": 315.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.949999999999996
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 9.0,
+          "days": 204.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 280.2823,
+          "stressed_ic_days_multiplicative": 339.5602
+        },
+        {
+          "unit": "d_21",
+          "model": 2,
+          "template_ic": 8.4,
+          "template_days": 252.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.95
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 5.4,
+          "days": 141.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 116.4249,
+          "stressed_ic_days_multiplicative": 141.0481
+        }
+      ],
+      "ratio": 0.4154,
+      "stress_ratio": 0.4154
+    },
+    {
+      "year": 1945,
+      "unit": "d_14",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 5,
+          "template_ic": 21.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 17.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 342.5535,
+          "stressed_ic_days_multiplicative": 406.7164
+        },
+        {
+          "unit": "d_14",
+          "model": 3,
+          "template_ic": 18.9,
+          "template_days": 216.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 14.9,
+          "days": 108.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 245.8471,
+          "stressed_ic_days_multiplicative": 291.8962
+        }
+      ],
+      "ratio": 0.7177,
+      "stress_ratio": 0.7177
+    },
+    {
+      "year": 1945,
+      "unit": "d_17",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 5,
+          "template_ic": 21.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 17.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 342.5535,
+          "stressed_ic_days_multiplicative": 406.7164
+        },
+        {
+          "unit": "d_17",
+          "model": 3,
+          "template_ic": 19.95,
+          "template_days": 228.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 15.95,
+          "days": 120.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 292.2839,
+          "stressed_ic_days_multiplicative": 347.0309
+        }
+      ],
+      "ratio": 0.8533,
+      "stress_ratio": 0.8533
+    },
+    {
+      "year": 1945,
+      "unit": "d_19",
+      "parent": "infantry",
+      "models": [
+        {
+          "unit": "infantry",
+          "model": 12,
+          "template_ic": 5.0,
+          "template_days": 290.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 4.0,
+          "days": 159.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 8.7087,
+          "stressed_ic_days_multiplicative": 52.7007
+        },
+        {
+          "unit": "d_19",
+          "model": 3,
+          "template_ic": 6.0,
+          "template_days": 304.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 5.0,
+          "days": 173.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50008",
+              "Kanin Kotohito",
+              "Static Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.43,
+          "cabinet_time_modifier": -0.35,
+          "stressed_ic_days_additive": 11.8414,
+          "stressed_ic_days_multiplicative": 71.6581
+        }
+      ],
+      "ratio": 1.3597,
+      "stress_ratio": 1.3597
+    },
+    {
+      "year": 1945,
+      "unit": "d_20",
+      "parent": "bergsjaeger",
+      "models": [
+        {
+          "unit": "bergsjaeger",
+          "model": 12,
+          "template_ic": 6.0,
+          "template_days": 420.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 4.8,
+          "days": 334.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 244.1753,
+          "stressed_ic_days_multiplicative": 295.8168
+        },
+        {
+          "unit": "d_20",
+          "model": 3,
+          "template_ic": 5.1,
+          "template_days": 357.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 3.9,
+          "days": 271.45,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50022",
+              "Tojo Hideki",
+              "Razor"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 161.0214,
+          "stressed_ic_days_multiplicative": 195.0764
+        }
+      ],
+      "ratio": 0.6595,
+      "stress_ratio": 0.6594
+    },
+    {
+      "year": 1945,
+      "unit": "d_21",
+      "parent": "motorized",
+      "models": [
+        {
+          "unit": "motorized",
+          "model": 3,
+          "template_ic": 12.0,
+          "template_days": 315.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.949999999999996
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 9.0,
+          "days": 204.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 280.2823,
+          "stressed_ic_days_multiplicative": 339.5602
+        },
+        {
+          "unit": "d_21",
+          "model": 3,
+          "template_ic": 8.4,
+          "template_days": 252.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.95
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 5.4,
+          "days": 141.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 116.4249,
+          "stressed_ic_days_multiplicative": 141.0481
+        }
+      ],
+      "ratio": 0.4154,
+      "stress_ratio": 0.4154
+    },
+    {
+      "year": 1950,
+      "unit": "d_14",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 6,
+          "template_ic": 22.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 18.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 362.7037,
+          "stressed_ic_days_multiplicative": 430.6409
+        },
+        {
+          "unit": "d_14",
+          "model": 4,
+          "template_ic": 19.8,
+          "template_days": 216.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 15.8,
+          "days": 108.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 260.697,
+          "stressed_ic_days_multiplicative": 309.5275
+        }
+      ],
+      "ratio": 0.7188,
+      "stress_ratio": 0.7188
+    },
+    {
+      "year": 1950,
+      "unit": "d_17",
+      "parent": "naval_bomber",
+      "models": [
+        {
+          "unit": "naval_bomber",
+          "model": 6,
+          "template_ic": 22.0,
+          "template_days": 240.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.519999999999996
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 18.0,
+          "days": 132.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 362.7037,
+          "stressed_ic_days_multiplicative": 430.6409
+        },
+        {
+          "unit": "d_17",
+          "model": 4,
+          "template_ic": 20.9,
+          "template_days": 228.0,
+          "technology_effects": [
+            [
+              "5140",
+              0.0,
+              -47.52
+            ]
+          ],
+          "programme_choices": [
+            [
+              "first_industry",
+              1,
+              0.0,
+              -12.0
+            ],
+            [
+              "air_production",
+              1,
+              -4.0,
+              -48.0
+            ]
+          ],
+          "ic": 16.9,
+          "days": 120.48,
+          "cabinet": [
+            [
+              -0.05,
+              -0.05,
+              "50010",
+              "Yamamoto Isoroku",
+              "Naval Aviation Doctrine"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50075",
+              "Nakajima Chikuhei",
+              "Air to Sea Proponent"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.1,
+          "cabinet_time_modifier": -0.1,
+          "stressed_ic_days_additive": 309.6926,
+          "stressed_ic_days_multiplicative": 367.7004
+        }
+      ],
+      "ratio": 0.8538,
+      "stress_ratio": 0.8538
+    },
+    {
+      "year": 1950,
+      "unit": "d_19",
+      "parent": "infantry",
+      "models": [
+        {
+          "unit": "infantry",
+          "model": 13,
+          "template_ic": 5.0,
+          "template_days": 290.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 4.0,
+          "days": 159.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.03,
+              -0.03,
+              "50139",
+              "Tsuchihashi Yuitsu",
+              "Decisive Battle Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.36,
+          "cabinet_time_modifier": -0.28,
+          "stressed_ic_days_additive": 22.6426,
+          "stressed_ic_days_multiplicative": 65.5452
+        },
+        {
+          "unit": "d_19",
+          "model": 4,
+          "template_ic": 6.0,
+          "template_days": 304.0,
+          "technology_effects": [
+            [
+              "1920",
+              0.0,
+              -29.0
+            ],
+            [
+              "5180",
+              0.0,
+              -58.0
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.0,
+              -43.5
+            ]
+          ],
+          "ic": 5.0,
+          "days": 173.5,
+          "cabinet": [
+            [
+              -0.25,
+              -0.25,
+              "50011",
+              "Yasuhito",
+              "Ruthless Powermonger"
+            ],
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.03,
+              -0.03,
+              "50139",
+              "Tsuchihashi Yuitsu",
+              "Decisive Battle Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.36,
+          "cabinet_time_modifier": -0.28,
+          "stressed_ic_days_additive": 30.7876,
+          "stressed_ic_days_multiplicative": 89.1229
+        }
+      ],
+      "ratio": 1.3597,
+      "stress_ratio": 1.3597
+    },
+    {
+      "year": 1950,
+      "unit": "d_20",
+      "parent": "bergsjaeger",
+      "models": [
+        {
+          "unit": "bergsjaeger",
+          "model": 13,
+          "template_ic": 6.0,
+          "template_days": 420.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 4.8,
+          "days": 334.45,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.08,
+          "cabinet_time_modifier": 0.0,
+          "stressed_ic_days_additive": 299.4799,
+          "stressed_ic_days_multiplicative": 329.2818
+        },
+        {
+          "unit": "d_20",
+          "model": 4,
+          "template_ic": 5.1,
+          "template_days": 357.0,
+          "technology_effects": [
+            [
+              "5180",
+              0.0,
+              -42.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              0,
+              -1.2,
+              -43.5
+            ]
+          ],
+          "ic": 3.9,
+          "days": 271.45,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.08,
+          "cabinet_time_modifier": 0.0,
+          "stressed_ic_days_additive": 197.4921,
+          "stressed_ic_days_multiplicative": 217.145
+        }
+      ],
+      "ratio": 0.6595,
+      "stress_ratio": 0.6595
+    },
+    {
+      "year": 1950,
+      "unit": "d_21",
+      "parent": "motorized",
+      "models": [
+        {
+          "unit": "motorized",
+          "model": 4,
+          "template_ic": 12.0,
+          "template_days": 315.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.949999999999996
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 9.0,
+          "days": 204.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 280.2823,
+          "stressed_ic_days_multiplicative": 339.5602
+        },
+        {
+          "unit": "d_21",
+          "model": 4,
+          "template_ic": 8.4,
+          "template_days": 252.0,
+          "technology_effects": [
+            [
+              "5160",
+              0.0,
+              -40.95
+            ],
+            [
+              "5180",
+              0.0,
+              -22.05
+            ]
+          ],
+          "programme_choices": [
+            [
+              "army_production",
+              1,
+              -3.0,
+              -47.25
+            ]
+          ],
+          "ic": 5.4,
+          "days": 141.75,
+          "cabinet": [
+            [
+              -0.08,
+              0.0,
+              "286123",
+              "Kishi Nobusuke",
+              "jx army workshops"
+            ],
+            [
+              -0.05,
+              -0.05,
+              "50137",
+              "Imai Takeo",
+              "Elastic Defence Doctrine"
+            ]
+          ],
+          "cabinet_cost_modifier": -0.13,
+          "cabinet_time_modifier": -0.05,
+          "stressed_ic_days_additive": 116.4249,
+          "stressed_ic_days_multiplicative": 141.0481
+        }
+      ],
+      "ratio": 0.4154,
+      "stress_ratio": 0.4154
+    }
+  ],
+  "slider_positions": {
+    "#_POLICY_FREE_MARKET_": 10,
+    "#_POLICY_PROFESSIONAL_ARMY_": 6,
+    "#_POLICY_DEFENSE_LOBBY_": 10
+  },
+  "slider_cost": -0.51,
+  "slider_time": -0.30000000000000004,
+  "gearing_time_floor": 0.65,
+  "human_hard_industry_modifier": 0,
+  "ai_hard_industry_bonus": 0.1,
+  "ai_hard_manpower_bonus": 0.2,
+  "limits": "Researched dated prerequisites and mutually exclusive technology branches respected. Programme map/peace gates relaxed per unit. One actual option per programme and one date-eligible Japanese appointment per office; ideology and government restrictions relaxed as a generous bound. Different rows are different choices. Additive and multiplicative cross-system orders reported, no engine rounding asserted. Difficulty changes output, not these templates. Research time, actual IC allocation and engine floor remain playtest checks. Generated model parity is separately verified against the installed files."
+}

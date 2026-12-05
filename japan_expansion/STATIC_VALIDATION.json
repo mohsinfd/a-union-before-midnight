@@ -1,9 +1,9 @@
 {
   "result": "PASS",
   "event_files": 147,
-  "all_event_blocks": 7446,
-  "new_event_blocks": 3184,
-  "new_decisions": 130,
+  "all_event_blocks": 7460,
+  "new_event_blocks": 3198,
+  "new_decisions": 131,
   "errors": [],
   "warnings": [],
   "scope": "Static script, asset and dependency validation. Not engine playtesting."
