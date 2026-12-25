@@ -1,0 +1,1156 @@
+# DISABLED SOURCE SLICE. Supersedes both earlier political packets; never register together.
+# Outcome weights and deadlines are declared design calibrations, not historical votes/law.
+# Dormancy/conditional ordering/unavailable-actor fallback require engine qualification.
+
+event = {
+    id = 28734200
+    country = GER
+    random = no
+    persistent = yes
+    decision = {
+        ai = no
+        NOT = { ispuppet = GER }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        NOT = { local_flag = GMO_POL_C_STARTED }
+        NOT = { local_flag = GMO_POL_C_HISTORICAL_REQUEST }
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        NOT = { month = february }
+        NOT = { year = 1934 }
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    decision_trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        NOT = { local_flag = GMO_POL_C_STARTED }
+        NOT = { local_flag = GMO_POL_C_HISTORICAL_REQUEST }
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        NOT = { month = february }
+        NOT = { year = 1934 }
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    trigger = { ai = yes NOT = { ai = yes } }
+    date = { day = 28 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_OPEN_NAME
+    desc = "G87T_967FE981BB58FA981124"
+    style = 0
+    action = {
+        name = GMO_PC_DEFER
+        command = { }
+    }
+    action = {
+        name = GMO_PC_HIST_REQUEST
+        trigger = {
+            minister = 22
+            minister = 5
+            minister = 10
+        }
+        command = { type = local_setflag which = GMO_POL_C_HISTORICAL_REQUEST }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+    }
+    action = {
+        name = GMO_PC_TALKS_REQUEST
+        trigger = {
+            minister = 268
+            OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+            minister = 28
+            minister = 1
+            minister = 28734100
+            minister = 28734101
+        }
+        command = { type = trigger which = 28734201 }
+    }
+    action = {
+        name = GMO_PC_HIDE
+        command = { type = local_setflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734201
+    country = GER
+    random = no
+    save_date = yes
+    trigger = {
+    
+    }
+    name = GMO_PC_COMMIT_NAME
+    desc = "G87T_DF70BCA38DB2599D56A9"
+    style = 0
+    action = {
+        name = GMO_PC_COMMIT_ACK
+        command = { type = local_setflag which = GMO_POL_C_STARTED }
+        command = { type = local_setflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { type = dissent value = 3 }
+    }
+}
+
+event = {
+    id = 28734202
+    country = GER
+    random = no
+    persistent = yes
+    decision = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_CARETAKER_PENDING
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    decision_trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_CARETAKER_PENDING
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    trigger = { ai = yes NOT = { ai = yes } }
+    date = { day = 28 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_TALKS_REVIEW_NAME
+    desc = GMO_PC_TALKS_REVIEW_DESC
+    style = 0
+    action = {
+        name = GMO_PC_WAIT
+        command = { }
+    }
+    action = {
+        name = GMO_PC_WITHDRAW
+        command = { type = trigger which = 28734204 }
+    }
+    action = {
+        name = GMO_PC_HIDE
+        command = { type = local_setflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734203
+    country = GER
+    random = no
+
+    trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_CARETAKER_PENDING
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        event = { id = 28734201 days = 30 }
+    }
+    date = { day = 0 month = february year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = "G87T_65A783510A47A93C7B8C"
+    desc = "G87T_D7A2FC7825A8C718EA26"
+    style = 0
+    action = {
+        name = "G87T_63F370E5EE75FD050A45"
+
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_CARETAKER_PENDING
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        event = { id = 28734201 days = 30 }
+    
+        }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_clrflag which = GMO_POL_C_FAILED }
+        command = { type = local_setflag which = GMO_POL_C_SETTLED }
+        command = { type = local_setflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { type = dissent value = 2 }
+    }
+    action = {
+        name = "G87T_A14D32B58049E74E850D"
+
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_CARETAKER_PENDING
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        event = { id = 28734201 days = 30 }
+    
+        }
+        command = { trigger = { minister = 28 } type = headofgovernment which = 28 }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_setflag which = GMO_POL_C_FAILED }
+        command = { type = local_setflag which = GMO_POL_C_STARTED }
+        command = { trigger = { headofgovernment = 28 minister = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = dissent value = 2 }
+        command = { trigger = { NOT = { minister = 28 } } type = trigger which = 28734221 }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734204
+    country = GER
+    random = no
+    trigger = {
+    
+    }
+    name = GMO_PC_WITHDRAWN_NAME
+    desc = GMO_PC_WITHDRAWN_DESC
+    style = 0
+    action = {
+        name = GMO_PC_WITHDRAW_ACK
+        command = { trigger = { minister = 28 } type = headofgovernment which = 28 }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_setflag which = GMO_POL_C_FAILED }
+        command = { type = local_setflag which = GMO_POL_C_STARTED }
+        command = { trigger = { headofgovernment = 28 minister = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = dissent value = 2 }
+        command = { trigger = { NOT = { minister = 28 } } type = trigger which = 28734221 }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734205
+    country = GER
+    random = no
+    trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        NOT = { local_flag = GMO_POL_C_STARTED }
+        NOT = { local_flag = GMO_POL_C_HISTORICAL_REQUEST }
+    }
+    date = { day = 0 month = february year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1933 }
+    name = GMO_PC_JAN_TIMEOUT_NAME
+    desc = "G87T_0BA7ECF2C416B3436445"
+    style = 0
+    action = {
+        name = GMO_PC_TIMEOUT_ACK
+        command = { trigger = { minister = 28 } type = headofgovernment which = 28 }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_setflag which = GMO_POL_C_FAILED }
+        command = { type = local_setflag which = GMO_POL_C_STARTED }
+        command = { trigger = { headofgovernment = 28 minister = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = dissent value = 1 }
+        command = { trigger = { NOT = { minister = 28 } } type = trigger which = 28734221 }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734206
+    country = GER
+    random = no
+    persistent = yes
+    decision = {
+        ai = no
+        local_flag = GMO_POL_C_HIDDEN
+    }
+    decision_trigger = {
+        ai = no
+        local_flag = GMO_POL_C_HIDDEN
+    }
+    trigger = { ai = yes NOT = { ai = yes } }
+    date = { day = 28 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_RESTORE_NAME
+    desc = GMO_PC_RESTORE_DESC
+    style = 0
+    action = {
+        name = GMO_PC_RESTORE_ACTION
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734207
+    country = GER
+    random = no
+    persistent = yes
+    trigger = {
+        ai = no
+        OR = { local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY local_flag = GMO_POL_C_SETTLED }
+        OR = { ispuppet = GER local_flag = GMO_POL_C_HISTORICAL_REQUEST headofstate = 1 headofgovernment = 22 AND = { local_flag = GMO_POL_C_SCHLEICHER_MANDATE NOT = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } } AND = { local_flag = GMO_POL_C_PAPEN_MANDATE NOT = { headofgovernment = 28 } } AND = { local_flag = GMO_POL_C_CARETAKER_PENDING NOT = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } } AND = { local_flag = GMO_POL_C_FAILED NOT = { headofgovernment = 28 } } NOT = { OR = { headofstate = 268 headofstate = 28734100 headofstate = 28734101 } } AND = { year = 1935 OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } year = 1936 }
+    }
+    date = { day = 28 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1936 }
+    name = GMO_PC_INVALIDATED_NAME
+    desc = GMO_PC_INVALIDATED_DESC
+    style = 0
+    action = {
+        name = GMO_PC_INVALIDATE_ACK
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { type = local_setflag which = GMO_POL_C_INVALIDATED }
+    }
+}
+
+event = {
+    id = 28734208
+    country = GER
+    random = no
+    trigger = {
+    
+    }
+    name = GMO_PC_SUCCESSION_FAILURE_NAME
+    desc = GMO_PC_SUCCESSION_FAILURE_DESC
+    style = 0
+    action = {
+        name = GMO_PC_SEIZURE_ACK
+        trigger = {
+            minister = 1
+            OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+        }
+        command = { type = headofstate which = 1 }
+        command = { trigger = { headofstate = 1 minister = 2 } type = headofgovernment which = 2 }
+        command = { trigger = { headofstate = 1 minister = 3 } type = foreignminister which = 3 }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { headofstate = 1 } type = dissent value = 5 }
+        command = { trigger = { headofstate = 1 NOT = { local_flag = GMO_POL_C_HINDENBURG_DEAD } } type = sleepminister which = 268 }
+        command = { trigger = { headofstate = 1 } type = local_setflag which = GMO_POL_C_HINDENBURG_DEAD }
+    }
+
+action = {
+    name = GMO_PKC_SAFE_CLOSE
+    trigger = {
+        ai = no NOT = { ispuppet = GER } NOT = { AND = { minister = 1 OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } } } }
+    }
+    command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = money value = 40 }
+    command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = supplies value = 25 }
+    command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = local_setflag which = GMO_POL_C_CAMPAIGN_REFUNDED }
+    command = { type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+    command = { type = local_clrflag which = GMO_POL_K_AUTHORITY_CURRENT }
+    command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+    command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+    command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+    command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+    command = { type = local_clrflag which = GMO_POL_K_REVIEW_PENDING }
+    command = { type = local_clrflag which = GMO_POL_K_RENEWAL_REQUEST_1941 }
+    command = { type = local_clrflag which = GMO_POL_K_RENEWAL_REQUEST_1948 }
+    command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+    command = { type = local_clrflag which = GMO_POL_C_INTERIM }
+    command = { type = local_clrflag which = GMO_POL_C_ELECTION_STARTED }
+    command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+    command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_CONTINUATION }
+    command = { type = local_clrflag which = GMO_POL_C_HISTORICAL_REQUEST }
+    command = { type = local_setflag which = GMO_POL_C_CANCELLED }
+    command = { type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+    command = { type = local_setflag which = GMO_POL_K_ADMINISTRATIVE_CLOSED }
+    command = { trigger = { event = 2003137 headofstate = 268 } type = local_setflag which = GMO_POL_C_HINDENBURG_DEAD }
+}
+}
+
+event = {
+    id = 28734209
+    country = GER
+    random = no
+    persistent = yes
+    decision = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_STARTED }
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    decision_trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_STARTED }
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    trigger = { ai = yes NOT = { ai = yes } }
+    date = { day = 1 month = august year = 1934 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_ELECTION_OFFER_NAME
+    desc = "G87T_83EB1020D0161FDB6366"
+    style = 0
+    action = {
+        name = GMO_PC_ELECTION_DEFER
+        command = { }
+    }
+    action = {
+        name = GMO_PC_ELECTION_FUND
+        trigger = {
+            money = 80
+            supplies = 50
+            NOT = { event = { id = 2003137 days = 30 } }
+            minister = 1
+            minister = 28
+            minister = 28734100
+            minister = 28734101
+        }
+        command = { type = trigger which = 28734210 }
+    }
+    action = {
+        name = GMO_PC_ELECTION_ABSTAIN
+        command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+    }
+    action = {
+        name = GMO_PC_HIDE
+        command = { type = local_setflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734210
+    country = GER
+    random = no
+    save_date = yes
+    trigger = {
+    
+    }
+    name = GMO_PC_ELECTION_COMMIT_NAME
+    desc = GMO_PC_ELECTION_COMMIT_DESC
+    style = 0
+    action = {
+        name = GMO_PC_CAMPAIGN_ACK
+        command = { type = money value = -80 }
+        command = { type = supplies value = -50 }
+        command = { type = wakeminister which = 28734101 }
+        command = { type = local_setflag which = GMO_POL_C_ELECTION_STARTED }
+        command = { type = local_setflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { type = local_setflag which = GMO_POL_C_ENDORSED }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734211
+    country = GER
+    random = no
+    persistent = yes
+    decision = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    decision_trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        NOT = { local_flag = GMO_POL_C_HIDDEN }
+    }
+    trigger = { ai = yes NOT = { ai = yes } }
+    date = { day = 1 month = august year = 1934 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_ELECTION_REVIEW_NAME
+    desc = "G87T_0D34F73D1D0CBCC9C8E5"
+    style = 0
+    action = {
+        name = GMO_PC_CAMPAIGN_WAIT
+        command = { }
+    }
+    action = {
+        name = GMO_PC_ENDORSE_WITHDRAW
+        command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+    }
+    action = {
+        name = GMO_PC_HIDE
+        command = { type = local_setflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734212
+    country = GER
+    random = no
+
+    trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    }
+    date = { day = 1 month = august year = 1934 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = "G87T_3FCD34677BB29A2A1DA5"
+    desc = "G87T_F6713741606D6835F324"
+    style = 0
+    action = {
+        name = "G87T_4C214D11D2A316A2695B"
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    
+            local_flag = GMO_POL_C_ENDORSED
+            local_flag = GMO_POL_C_SETTLED
+        }
+
+        command = { type = headofstate which = 28734101 }
+        command = { trigger = { headofstate = 28734101 minister = 28 } type = headofgovernment which = 28 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { NOT = { AND = { headofstate = 28734101 headofgovernment = 28 } } } type = trigger which = 28734208 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = dissent value = 3 }
+    }
+    action = {
+        name = "G87T_15D64AAA0EE0EFE04A1D"
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    
+            local_flag = GMO_POL_C_ENDORSED
+            local_flag = GMO_POL_C_SETTLED
+        }
+
+        command = { type = headofstate which = 1 }
+        command = { trigger = { headofstate = 1 minister = 2 } type = headofgovernment which = 2 }
+        command = { trigger = { headofstate = 1 minister = 3 } type = foreignminister which = 3 }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { headofstate = 1 } type = dissent value = 5 }
+    }
+    action = {
+        name = "G87T_E202DE15EACD7A2CD092"
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    
+            local_flag = GMO_POL_C_ENDORSED
+            NOT = { local_flag = GMO_POL_C_SETTLED }
+        }
+
+        command = { type = headofstate which = 28734101 }
+        command = { trigger = { headofstate = 28734101 minister = 28 } type = headofgovernment which = 28 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { NOT = { AND = { headofstate = 28734101 headofgovernment = 28 } } } type = trigger which = 28734208 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = dissent value = 5 }
+    }
+    action = {
+        name = "G87T_15D64AAA0EE0EFE04A1D"
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    
+            local_flag = GMO_POL_C_ENDORSED
+            NOT = { local_flag = GMO_POL_C_SETTLED }
+        }
+
+        command = { type = headofstate which = 1 }
+        command = { trigger = { headofstate = 1 minister = 2 } type = headofgovernment which = 2 }
+        command = { trigger = { headofstate = 1 minister = 3 } type = foreignminister which = 3 }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { headofstate = 1 } type = dissent value = 5 }
+    }
+    action = {
+        name = "G87T_DA2DBFAC9AAA29C5CD89"
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    
+            NOT = { local_flag = GMO_POL_C_ENDORSED }
+        }
+
+        command = { type = headofstate which = 28734101 }
+        command = { trigger = { headofstate = 28734101 minister = 28 } type = headofgovernment which = 28 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { NOT = { AND = { headofstate = 28734101 headofgovernment = 28 } } } type = trigger which = 28734208 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = dissent value = 7 }
+    }
+    action = {
+        name = "G87T_15D64AAA0EE0EFE04A1D"
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        local_flag = GMO_POL_C_ELECTION_STARTED
+        event = { id = 28734210 days = 60 }
+        minister = 1
+        minister = 28
+        minister = 28734101
+    
+            NOT = { local_flag = GMO_POL_C_ENDORSED }
+        }
+
+        command = { type = headofstate which = 1 }
+        command = { trigger = { headofstate = 1 minister = 2 } type = headofgovernment which = 2 }
+        command = { trigger = { headofstate = 1 minister = 3 } type = foreignminister which = 3 }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { headofstate = 1 } type = dissent value = 5 }
+    }
+}
+
+event = {
+    id = 28734213
+    country = GER
+    random = no
+
+    trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_STARTED }
+        event = { id = 2003137 days = 90 }
+        minister = 1
+        OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+    }
+    name = "G87T_91996CC04556CAADEC97"
+    desc = "G87T_A04BA0D2615C90190913"
+    style = 0
+    action = {
+        name = "G87T_B5C44F5433FFAF2A786C"
+
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_STARTED }
+        event = { id = 2003137 days = 90 }
+        minister = 1
+        OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+    
+            minister = 28
+            minister = 28734101
+
+        }
+        command = { type = headofstate which = 28734101 }
+        command = { trigger = { headofstate = 28734101 minister = 28 } type = headofgovernment which = 28 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { NOT = { AND = { headofstate = 28734101 headofgovernment = 28 } } } type = trigger which = 28734208 }
+        command = { trigger = { headofstate = 28734101 headofgovernment = 28 } type = dissent value = 8 }
+    }
+    action = {
+        name = "G87T_15D64AAA0EE0EFE04A1D"
+
+        trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_STARTED }
+        event = { id = 2003137 days = 90 }
+        minister = 1
+        OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+    
+        }
+        command = { type = headofstate which = 1 }
+        command = { trigger = { headofstate = 1 minister = 2 } type = headofgovernment which = 2 }
+        command = { trigger = { headofstate = 1 minister = 3 } type = foreignminister which = 3 }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { trigger = { headofstate = 1 } type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { headofstate = 1 } type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { trigger = { headofstate = 1 } type = dissent value = 5 }
+    }
+}
+
+event = {
+    id = 28734214
+    country = GER
+    random = no
+    trigger = {
+        ai = no
+        NOT = { ispuppet = GER }
+        local_flag = GMO_POL_C_INTERIM
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        headofstate = 28734100
+        OR = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } headofgovernment = 28 }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_STARTED }
+        event = { id = 2003137 days = 90 }
+        minister = 1
+        OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+    }
+    date = { day = 1 month = august year = 1934 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = "G87T_4900EA77AFAA2C5C4DD4"
+    desc = "G87T_7E7A268448FE2E385842"
+    style = 0
+    action = {
+        name = GMO_PC_DEADLINE_ACK
+        command = { type = wakeminister which = 28734101 }
+        command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { type = trigger which = 28734213 }
+    }
+}
+
+event = {
+    id = 28734215
+    country = GER
+    random = no
+    trigger = {
+        ai = no
+        headofstate = 28734100
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        local_flag = GMO_POL_C_INVALIDATED
+        minister = 1
+        OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+    }
+    date = { day = 1 month = august year = 1934 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_INTERIM_FAILURE_NAME
+    desc = "G87T_09378BF798A8C609ECAC"
+    style = 0
+    action = {
+        name = GMO_PC_INTERIM_FAILURE_ACK
+        command = { type = trigger which = 28734208 }
+    }
+}
+
+event = {
+    id = 28734216
+    country = GER
+    random = no
+    trigger = {
+        ai = no
+        local_flag = GMO_POL_C_HISTORICAL_REQUEST
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        minister = 22
+        minister = 5
+        minister = 10
+    }
+    date = { day = 29 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 1 month = february year = 1933 }
+    name = GMO_PC_HUMAN_APPOINTMENT_NAME
+    desc = GMO_PC_HUMAN_APPOINTMENT_DESC
+    style = 0
+    action = {
+        name = GMO_PC_HUMAN_APPOINT_ACK
+        command = { type = headofgovernment which = 22 }
+        command = { type = chiefofair which = 10 }
+        command = { type = ministerofsecurity which = 5 }
+        command = { type = local_clrflag which = GMO_POL_C_HISTORICAL_REQUEST }
+        command = { type = local_setflag which = GMO_POL_C_HISTORICAL_APPLIED }
+        command = { type = local_setflag which = GMO_POL_C_STARTED }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+    
+  command = { trigger = { ai = no headofstate = 268 minister = 268 headofgovernment = 22 minister = 22 incabinet = 10 incabinet = 5 } type = flag_ext where = GER which = "_GMO_historical" }
+ }
+}
+
+event = {
+    id = 28734217
+    country = GER
+    random = no
+    trigger = {
+        ai = no
+        local_flag = GMO_POL_C_HISTORICAL_REQUEST
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+        NOT = { local_flag = GMO_POL_C_HISTORICAL_APPLIED }
+    }
+    date = { day = 2 month = february year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1933 }
+    name = GMO_PC_REQUEST_EXPIRED_NAME
+    desc = GMO_PC_REQUEST_EXPIRED_DESC
+    style = 0
+    action = {
+        name = GMO_PC_REQUEST_EXPIRED_ACK
+        command = { type = local_clrflag which = GMO_POL_C_HISTORICAL_REQUEST }
+        command = { trigger = { minister = 28 } type = headofgovernment which = 28 }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_setflag which = GMO_POL_C_FAILED }
+        command = { type = local_setflag which = GMO_POL_C_STARTED }
+        command = { trigger = { headofgovernment = 28 minister = 28 } type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = dissent value = 1 }
+        command = { trigger = { NOT = { minister = 28 } } type = trigger which = 28734221 }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    }
+}
+
+event = {
+    id = 28734218
+    country = GER
+    random = no
+    save_date = yes
+    trigger = {
+        ai = no
+        local_flag = GMO_POL_C_SETTLED
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        headofstate = 268
+        OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } }
+    }
+    date = { day = 28 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_PUBLIC_MANDATE_NAME
+    desc = GMO_PC_PUBLIC_MANDATE_DESC
+    style = 0
+    action = {
+        name = GMO_PC_PUBLIC_NOTICE_ACK
+        command = { }
+    }
+}
+
+event = {
+    id = 28734219
+    country = GER
+    random = no
+    save_date = yes
+    trigger = {
+        ai = no
+        local_flag = GMO_POL_C_SETTLED
+        local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY
+        headofstate = 28734101
+        headofgovernment = 28
+    }
+    date = { day = 1 month = august year = 1934 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_PUBLIC_ELECTED_NAME
+    desc = GMO_PC_PUBLIC_ELECTED_DESC
+    style = 0
+    action = {
+        name = GMO_PC_PUBLIC_NOTICE_ACK
+        command = { }
+    }
+}
+
+event = {
+    id = 28734220
+    country = GER
+    random = no
+    trigger = {
+        ai = no
+        local_flag = GMO_POL_C_STARTED
+        NOT = { local_flag = GMO_POL_C_CANCELLED }
+        NOT = { local_flag = GMO_POL_C_ELECTION_RESOLVED }
+        OR = { local_flag = GMO_POL_C_CARETAKER_PENDING local_flag = GMO_POL_C_INTERIM local_flag = GMO_POL_C_ELECTION_STARTED local_flag = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        OR = { NOT = { minister = 28734100 } NOT = { minister = 28734101 } NOT = { minister = 1 } NOT = { minister = 28 } AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } NOT = { OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } } }
+    }
+    date = { day = 28 month = january year = 1933 }
+    offset = 1
+    deathdate = { day = 29 month = december year = 1934 }
+    name = GMO_PC_ACTOR_LOSS_NAME
+    desc = GMO_PC_ACTOR_LOSS_DESC
+    style = 0
+    action = {
+        name = GMO_PC_ACTOR_LOSS_ACK
+        command = { type = trigger which = 28734221 }
+    }
+}
+
+event = {
+    id = 28734221
+    country = GER
+    random = no
+    trigger = {
+    
+    }
+    name = GMO_PC_CANCELLED_NAME
+    desc = GMO_PC_CANCELLED_DESC
+    style = 0
+    action = {
+        name = GMO_PC_CANCEL_KEEP
+        trigger = {
+            AND = { OR = { AND = { headofstate = 268 minister = 268 NOT = { local_flag = GMO_POL_C_HINDENBURG_DEAD } } AND = { headofstate = 28734100 minister = 28734100 } } OR = { AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } } }
+        }
+        command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = money value = 40 }
+        command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = supplies value = 25 }
+        command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = local_setflag which = GMO_POL_C_CAMPAIGN_REFUNDED }
+        command = { type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_clrflag which = GMO_POL_C_ELECTION_STARTED }
+        command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = local_setflag which = GMO_POL_C_CANCELLED }
+        command = { type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { NOT = { minister = 28734100 } } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { trigger = { headofstate = 28734100 minister = 28734100 } type = trigger which = 28734222 }
+    }
+    action = {
+        name = GMO_PC_CANCEL_FAIL
+        trigger = {
+            NOT = { AND = { OR = { AND = { headofstate = 268 minister = 268 NOT = { local_flag = GMO_POL_C_HINDENBURG_DEAD } } AND = { headofstate = 28734100 minister = 28734100 } } OR = { AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } } } }
+            minister = 1
+            OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } }
+        }
+        command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = money value = 40 }
+        command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = supplies value = 25 }
+        command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = local_setflag which = GMO_POL_C_CAMPAIGN_REFUNDED }
+        command = { type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+        command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+        command = { type = local_clrflag which = GMO_POL_C_ELECTION_STARTED }
+        command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+        command = { type = local_setflag which = GMO_POL_C_CANCELLED }
+        command = { type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+        command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+        command = { trigger = { NOT = { minister = 28734100 } } type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+        command = { type = trigger which = 28734208 }
+    }
+
+action = {
+    name = GMO_PKC_SAFE_CLOSE_21
+    trigger = {
+        ai = no NOT = { ispuppet = GER } NOT = { AND = { OR = { AND = { headofstate = 268 minister = 268 NOT = { local_flag = GMO_POL_C_HINDENBURG_DEAD } } AND = { headofstate = 28734100 minister = 28734100 } } OR = { AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } } } } NOT = { AND = { minister = 1 OR = { minister = 2 AND = { OR = { headofgovernment = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } OR = { minister = 269 AND = { ai = no headofgovernment = 28851000 minister = 28851000 local_flag = GMO_FC_CAR_SCHLEICHER_CONTINUED } } } AND = { headofgovernment = 28 minister = 28 } } } }
+    }
+    command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = money value = 40 }
+    command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = supplies value = 25 }
+    command = { trigger = { local_flag = GMO_POL_C_CAMPAIGN_PAID NOT = { local_flag = GMO_POL_C_CAMPAIGN_REFUNDED } } type = local_setflag which = GMO_POL_C_CAMPAIGN_REFUNDED }
+    command = { type = local_clrflag which = GMO_POL_C_CAMPAIGN_PAID }
+    command = { type = local_clrflag which = GMO_POL_K_AUTHORITY_CURRENT }
+    command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+    command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_AUTHORITY }
+    command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+    command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+    command = { type = local_clrflag which = GMO_POL_K_REVIEW_PENDING }
+    command = { type = local_clrflag which = GMO_POL_K_RENEWAL_REQUEST_1941 }
+    command = { type = local_clrflag which = GMO_POL_K_RENEWAL_REQUEST_1948 }
+    command = { type = local_clrflag which = GMO_POL_C_CARETAKER_PENDING }
+    command = { type = local_clrflag which = GMO_POL_C_INTERIM }
+    command = { type = local_clrflag which = GMO_POL_C_ELECTION_STARTED }
+    command = { type = local_clrflag which = GMO_POL_C_ENDORSED }
+    command = { type = local_clrflag which = GMO_POL_C_HIDDEN }
+    command = { type = local_clrflag which = GMO_POL_C_CONSTITUTIONAL_CONTINUATION }
+    command = { type = local_clrflag which = GMO_POL_C_HISTORICAL_REQUEST }
+    command = { type = local_setflag which = GMO_POL_C_CANCELLED }
+    command = { type = local_setflag which = GMO_POL_C_ELECTION_RESOLVED }
+    command = { type = local_setflag which = GMO_POL_K_ADMINISTRATIVE_CLOSED }
+}
+}
+
+event = {
+    id = 28734222
+    country = GER
+    random = no
+    trigger = {
+    
+    }
+    name = GMO_PC_CONSTITUTIONAL_CONTINUATION_NAME
+    desc = GMO_PC_CONSTITUTIONAL_CONTINUATION_DESC
+    style = 0
+    action = {
+        name = GMO_PC_CONTINUATION_ACK
+        trigger = {
+            headofstate = 28734100
+            minister = 28734100
+        }
+        command = { type = local_clrflag which = GMO_POL_C_INTERIM }
+        command = { type = local_setflag which = GMO_POL_C_CONSTITUTIONAL_CONTINUATION }
+        command = { type = local_clrflag which = GMO_POL_C_SETTLED }
+        command = { type = local_clrflag which = GMO_POL_C_SCHLEICHER_MANDATE }
+        command = { type = local_clrflag which = GMO_POL_C_PAPEN_MANDATE }
+    }
+}

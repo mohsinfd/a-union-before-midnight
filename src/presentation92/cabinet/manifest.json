@@ -1,0 +1,41 @@
+{
+  "module": "presentation92_cabinet_action_wording",
+  "source_parent_build": "a77d755e60df68c1",
+  "authoring": "direct_native",
+  "registered": false,
+  "enabled": false,
+  "scope": "Two plain-language action labels only. Does not claim to suppress generated requirement/effect text.",
+  "parent_manifest": "src/presentation92/cabinet/parent_manifest.json",
+  "parent_manifest_sha256": "00b3f20ca2717fb5c4eccfb84c905af6958b53b25cd256b7b0da5f6a62baec88",
+  "files": [
+    {
+      "path": "db/events/GMO/political_continuity.txt",
+      "source": "src/presentation92/cabinet/native/db/events/GMO/political_continuity.txt",
+      "before_sha256": "93c52e7aa0c63fff885997ef3a433d618809eba43ec5b47780e6cd81079664e1",
+      "after_sha256": "94757222e9b6b713e6223a7500b2b3aed595e663670b8227cbf63e1878e10da4"
+    }
+  ],
+  "event_modules": [],
+  "changed_native_events": [
+    {
+      "file": "db/events/GMO/political_continuity.txt",
+      "event_id": 28734204,
+      "before_sha256": "b7929e45cd2358185fd251469912ace9c19d057b2250d01bae88e80282108b52",
+      "after_sha256": "c0aa5ed3aae2f6f987a0db4ce36beaa5d7c373dbc56f3774d685ad03c0e6312a",
+      "old_key": "GMO_PC_WITHDRAW_ACK",
+      "old_English": "Accept the caretaker consequence",
+      "new_English": "Accept Papen's caretaker government"
+    },
+    {
+      "file": "db/events/GMO/political_continuity.txt",
+      "event_id": 28734205,
+      "before_sha256": "39eca2beeeab96a86c8a80e7d29519db0a016edbf4f72494d0ac411fe7ff1c39",
+      "after_sha256": "6b5d6d187477c6025d366b870581fcf8d335a6c073178062c6255fc785ba6d4a",
+      "old_key": "GMO_PC_TIMEOUT_ACK",
+      "old_English": "Record the unsettled caretaker",
+      "new_English": "Accept Papen's caretaker government"
+    }
+  ],
+  "new_event_ids": [],
+  "engine_tested": false
+}

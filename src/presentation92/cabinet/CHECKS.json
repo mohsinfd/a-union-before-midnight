@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "08498479805c81bd8b02ef52aeb7a7c3a74fe856dd4a6ce4f4d7ca9ecf97ff8e",
+  "events_inventoried": 23,
+  "changed_fields": 2,
+  "exact_ordered_AST_only_expected_names": true,
+  "all_other_events_byte_identical": true,
+  "all_line_endings_preserved": true,
+  "cp1252_roundtrip": true,
+  "gameplay_commands_guards_costs_dates_ids_unchanged": true,
+  "generated_tooltip_issue_fixed": false,
+  "runtime_tested": false
+}
