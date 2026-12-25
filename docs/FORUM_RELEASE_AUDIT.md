@@ -25,7 +25,7 @@ Darkest Hour moderator.
 
 ## Attribution
 
-`docs/personnel_art_manifest.csv` records the source page, licence,
+`tools/data/personnel_art_manifest.csv` records the source page, licence,
 licence URL, creator, credit line, transformation notice and provenance for
 each personnel portrait. The validator rejects a Creative Commons portrait
 without complete creator and credit metadata.
