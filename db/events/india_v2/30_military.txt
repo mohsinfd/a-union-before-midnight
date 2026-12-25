@@ -1,0 +1,401 @@
+#########################################################################
+# India Mod V2: armed-forces institutions and expansion
+#########################################################################
+
+event = {
+	id = 9260300
+	random = no
+	country = IND
+
+	decision = {
+		flag = ind_v2_reconstruction_1933
+		NOT = { flag = ind_v2_army_reform }
+	}
+	decision_trigger = {
+		money = 350
+		supplies = 1600
+		manpower = 25
+	}
+
+	name = "Rebuild the Indian Army"
+	desc = "The army is large on paper but divided among regular formations, provincial commands and princely forces. A citizen army offers numbers and national integration, a compact professional force offers readiness, and a mobile doctrine offers future striking power at the greatest technical cost."
+	style = 2
+	picture = "india_v2_armed_forces"
+
+	date = { day = 0 month = february year = 1934 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1935 }
+
+	action_a = {
+		ai_chance = 35
+		name = "Build a national citizen army"
+		command = { type = money value = -400 }
+		command = { type = supplies value = -2200 }
+		command = { type = dissent value = 2 }
+		command = { type = manpowerpool value = 60 }
+		command = { type = domestic which = professional_army value = -1 }
+		command = { type = build_division which = infantry value = artillery when = 3 cost = 5 where = 60 }
+		command = { type = build_division which = infantry value = artillery when = 3 cost = 5 where = 60 }
+		command = { type = setflag which = ind_v2_mass_army }
+		command = { type = setflag which = ind_v2_army_reform }
+	}
+	action_b = {
+		ai_chance = 45
+		name = "Create a compact professional force"
+		command = { type = money value = -650 }
+		command = { type = supplies value = -2600 }
+		command = { type = manpowerpool value = -20 }
+		command = { type = dissent value = -1 }
+		command = { type = domestic which = professional_army value = 2 }
+		command = { type = build_division which = infantry value = engineer when = 2 cost = 6 where = 75 }
+		command = { type = build_division which = hq value = anti_air when = 1 cost = 8 where = 120 }
+		command = { type = setflag which = ind_v2_professional_army }
+		command = { type = setflag which = ind_v2_army_reform }
+	}
+	action_c = {
+		ai_chance = 20
+		name = "Bet on mobility and combined arms"
+		command = { type = money value = -800 }
+		command = { type = supplies value = -3200 }
+		command = { type = manpowerpool value = -15 }
+		command = { type = dissent value = 2 }
+		command = { type = domestic which = professional_army value = 1 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = waketeam which = 250019 }
+		command = { type = build_division which = cavalry value = armored_car when = 2 cost = 7 where = 90 }
+		command = { type = build_division which = infantry value = anti_tank when = 2 cost = 6 where = 75 }
+		command = { type = setflag which = ind_v2_mobile_army }
+		command = { type = setflag which = ind_v2_army_reform }
+	}
+}
+
+event = {
+	id = 9260301
+	random = no
+	country = IND
+
+	decision = {
+		flag = ind_v2_army_reform
+		NOT = { flag = ind_v2_air_program }
+	}
+	decision_trigger = {
+		money = 400
+		supplies = 1400
+		manpower = 10
+	}
+
+	name = "An Indian Aviation Industry"
+	desc = "Aircraft have to be designed, tested and built at home if India is to control its skies. Fighters best protect the industrial heartland, tactical aviation gives the army reach, while a dual-use civil programme develops industry and transport before expanding the combat arm."
+	style = 2
+	picture = "india_v2_armed_forces"
+
+	date = { day = 0 month = january year = 1935 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		ai_chance = 40
+		name = "Prioritize fighters and air defence"
+		command = { type = money value = -650 }
+		command = { type = supplies value = -2200 }
+		command = { type = manpowerpool value = -10 }
+		command = { type = waketeam which = 250013 }
+		command = { type = construct which = air_base where = 1502 value = 3 }
+		command = { type = construct which = air_base where = 1459 value = 2 }
+		command = { type = construct which = air_base where = 1447 value = 2 }
+		command = { type = build_division which = interceptor value = escort when = 2 cost = 8 where = 120 }
+		command = { type = setflag which = ind_v2_fighter_air_program }
+		command = { type = setflag which = ind_v2_air_program }
+	}
+	action_b = {
+		ai_chance = 35
+		name = "Build an army-cooperation air force"
+		command = { type = money value = -600 }
+		command = { type = supplies value = -2500 }
+		command = { type = manpowerpool value = -10 }
+		command = { type = waketeam which = 250013 }
+		command = { type = construct which = air_base where = 1502 value = 2 }
+		command = { type = construct which = air_base where = 1485 value = 2 }
+		command = { type = construct which = air_base where = 1530 value = 2 }
+		command = { type = build_division which = tactical_bomber value = escort when = 2 cost = 9 where = 150 }
+		command = { type = setflag which = ind_v2_tactical_air_program }
+		command = { type = setflag which = ind_v2_air_program }
+	}
+	action_c = {
+		ai_chance = 25
+		name = "Begin with civil aviation and transport"
+		command = { type = money value = -500 }
+		command = { type = supplies value = -1300 }
+		command = { type = research_mod value = 3 }
+		command = { type = industrial_modifier which = money value = 3 }
+		command = { type = waketeam which = 250013 }
+		command = { type = construct which = air_base where = 1502 value = 2 }
+		command = { type = construct which = air_base where = 1447 value = 1 }
+		command = { type = construct which = air_base where = 1517 value = 1 }
+		command = { type = construct which = air_base where = 1533 value = 1 }
+		command = { type = build_division which = transport_plane value = escort when = 1 cost = 8 where = 180 }
+		command = { type = setflag which = ind_v2_civil_air_program }
+		command = { type = setflag which = ind_v2_air_program }
+	}
+}
+
+event = {
+	id = 9260302
+	random = no
+	country = IND
+
+	decision = {
+		flag = ind_v2_transport_1934
+		NOT = { flag = ind_v2_naval_program }
+	}
+	decision_trigger = {
+		money = 450
+		supplies = 1800
+		manpower = 10
+	}
+
+	name = "Command of the Indian Ocean"
+	desc = "India's coasts and sea lanes cannot be defended by a ceremonial marine. A balanced escort fleet protects trade, submarines offer denial at low cost, while a blue-water programme lays expensive foundations for cruisers and carriers."
+	style = 2
+	picture = "india_v2_armed_forces"
+
+	date = { day = 0 month = july year = 1935 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1937 }
+
+	action_a = {
+		ai_chance = 45
+		name = "Build escorts and light cruisers"
+		command = { type = money value = -700 }
+		command = { type = supplies value = -3000 }
+		command = { type = manpowerpool value = -10 }
+		command = { type = waketeam which = 250018 }
+		command = { type = build_division which = destroyer value = naval_asw when = 3 cost = 4 where = 150 }
+		command = { type = build_division which = light_cruiser value = naval_anti_air_s when = 2 cost = 6 where = 240 }
+		command = { type = setflag which = ind_v2_escort_fleet }
+		command = { type = setflag which = ind_v2_naval_program }
+	}
+	action_b = {
+		ai_chance = 30
+		name = "Adopt a sea-denial strategy"
+		command = { type = money value = -550 }
+		command = { type = supplies value = -2600 }
+		command = { type = manpowerpool value = -8 }
+		command = { type = waketeam which = 250018 }
+		command = { type = build_division which = submarine value = none when = 4 cost = 4 where = 150 }
+		command = { type = build_division which = destroyer value = naval_asw when = 2 cost = 4 where = 150 }
+		command = { type = setflag which = ind_v2_denial_fleet }
+		command = { type = setflag which = ind_v2_naval_program }
+	}
+	action_c = {
+		ai_chance = 25
+		name = "Lay foundations for a blue-water fleet"
+		command = { type = money value = -1000 }
+		command = { type = supplies value = -4000 }
+		command = { type = manpowerpool value = -12 }
+		command = { type = dissent value = 2 }
+		command = { type = waketeam which = 250018 }
+		command = { type = construct which = naval_base where = 1517 value = 2 }
+		command = { type = construct which = naval_base where = 1493 value = 2 }
+		command = { type = construct which = naval_base where = 1497 value = 2 }
+		command = { type = build_division which = light_cruiser value = naval_fire_controll_s when = 3 cost = 7 where = 260 }
+		command = { type = setflag which = ind_v2_blue_water_fleet }
+		command = { type = setflag which = ind_v2_naval_program }
+	}
+}
+
+event = {
+	id = 9260303
+	random = no
+	country = IND
+
+	decision = {
+		flag = ind_v2_steel_1935
+		flag = ind_v2_army_reform
+		NOT = { flag = ind_v2_armaments_1937 }
+	}
+	decision_trigger = {
+		money = 500
+		supplies = 2200
+		manpower = 10
+	}
+
+	name = "The National Armaments Board"
+	desc = "Factories now have the machinery to equip a modern force, but civilian plans and military contracts compete for every tonne of steel. India can standardize mass production, favour advanced weapons in smaller numbers, or preserve civilian output and stockpile basic equipment."
+	style = 2
+	picture = "india_v2_armed_forces"
+
+	date = { day = 0 month = june year = 1937 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1938 }
+
+	action_a = {
+		ai_chance = 45
+		name = "Standardize for mass production"
+		command = { type = money value = -700 }
+		command = { type = supplies value = -3500 }
+		command = { type = manpowerpool value = -15 }
+		command = { type = industrial_modifier which = supplies value = 8 }
+		command = { type = construct which = ic where = 1472 value = 3 }
+		command = { type = construct which = ic where = 1477 value = 3 }
+		command = { type = construct which = ic where = 1487 value = 3 }
+		command = { type = construct which = ic where = 1502 value = 3 }
+		command = { type = build_division which = infantry value = artillery when = 4 cost = 5 where = 60 }
+		command = { type = setflag which = ind_v2_mass_armaments }
+		command = { type = setflag which = ind_v2_armaments_1937 }
+	}
+	action_b = {
+		ai_chance = 35
+		name = "Fund advanced weapons and prototypes"
+		command = { type = money value = -900 }
+		command = { type = supplies value = -3000 }
+		command = { type = manpowerpool value = -10 }
+		command = { type = research_mod value = 4 }
+		command = { type = waketeam which = 250015 }
+		command = { type = waketeam which = 250019 }
+		command = { type = construct which = ic where = 1472 value = 3 }
+		command = { type = construct which = ic where = 1502 value = 4 }
+		command = { type = build_division which = infantry value = anti_tank when = 3 cost = 6 where = 75 }
+		command = { type = setflag which = ind_v2_advanced_armaments }
+		command = { type = setflag which = ind_v2_armaments_1937 }
+	}
+	action_c = {
+		ai_chance = 20
+		name = "Protect civilian output and build reserves"
+		command = { type = money value = -500 }
+		command = { type = supplies value = 3000 }
+		command = { type = dissent value = -2 }
+		command = { type = industrial_modifier which = ic value = 3 }
+		command = { type = construct which = ic where = 1447 value = 2 }
+		command = { type = construct which = ic where = 1502 value = 2 }
+		command = { type = construct which = ic where = 1517 value = 2 }
+		command = { type = setflag which = ind_v2_civilian_armaments }
+		command = { type = setflag which = ind_v2_armaments_1937 }
+	}
+}
+
+event = {
+	id = 9260304
+	random = no
+	country = IND
+
+	decision = {
+		flag = ind_v2_armaments_1937
+		NOT = { flag = ind_v2_force_expansion_1938 }
+	}
+	decision_trigger = {
+		supplies = 3000
+		manpower = 40
+	}
+
+	name = "The 1938 Force Expansion"
+	desc = "Asia and Europe are arming. India can create many infantry formations for continental defence, organize a smaller combined-arms field force, or build expeditionary formations able to influence wars beyond the subcontinent."
+	style = 2
+	picture = "india_v2_armed_forces"
+
+	date = { day = 0 month = september year = 1938 }
+	offset = 5
+	deathdate = { day = 29 month = august year = 1939 }
+
+	action_a = {
+		ai_chance = 40
+		name = "Raise a continental defence army"
+		command = { type = supplies value = -5000 }
+		command = { type = manpowerpool value = -70 }
+		command = { type = dissent value = 2 }
+		command = { type = build_division which = infantry value = artillery when = 5 cost = 5 where = 45 }
+		command = { type = build_division which = infantry value = engineer when = 5 cost = 5 where = 45 }
+		command = { type = build_division which = garrison value = artillery when = 4 cost = 4 where = 45 }
+		command = { type = setflag which = ind_v2_continental_force }
+		command = { type = setflag which = ind_v2_force_expansion_1938 }
+	}
+	action_b = {
+		ai_chance = 40
+		name = "Build a combined-arms field force"
+		command = { type = money value = -600 }
+		command = { type = supplies value = -6000 }
+		command = { type = manpowerpool value = -55 }
+		command = { type = build_division which = infantry value = anti_tank when = 4 cost = 6 where = 60 }
+		command = { type = build_division which = cavalry value = armored_car when = 3 cost = 7 where = 75 }
+		command = { type = build_division which = hq value = anti_air when = 1 cost = 8 where = 120 }
+		command = { type = setflag which = ind_v2_combined_force }
+		command = { type = setflag which = ind_v2_force_expansion_1938 }
+	}
+	action_c = {
+		ai_chance = 20
+		name = "Create an expeditionary strategic reserve"
+		command = { type = money value = -800 }
+		command = { type = supplies value = -5500 }
+		command = { type = manpowerpool value = -45 }
+		command = { type = domestic which = interventionism value = 1 }
+		command = { type = build_division which = bergsjaeger value = artillery when = 3 cost = 7 where = 75 }
+		command = { type = build_division which = infantry value = engineer when = 3 cost = 6 where = 60 }
+		command = { type = build_division which = transport value = none when = 2 cost = 5 where = 180 }
+		command = { type = setflag which = ind_v2_expeditionary_force }
+		command = { type = setflag which = ind_v2_force_expansion_1938 }
+	}
+}
+
+event = {
+	id = 9260305
+	random = no
+	country = IND
+
+	decision = {
+		flag = ind_v2_force_expansion_1938
+		NOT = { flag = ind_v2_eastern_defences }
+	}
+	decision_trigger = {
+		money = 300
+		supplies = 1800
+	}
+
+	name = "Secure the Eastern Approaches"
+	desc = "Port Blair, Assam and the Burma road are the outer shield of the union. Fortifying the islands protects the Bay of Bengal, hardening Assam and Imphal prepares a continental defence, while airfields and mobile reserves offer a flexible but less durable answer."
+	style = 2
+	picture = "india_v2_armed_forces"
+
+	date = { day = 0 month = january year = 1939 }
+	offset = 5
+	deathdate = { day = 29 month = december year = 1940 }
+
+	action_a = {
+		ai_chance = 30
+		name = "Turn Port Blair into an ocean fortress"
+		command = { type = money value = -500 }
+		command = { type = supplies value = -2800 }
+		command = { type = construct which = naval_base where = 1421 value = 3 }
+		command = { type = construct which = air_base where = 1421 value = 3 }
+		command = { type = construct which = coastal_fort where = 1421 value = 4 }
+		command = { type = construct which = land_fort where = 1421 value = 2 }
+		command = { type = setflag which = ind_v2_andaman_fortress }
+		command = { type = setflag which = ind_v2_eastern_defences }
+	}
+	action_b = {
+		ai_chance = 40
+		name = "Fortify Assam, Imphal and the Burma roads"
+		command = { type = money value = -450 }
+		command = { type = supplies value = -3200 }
+		command = { type = construct which = land_fort where = 1439 value = 2 }
+		command = { type = construct which = land_fort where = 1441 value = 2 }
+		command = { type = construct which = land_fort where = 1442 value = 3 }
+		command = { type = construct which = infrastructure where = 1439 value = 20 }
+		command = { type = construct which = infrastructure where = 1441 value = 20 }
+		command = { type = construct which = infrastructure where = 1442 value = 20 }
+		command = { type = setflag which = ind_v2_assam_fortress }
+		command = { type = setflag which = ind_v2_eastern_defences }
+	}
+	action_c = {
+		ai_chance = 30
+		name = "Build airfields and mobile reserves"
+		command = { type = money value = -550 }
+		command = { type = supplies value = -2500 }
+		command = { type = construct which = air_base where = 1421 value = 2 }
+		command = { type = construct which = air_base where = 1439 value = 3 }
+		command = { type = construct which = air_base where = 1442 value = 3 }
+		command = { type = build_division which = infantry value = engineer when = 3 cost = 6 where = 60 }
+		command = { type = build_division which = interceptor value = escort when = 1 cost = 8 where = 120 }
+		command = { type = setflag which = ind_v2_mobile_east }
+		command = { type = setflag which = ind_v2_eastern_defences }
+	}
+}

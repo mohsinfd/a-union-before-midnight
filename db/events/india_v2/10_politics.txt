@@ -1,0 +1,224 @@
+#########################################################################
+# India Mod V2: constitutional politics and social settlement
+#########################################################################
+
+event = {
+	id = 9260100
+	random = no
+	country = IND
+
+	trigger = {
+		flag = ind_v2_integrated
+		NOT = { flag = ind_v2_constitution }
+	}
+
+	name = "The Constituent Assembly"
+	desc = "Delegates arrive in Delhi with incompatible mandates. Federalists demand entrenched provincial rights, planners demand an executive able to transform the economy, and radicals demand that independence reach the village as well as the flagstaff. The constitution will determine both political legitimacy and the speed of reconstruction."
+	style = 2
+	picture = "india_v2_lahore"
+
+	date = { day = 0 month = april year = 1933 }
+	offset = 10
+	deathdate = { day = 29 month = june year = 1933 }
+
+	action_a = {
+		ai_chance = 45
+		name = "Entrench parliament and provincial rights"
+		command = { type = money value = -350 }
+		command = { type = dissent value = -3 }
+		command = { type = domestic which = democratic value = 1 }
+		command = { type = domestic which = freedom value = 1 }
+		command = { type = domestic which = interventionism value = -1 }
+		command = { type = setflag which = ind_v2_parliamentary_constitution }
+		command = { type = setflag which = ind_v2_constitution }
+	}
+	action_b = {
+		ai_chance = 40
+		name = "Create a strong planning executive"
+		command = { type = money value = -500 }
+		command = { type = supplies value = -600 }
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = democratic value = -1 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = domestic which = interventionism value = 1 }
+		command = { type = setflag which = ind_v2_planning_constitution }
+		command = { type = setflag which = ind_v2_constitution }
+	}
+	action_c = {
+		ai_chance = 15
+		name = "Make social and economic rights supreme"
+		command = { type = money value = -250 }
+		command = { type = supplies value = -400 }
+		command = { type = dissent value = 1 }
+		command = { type = manpowerpool value = 15 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = domestic which = free_market value = -1 }
+		command = { type = setflag which = ind_v2_social_constitution }
+		command = { type = setflag which = ind_v2_constitution }
+	}
+}
+
+event = {
+	id = 9260101
+	random = no
+	country = IND
+
+	trigger = {
+		flag = ind_v2_constitution
+		NOT = { flag = ind_v2_land_settlement }
+	}
+
+	name = "Land, Water and the Village"
+	desc = "Most Indians live from the land, yet revenue systems, indebtedness and insecure tenancy keep agricultural output low. Confiscatory reform can break landed power quickly, a vast irrigation and credit programme can raise output at enormous cost, or Delhi can bargain with landlords for stability and private investment."
+	style = 2
+	picture = "india_v2_industry"
+
+	date = { day = 0 month = september year = 1933 }
+	offset = 15
+	deathdate = { day = 29 month = december year = 1933 }
+
+	action_a = {
+		ai_chance = 25
+		name = "Redistribute estates to cultivators"
+		command = { type = money value = -250 }
+		command = { type = supplies value = -500 }
+		command = { type = dissent value = 5 }
+		command = { type = manpowerpool value = 45 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = domestic which = free_market value = -1 }
+		command = { type = construct which = infrastructure where = 1465 value = 10 }
+		command = { type = construct which = infrastructure where = 1445 value = 10 }
+		command = { type = setflag which = ind_v2_land_redistribution }
+		command = { type = setflag which = ind_v2_land_settlement }
+	}
+	action_b = {
+		ai_chance = 55
+		name = "Fund irrigation, cooperatives and rural credit"
+		command = { type = money value = -700 }
+		command = { type = supplies value = -1600 }
+		command = { type = manpowerpool value = -10 }
+		command = { type = dissent value = -2 }
+		command = { type = construct which = infrastructure where = 1461 value = 15 }
+		command = { type = construct which = infrastructure where = 1465 value = 15 }
+		command = { type = construct which = infrastructure where = 1530 value = 15 }
+		command = { type = construct which = infrastructure where = 1445 value = 15 }
+		command = { type = setflag which = ind_v2_rural_investment }
+		command = { type = setflag which = ind_v2_land_settlement }
+	}
+	action_c = {
+		ai_chance = 20
+		name = "Trade property guarantees for capital"
+		command = { type = money value = 500 }
+		command = { type = dissent value = 4 }
+		command = { type = manpowerpool value = -15 }
+		command = { type = domestic which = free_market value = 1 }
+		command = { type = relation which = ENG value = 15 }
+		command = { type = setflag which = ind_v2_property_compromise }
+		command = { type = setflag which = ind_v2_land_settlement }
+	}
+}
+
+event = {
+	id = 9260102
+	random = no
+	country = IND
+
+	trigger = {
+		flag = ind_v2_land_settlement
+		NOT = { flag = ind_v2_language_settlement }
+	}
+
+	name = "A Language for the Union"
+	desc = "The civil service needs common working languages, but any imposed settlement risks turning culture into rebellion. A multilingual federation is expensive, a Hindi-Hindustani standard is efficient but divisive, and retaining English as the senior administrative language preserves expertise at the price of dependence."
+	style = 2
+	picture = "india_v2_lahore"
+
+	date = { day = 0 month = july year = 1934 }
+	offset = 20
+	deathdate = { day = 29 month = october year = 1934 }
+
+	action_a = {
+		ai_chance = 50
+		name = "Fund a multilingual federal service"
+		command = { type = money value = -500 }
+		command = { type = dissent value = -3 }
+		command = { type = domestic which = democratic value = 1 }
+		command = { type = setflag which = ind_v2_multilingual }
+		command = { type = setflag which = ind_v2_language_settlement }
+	}
+	action_b = {
+		ai_chance = 30
+		name = "Adopt Hindustani as the national standard"
+		command = { type = money value = -250 }
+		command = { type = dissent value = 3 }
+		command = { type = domestic which = freedom value = -1 }
+		command = { type = setflag which = ind_v2_hindustani }
+		command = { type = setflag which = ind_v2_language_settlement }
+	}
+	action_c = {
+		ai_chance = 20
+		name = "Retain English for higher administration"
+		command = { type = money value = -100 }
+		command = { type = dissent value = 1 }
+		command = { type = relation which = ENG value = 20 }
+		command = { type = research_mod value = 2 }
+		command = { type = setflag which = ind_v2_english_service }
+		command = { type = setflag which = ind_v2_language_settlement }
+	}
+}
+
+event = {
+	id = 9260103
+	random = no
+	country = IND
+
+	trigger = {
+		flag = ind_v2_language_settlement
+		NOT = { flag = ind_v2_1936_mandate }
+	}
+
+	name = "The 1936 National Mandate"
+	desc = "Three years of sovereignty have transformed the argument. Gandhi offers legitimacy, restraint and social peace. Nehru offers democratic planning and rapid industrialization. Bose offers disciplined mobilization and strategic independence. None can deliver every promise without sacrificing another."
+	style = 2
+	picture = "india_v2_lahore"
+
+	date = { day = 0 month = november year = 1936 }
+	offset = 10
+	deathdate = { day = 29 month = december year = 1936 }
+
+	action_a = {
+		ai_chance = 35
+		name = "Renew Gandhi's social compact"
+		command = { type = headofgovernment which = 250002 }
+		command = { type = dissent value = -5 }
+		command = { type = money value = -300 }
+		command = { type = domestic which = democratic value = 1 }
+		command = { type = domestic which = interventionism value = -1 }
+		command = { type = setflag which = ind_v2_gandhi_mandate }
+		command = { type = setflag which = ind_v2_1936_mandate }
+	}
+	action_b = {
+		ai_chance = 45
+		name = "Give Nehru a planning mandate"
+		command = { type = headofgovernment which = 250013 }
+		command = { type = money value = -500 }
+		command = { type = supplies value = -800 }
+		command = { type = dissent value = -2 }
+		command = { type = domestic which = political_left value = 1 }
+		command = { type = domestic which = defense_lobby value = 1 }
+		command = { type = setflag which = ind_v2_nehru_mandate }
+		command = { type = setflag which = ind_v2_1936_mandate }
+	}
+	action_c = {
+		ai_chance = 20
+		name = "Give Bose emergency executive powers"
+		command = { type = headofgovernment which = 250070 }
+		command = { type = supplies value = -1400 }
+		command = { type = dissent value = 2 }
+		command = { type = domestic which = democratic value = -1 }
+		command = { type = domestic which = professional_army value = 1 }
+		command = { type = domestic which = interventionism value = 1 }
+		command = { type = setflag which = ind_v2_bose_mandate }
+		command = { type = setflag which = ind_v2_1936_mandate }
+	}
+}
